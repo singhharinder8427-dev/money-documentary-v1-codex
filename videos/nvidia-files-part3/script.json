@@ -1,0 +1,1054 @@
+{
+  "title": "Jensen Huang Returned to Nvidia. Then the U.S. Blacklisted Megaspeed.",
+  "title_after": "n005",
+  "series": "The Nvidia Files",
+  "part": 3,
+  "series_title": "The Nvidia Files - Part 3",
+  "lang": "en",
+  "source_urls": {
+    "S1": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+    "S2": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+    "S3": "https://www.investing.com/news/stock-market-news/wall-street-futures-rebound-after-rough-week-for-ailinked-shares-5044594",
+    "S4": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm",
+    "S5": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+    "S6": "https://s201.q4cdn.com/141608511/files/content_files/NVDA-3Q27-Earnings-Transcript.pdf",
+    "S7": "https://www.justice.gov/opa/pr/joint-statement-department-commerce-and-department-justice-megaspeed-investigation",
+    "S8": "https://www.investing.com/news/stock-market-news/us-to-blacklist-megaspeed-chip-firm-linked-to-nvidia-scandal-source-says-5046337",
+    "S9": "https://www.cbsnews.com/news/nvidia-jensen-huang-trump-comment-national-security-risk/",
+    "S10": "https://www.reuters.com/business/us-justice-department-did-not-open-probe-into-jensen-huang-before-reinstatement-2026-11-25/",
+    "S11": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
+    "S12": "https://www.youtube.com/watch?v=kw2cLZuS-gY",
+    "S13": "https://www.investing.com/news/stock-market-news/huang-returns-as-nvidia-ceo-after-trump-intervention-in-abrupt-board-reversal-5049490",
+    "S14": "https://www.booker.senate.gov/imo/media/doc/11252026_booker_preservation_letter_to_nvidia_board_of_directors_re_jensen_huangs_reinstatementpdf.pdf",
+    "S15": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls"
+  },
+  "lines": [
+    {
+      "id": "n001",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Jensen Huang is back at Nvidia.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Open on the empty CEO chair. A November 23 announcement slides onto the desk."
+    },
+    {
+      "id": "n002",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "That same day, Washington blacklists Megaspeed, a company that bought Nvidia chips.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2",
+        "S8"
+      ],
+      "shot_hint": "Cut to the federal notice with MEGASPEED highlighted."
+    },
+    {
+      "id": "n003",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "By the closing bell, Nvidia stock is up thirty-one and a half percent.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S13"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n004",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Six days earlier, Nvidia’s chair had told investors the board had no intention of bringing Huang back.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n005",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "So what changed between that call and Monday morning? Start with the person who took his seat.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4",
+        "S6"
+      ],
+      "shot_hint": "After this line, show title card THE NVIDIA FILES · PART 3."
+    },
+    {
+      "id": "n006",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "November seventeenth. Nvidia’s earnings call.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n007",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "The company has just reported almost a hundred and sixteen billion dollars in quarterly revenue. About twice what it made a year earlier.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 115800000000,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Show $115.8 BILLION IN QUARTERLY REVENUE."
+    },
+    {
+      "id": "n008",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "And the person reporting those results is Colette Kress. She’s been Nvidia’s finance chief since 2013. Now she has a second job.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n009",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "Five days earlier, Nvidia had announced Huang’s resignation after he disclosed personal conduct the company said was inconsistent with its code.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4",
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n010",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "Kress took over as interim CEO and kept her job as CFO.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n011",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "Chair Harvey Jones told investors the board had hired a search firm to find a permanent CEO.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n012",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "ANALYST",
+      "voice": "analyst",
+      "text": "Who’s running the company?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n013",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "COLLEAGUE",
+      "voice": "grad",
+      "text": "Kress.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S4"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n014",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "ANALYST",
+      "voice": "analyst",
+      "text": "And the search?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n015",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "COLLEAGUE",
+      "voice": "grad",
+      "text": "Already started.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n016",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "The earnings call gave investors a strong quarter and a plan for who would run the company.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n017",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "But Nvidia announced something else that day. Its board had set up a committee to oversee national security and export controls.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n018",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "The search firm would help find a CEO. The committee would have to ask where Nvidia’s chips ended up.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n019",
+      "beat": "CH1",
+      "chapter": "The Empty Chair",
+      "speaker": "NARRATOR",
+      "text": "And that question led back to Singapore.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n020",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "On the same day as that earnings call, the Commerce and Justice departments released their timeline for Megaspeed.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n021",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "It started in 2024. Commerce says it opened an investigation into possible export violations.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n022",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "In May 2025, investigators asked Nvidia for records of direct or indirect sales to Megaspeed. In June, Nvidia put the company on its own no-sell list.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n023",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "CLERK",
+      "voice": "reporter",
+      "text": "What records do they want?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n024",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "COMPLIANCE OFFICER",
+      "voice": "agent",
+      "text": "Direct sales. Indirect sales too.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n025",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "That second category matters. An invoice can tell you who bought the equipment. Investigators also want to know who ended up using it.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": "An illustrative order form sits beside a shipping record. Highlight the buyer on one and the destination on the other."
+    },
+    {
+      "id": "n026",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "United States and Singaporean officials checked a Megaspeed site and interviewed its then-CEO, Alice Huang, according to the joint statement.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n027",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "The Justice Department later took the lead on the criminal investigation into the company. Megaspeed has denied that there was evidence of illicit chip transfers.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7",
+        "S8"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n028",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "By the time Nvidia was looking for a new CEO, it had already cut Megaspeed off. The federal investigation was still open.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n029",
+      "beat": "CH2",
+      "chapter": "The Customer File",
+      "speaker": "NARRATOR",
+      "text": "And over the weekend, the question of who would lead Nvidia reached the president.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S9",
+        "S10"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n030",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "Pull up the November seventeenth transcript. Here’s the phrase to remember. Jones said the board “does not intend to reinstate Jensen as CEO.”",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Show the approved text card NO INTENTION TO REINSTATE with the earnings call transcript attributed."
+    },
+    {
+      "id": "n031",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "Then President Trump got involved. He told CNBC he had spoken with Nvidia’s board and persuaded it to bring Huang back.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S9"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n032",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "Nvidia confirmed the board received input from senior United States officials. It also said directors held a series of discussions and meetings with Huang.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n033",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "What did the administration actually review?",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n034",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "Reuters, citing people familiar with the matter, reported that the Justice Department had conducted no formal investigation into Huang before the president pushed for his return.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n035",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "Those sources said Attorney General Todd Blanche based his assessment on ongoing investigations into Nvidia customers and had found no evidence Huang had broken the law.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n036",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "REPORTER",
+      "voice": "reporter2",
+      "text": "Do we have the board’s decision?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n037",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "EDITOR",
+      "voice": "ceo",
+      "text": "Pull the filing. Check the date.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n038",
+      "beat": "CH3",
+      "chapter": "The Calls",
+      "speaker": "NARRATOR",
+      "text": "The news broke Monday. The date on the filing takes you back one day.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S11"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n039",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Sunday, November twenty-second. Five days after the earnings call, Nvidia’s board reinstated Jensen Huang as president, CEO, and director.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S11"
+      ],
+      "shot_hint": "Close on the SEC filing. Underline November 22. Bring in the board’s Monday announcement beside it."
+    },
+    {
+      "id": "n040",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The vote was unanimous.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Hold after the line and let the music drop."
+    },
+    {
+      "id": "n041",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "On Monday, Nvidia said its board was confident the reinstatement posed no national security risk.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n042",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "In the same announcement, Nvidia said its independent board investigation into reports that Huang had been targeted by a foreign intelligence effort would continue.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n043",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Huang was back. The investigation was still open.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S11"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n044",
+      "beat": "TWIST",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "And before Monday was over, Washington had a filing of its own.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n045",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Employees cheered as Huang returned to Nvidia’s headquarters.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S12",
+        "S13"
+      ],
+      "shot_hint": "Show employees cheering at Nvidia’s headquarters."
+    },
+    {
+      "id": "n046",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "In Washington, the Commerce Department added seven entities to a trade blacklist called the Entity List. Megaspeed’s Singapore company was on it, along with entities in Malaysia and Thailand.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2",
+        "S8"
+      ],
+      "shot_hint": "Cut to the opening of the federal notice."
+    },
+    {
+      "id": "n047",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Commerce cited the risk that advanced computing equipment could be diverted to unauthorized users or uses.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n048",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "For items covered by United States export rules, the listing meant transactions involving those companies generally required a license.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n049",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Regulators would review those applications with a presumption of denial.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n050",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "SALES REP",
+      "voice": "analyst",
+      "text": "Can we release the order?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n051",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "COMPLIANCE OFFICER",
+      "voice": "agent",
+      "text": "It needs a license.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n052",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "SALES REP",
+      "voice": "analyst",
+      "text": "Will we get one?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n053",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "COMPLIANCE OFFICER",
+      "voice": "agent",
+      "text": "The starting position is no.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n054",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Earlier, one supplier had decided to stop selling to Megaspeed. Now a federal rule changed what other suppliers could do with covered products.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7",
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n055",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "The two decisions on Monday answered different questions. Nvidia’s board decided who would run Nvidia. Commerce decided who could receive certain technology under United States rules.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S11",
+        "S2"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n056",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "At the closing bell, Nvidia shares were up thirty-one and a half percent.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 31.5,
+        "unit": "%",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S13"
+      ],
+      "shot_hint": "Show NVDA CLOSES UP 31.5%."
+    },
+    {
+      "id": "n057",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Reuters put the gain at nearly a trillion dollars in market value. Even that rebound left the shares below where they’d traded before Huang’s departure.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S13"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n058",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "TRADER",
+      "voice": "worker",
+      "text": "How much did Nvidia gain?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n059",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "SECOND TRADER",
+      "voice": "grad",
+      "text": "Almost a trillion in market value.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S13"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n060",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "TRADER",
+      "voice": "worker",
+      "text": "In the bank?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n061",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "SECOND TRADER",
+      "voice": "grad",
+      "text": "On the ticker.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [],
+      "shot_hint": ""
+    },
+    {
+      "id": "n062",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "If you’d held a thousand dollars of Nvidia shares at the previous close, that move would have added about three hundred and fifteen dollars to the value of your position.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S13"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n063",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "It was a price investors were willing to pay for the shares that day.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S13"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n064",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "Two days later, Senator Cory Booker asked Nvidia to preserve records connected to Huang’s return.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S14"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n065",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "He asked who in government had spoken to the board and whether export licensing or enforcement came up in those conversations.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S14"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n066",
+      "beat": "CH4",
+      "chapter": "The Second Filing",
+      "speaker": "NARRATOR",
+      "text": "The public documents establish the sequence. The content of those private conversations is still an open question.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S11",
+        "S2",
+        "S14"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n067",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "On Tuesday, Nvidia told investors it was looking for someone to fill that chair.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Return to the opening chair, now occupied in silhouette. The investigation folder is still open on the desk."
+    },
+    {
+      "id": "n068",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "By Sunday, every director had voted to give it back to Jensen Huang.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S11"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n069",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "There’s another chair waiting for him in Washington. The Senate Banking Committee has listed Huang as a witness for its December third hearing on export controls.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S15"
+      ],
+      "shot_hint": ""
+    },
+    {
+      "id": "n070",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The board has answered who runs Nvidia.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Hold, then cut to the witness microphone."
+    },
+    {
+      "id": "n071",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Now the Senate gets to ask where the chips went.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S15"
+      ],
+      "shot_hint": "End on the witness microphone."
+    }
+  ]
+}
