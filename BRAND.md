@@ -19,18 +19,12 @@ Owner-approved, 18 Nov 2026. Change only with the owner's say-so.
 | **Orange** | `#F35B04` | **Losses and alerts only** |
 
 Exception (owner-approved): **real national flags keep their true colours** (e.g. Italy's green) - flags only, nothing else.
+Exception 2 (owner-approved, 21 Nov 2026): **real companies keep their original logo / brand colours** (e.g. Nvidia green `#76B900`) on their own signs, chips, certificates, cards and screens - company elements only, with a simple rough 2D version of the company's logo drawn fresh in our flat style (owner, 22 Nov 2026), never a traced copy. See `CLAUDE.md` 3b.
 
 Rules: gold = money / brand, orange = danger / loss, never swapped; they never touch; orange always with a minus sign
 or down arrow; gains in navy ink with an up arrow (no green); small handwriting on white paper is navy, not gold.
 
-## Real-world logos
-
-- Draw a custom 2D version of each real-world logo used in scenes or thumbnails. Aim for roughly 60% visual resemblance. Keep the recognizable motif and simplify the geometry, proportions, and lettering in Dirty Dollar ink and colours.
-- Place marks where they naturally identify the company, such as hardware, signage, packaging, or a relevant screen. Size them to suit the shot and keep the main action readable.
-- For Nvidia, use a simplified eye motif with stepped lines in white or gold on navy or black. Apply the same treatment to the Jensen episode’s hardware, relevant sets, and thumbnail when the mark helps the viewer identify Nvidia.
-
 ## Characters (locked) - `characters/`
-- Use a turban on a character only when the owner explicitly requests one.
 - **Head:** slightly rectangular, soft top corners, a well-curved rounded chin. **Short neck.**
 - **Body:** rectangle with small rounded corners: jacket, lapels, shirt V, tie or bow tie, pocket square.
 - **Legs:** trouser legs in the outfit colour + dark rounded shoes. **Arms:** thin ink-line arms, **round ball hands** (no paper hands).
@@ -40,8 +34,20 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   moustache, glasses, navy suit, gold tie), Analyst, Worker, Banker, Investor.
 - Built on the drawing kit of the "Claude 2D Animation Long Form" skill **made by aivxer** (keep this credit), modified.
 
+## Real-colour night look (LOCKED 22 Nov 2026 - every NEW asset) - `engine/looks.py real_night`
+- **Step 1:** the real place drawn in flat 2D with its real colours (green grass, glass, concrete, company colours),
+  matching the real building / room / street; flat shapes, thin dark outlines `#1E2622`, no gradients or photo texture.
+- **Step 2 (`real_night`):** night sky `#0D1630` with a dotted `#1B2A52` horizon band and a few `#9FB3DE` stars;
+  unlit areas on the 4 night navies `#0D1630` `#1B2A52` `#2E4374` `#4A62A0` (80%) + 20% real colour; real light
+  sources keep full colour with soft light pools; halftone dots in shadows; lamp heads gold `#FCA311` with a warm
+  `#FFD27A` glow; company logo colours exact (exception 2); dark-navy dotted vignette rising from the **bottom edge only**
+  (owner-locked 22 Nov 2026, `REAL_VIGNETTE = 'bottom'`); paper grain.
+- Sets in this look: `night/nvidia_hq` `night/sg_street` `night/megaspeed` `night/diner93` `night/restaurant`
+  `night/datacenter` `night/nvidia_office` `night/newsroom` `night/desk_clean`.
+- Reference: `branding/real_night_look_nvidia_hq.png` (set `night/nvidia_hq`; this still shows the earlier round vignette - the locked one is bottom-only). Characters drawn crisp on top.
+
 ## Night scenes (locked: "night print") - `environments/`
-- The default for **story / drama parts**. Courtroom scenes use the daytime print look throughout.
+- Used for the **story / drama parts**; the night twin of the daytime print look, so the whole channel shares one style.
 - **Dark areas:** navy paper in 4 shades by each object's brightness (`#0D1630` `#1B2A52` `#2B3F70` `#3E5689`),
   so floors, desks and walls stay separate, with light-navy ink outlines `#9FB3DE`.
 - **Lamp / window light:** reveals the day print (cream `#F8EDD3`, warm grey, small soft navy dots), with only outlines
@@ -52,7 +58,7 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
 - Sample sets: CEO office, trading floor, desk top-down, street (bank / cash advance / pawn / mortgages), kitchen.
 
 ## Daytime scenes (locked: style A "printed illustration") - `daytime/`
-- Used for **lessons / "your money" parts** and **all courtroom scenes**, including trials and hearings in story chapters.
+- Used for **lessons / "your money" parts**; night scenes stay for the story and drama parts.
 - The world is a **2-colour print**: navy ink outlines on cream paper `#F6EFE2`, light navy tint `#D6DEEC` under
   shade, **small soft navy halftone dots** `#465C8C` for shading (lightened on the owner's request), solid mid-navy
   for navy objects, **gold `#FCA311` as the only spot colour**. No smooth gradients, no bloom, no green.
@@ -86,12 +92,19 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   cards + typewriter, counters, stamps, red-flags board, outro + end screen.
 - Every real person a video is about gets a character built from their **real traits** (face cut, hair, facial hair,
   glasses, build, signature outfit and props) in our 2D style, and **the same character appears in the video and on
-  the thumbnail**. Supply the same approved character traits as reference for thumbnail generation.
+  the thumbnail**. Claude draws the thumbnail in code with the channel engine.
 
 ## Thumbnails (locked) - `.claude/skills/thumbnail-prompt/`
-- **Composition:** tight 16:9 crop, one expressive face, one dominant story prop, a legible Alfa Slab headline, and enough story-specific background detail to establish the setting. Use Paper Billions as a reference for framing, emotional clarity, and the relationship between the face and prop. Use an original Dirty Dollar layout and artwork.
-- **Final production stage:** after the video is rendered, give the owner a detailed, copy-ready image prompt. The owner returns the prompt to the assistant when ready to generate. The approved Ponzi thumbnail is a reference for Dirty Dollar typography and character rendering.
-- The prompt specifies the locked palette and each colour’s job, the approved character’s signature traits, exact headline, framing, prop and hand action, setting, paper texture, lighting, and placement of any relevant redrawn logo. Use gold for the main accent and orange for losses or alerts.
+- **Locked style (owner-approved "$20 MILLION GONE" v3):** the channel's own night-print set as a sharp background, a
+  huge emotional main character with shock lines and a glow, the whole story packed around him (crowd, police car +
+  spotlight, newspaper headline, key prop, flying cash, coins, crash arrow), a big Alfa Slab headline (white + one
+  orange/gold accent). Drawn by Claude in code with the engine.
+- Made by the owner in an AI image tool from **detailed prompts written at the end of every video** (after render),
+  2-3 options per video.
+- Every prompt names the locked palette (hex + jobs, no green) and describes **our character style**; real people
+  drawn in our style with their signature traits.
+- Formula: top text band (white + one gold/orange word), one big expressive face, one glowing story object,
+  dark blurred story background, dramatic rim light.
 
 ## Voices (locked) - test in the first short render
 - **Narrator:** ElevenLabs (owner makes it from `voice_script.md`).
@@ -127,10 +140,10 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   videos up to 10 minutes.
 - **Steps:**
   1. Script (`documentary-script` skill, Template A) -> `script.json` with beats, speakers, cards, counters.
-  2. Shot list: one picture per sentence, using locked night sets for story scenes and locked day sets for lessons and courtroom scenes.
+  2. Shot list: one picture per sentence, using the locked night sets (story parts) and day sets (lesson parts).
   3. Voices: narrator = owner's ElevenLabs file; characters = Kokoro clips, one fixed voice per character.
   4. Timeline: every shot and line timed from the measured voice lengths.
-  5. Review stills: check start, middle, and end of every shot and verify opening cut timings. Open the images on the owner's Windows PC, share the full paths, and wait for explicit approval before the full render.
+  5. Test stills: 6-9 of the busiest frames on one contact sheet, fixed before the long render.
   6. Render: every frame drawn in Python (skia) with the locked kit, piped into ffmpeg, one MP4 per shot, joined
      without re-encoding. Static backgrounds are drawn once (night/day print pass) and reused; characters and
      props animate on top.

@@ -5,13 +5,13 @@ titles/stamps, Special Elite typed text, Barlow labels."""
 import math, random
 import skia
 from engine.core import W, H, NAVY, NAVY2, NAVY3, BLACK, WHITE, GREY, GOLD, GOLD_D, ORANGE, PAPER, F_COUNTER, F_TITLE, F_TYPE, F_LABEL, F_LABEL2
-from engine.kit import fp, ink, hx, rect, circ, poly, shape, pop, back, ease, ease_out, lerp, K, INK
+from engine.kit import fp, ink, hx, rect, circ, poly, shape, pop, back, ease, ease_out, lerp, K, INK, mw, ds, _rf
 
 def _font(tf, size): return skia.Font(tf, size)
 def text(c, s, x, y, size, color, tf=F_LABEL, align='left', stroke=0, stroke_col=INK, alpha=255):
-    f = _font(tf, size); w = f.measureText(s); ox = {'left': 0, 'center': -w / 2, 'right': -w}[align]
-    if stroke: c.drawString(s, x + ox, y, f, ink(stroke, stroke_col, alpha))
-    c.drawString(s, x + ox, y, f, fp(color, alpha)); return w
+    f = _font(tf, size); w = mw(f, s); ox = {'left': 0, 'center': -w / 2, 'right': -w}[align]
+    if stroke: ds(c, s, x + ox, y, f, ink(stroke, stroke_col, alpha))
+    ds(c, s, x + ox, y, f, fp(color, alpha)); return w
 def wrap(words, tf, size, maxw):
     f = _font(tf, size); lines, cur = [], []
     for w in words:
@@ -73,10 +73,10 @@ def arrow(c, x0, y0, x1, y1, u, color=GOLD, wdt=60):
     poly(c, [(x0, y0 - wdt / 2), (xe - hd, y0 - wdt / 2), (xe - hd, y0 - wdt), (xe, y0), (xe - hd, y0 + wdt), (xe - hd, y0 + wdt / 2), (x0, y0 + wdt / 2)], color, 7)
 
 # ---------------- cards (full screen)
-TYPE_CPS = (9.0, 16.0)   # typing speed range (characters per second): believable, but finishes inside the voice line
+TYPE_CPS = (14.0, 40.0)   # typing speed range (characters per second). Owner QA 22 Nov: typing finishes by HALF the line so it can be read
 def type_times(s, dur):
     """Reveal time of every character of a typed card (same times drive the typewriter sound)."""
-    n = max(len(s), 1); cps = min(max(n / max(dur * .85, .1), TYPE_CPS[0]), TYPE_CPS[1])
+    n = max(len(s), 1); cps = min(max(n / max(dur * .5, .1), TYPE_CPS[0]), TYPE_CPS[1])
     return [i / cps for i in range(len(s))]
 def text_card(c, s, t, gold_words=(), bg=BLACK, size=78, color=WHITE, dur=3.0):
     """Typed text card: Special Elite, revealed LETTER BY LETTER at a typewriter pace (type_times), gold block cursor.
@@ -86,12 +86,12 @@ def text_card(c, s, t, gold_words=(), bg=BLACK, size=78, color=WHITE, dur=3.0):
     y0 = H / 2 - (len(lines) - 1) * lh / 2 + size * .3; k = 0; cx = cy = None
     gw = {g.lower().strip('.,!?') for g in gold_words}
     for i, ln in enumerate(lines):
-        x = W / 2 - f.measureText(' '.join(ln)) / 2; y = y0 + i * lh
+        x = W / 2 - mw(f, ' '.join(ln)) / 2; y = y0 + i * lh
         for wd in ln:
             col_ = GOLD if wd.lower().strip('.,!?') in gw else color
             vis = wd[:max(0, min(len(wd), shown - k))]
-            if vis: c.drawString(vis, x, y, f, fp(col_)); cx, cy = x + f.measureText(vis) + 8, y
-            x += f.measureText(wd + ' '); k += len(wd) + 1
+            if vis: ds(c, vis, x, y, f, fp(col_)); cx, cy = x + mw(f, vis) + 8, y
+            x += mw(f, wd + ' '); k += len(wd) + 1
     if cx is None: cx, cy = W / 2 - f.measureText(' '.join(lines[0])) / 2, y0
     if shown < len(s) or int(t * 2.5) % 2 == 0: c.drawRect(skia.Rect(cx, cy - size * .78, cx + size * .45, cy + size * .08), fp(GOLD))
 
@@ -102,6 +102,18 @@ def chapter_card(c, n, title, u):
     ts = min(120, 120 * 1640 / max(_font(F_TITLE, 120).measureText(title.upper()), 1))
     k = .8 + .2 * pop(K(u, 0, .35)); c.save(); c.translate(W / 2, 560); c.scale(k, k); text(c, title.upper(), 0, 0, ts, WHITE, F_TITLE, 'center', stroke=0); c.restore()
     wl = 520 * (.25 + .75 * ease_out(K(u, .1, .4))); c.drawRect(skia.Rect(W / 2 - wl, 618, W / 2 + wl, 628), fp(GOLD))
+
+def chapter_fade(c, n, title, u):
+    """Cinematic chapter card (owner, 24 Nov 2026), drawn OVER the moving scene, never a hard cut: the picture dims to navy,
+    'CHAPTER n' + title fade in, then fade out while the next scene rises underneath. u = 0..1 over the fade.
+    Use it as a screen-space overlay spanning the end of one shot and the start of the next."""
+    dim = ease(K(u, 0, .3)) * (1 - ease(K(u, .65, .35))); c.drawRect(skia.Rect(0, 0, W, H), fp(NAVY, int(215 * dim)))
+    a = ease(K(u, .15, .25)) * (1 - ease(K(u, .6, .25)))
+    if a <= 0: return
+    text(c, f'CHAPTER {n}', W / 2, 440, 50, GOLD, F_LABEL, 'center', alpha=int(255 * a))
+    ts = min(110, 110 * 1640 / max(_font(F_TITLE, 110).measureText(title.upper()), 1))
+    text(c, title.upper(), W / 2, 570, ts, WHITE, F_TITLE, 'center', alpha=int(255 * a))
+    wl = 420 * a; c.drawRect(skia.Rect(W / 2 - wl, 616, W / 2 + wl, 624), fp(GOLD, int(255 * a)))
 
 def title_card(c, title, u, gold_word=None, sub=None):
     """Black title card after the hook: Alfa Slab title, one gold word, optional Barlow subtitle."""
@@ -120,7 +132,7 @@ def counter(c, x, y, v0, v1, u, unit='$', loss=False, size=96, label=None, panel
     a down arrow. (x, y) = centre of the panel. u 0..1 counts with ease-out."""
     v = lerp(v0, v1, ease_out(min(max(u, 0), 1))); col = ORANGE if loss else GOLD
     groups = money_str(v, unit, decimals).split(','); fd = _font(F_COUNTER, size); fb = _font(F_LABEL, size * 1.12)
-    parts = ([('-', fb)] if loss else []) + ([(unit, fb)] if unit else [])
+    parts = ([('-', fb)] if loss else []) + ([(unit, _rf(fb) if unit == '₹' else fb)] if unit else [])
     for i, g in enumerate(groups): parts += [(g, fd)] + ([(',', fb)] if i < len(groups) - 1 else [])
     if suffix: parts.append((suffix, fb))
     gap = size * .06; tw = sum(f.measureText(t) for t, f in parts) + gap * (len(parts) - 1); aw = size * .7 if loss else 0
@@ -159,10 +171,11 @@ def lower_third(c, name, role, u, x=80, y=830):   # clear of the captions
     rect(c, 0, -40, w, 130, NAVY, 5, r=8); c.drawRect(skia.Rect(4, -36, 24, 126), fp(GOLD))
     c.drawString(name.upper(), 48, 44, fn, fp(WHITE)); c.drawString(role.upper(), 48, 104, fr, fp(GOLD)); c.restore()
 
-def place_tag(c, place, u, sub=None):
+def place_tag(c, place, u, sub=None, y=120):
     """Location tag top-left: gold pin + Barlow place name (+ date)."""
-    a = int(255 * ease(K(u, 0, .3))); x, y = 80, 120
-    circ(c, x, y - 40, 20, GOLD, 4); poly(c, [(x - 15, y - 30), (x + 15, y - 30), (x, y)], GOLD, 0)
+    a = int(255 * ease(K(u, 0, .3))); x = 80
+    if a <= 0: return
+    c.saveLayerAlpha(None, a); circ(c, x, y - 40, 20, GOLD, 4); poly(c, [(x - 15, y - 30), (x + 15, y - 30), (x, y)], GOLD, 0); c.restore()   # pin fades with the text
     text(c, place.upper(), x + 42, y - 14, 66, WHITE, F_LABEL, stroke=10, alpha=a)
     if sub: text(c, sub.upper(), x + 42, y + 36, 44, GOLD, F_LABEL2, stroke=8, alpha=a)
 

@@ -40,6 +40,10 @@ from engine.sets_src import boardroom, day_scenes as DS, night_scenes as NS, sal
 from engine.sets_src import courtroom, documentary_locations as locations
 from engine.core import F_LABEL2, F_TITLE, F_TYPE
 from engine.story_assets.sets_catalogue import STORY_SETS
+from engine.sets_src import real_places as RP
+from engine.sets_src import real_places_dc as RD   # Washington set for Nvidia Files Part 2 (23 Nov 2026, LOCKED)   # real places: flat 2D real colours -> looks.real_night (locked 22 Nov)
+from engine.sets_src import real_places_study as RS   # Analyst study, ch5 (24 Nov 2026, LOCKED)
+from engine.sets_src import real_places_ipo as RI      # The $1.7 Trillion Morning (24 Nov 2026, LOCKED)
 NS.KAL, NS.MRK, NS.HAND = F_LABEL2, F_TITLE, F_TYPE
 NS.txt = lambda c, s, x, y, size, color, font=None, align='left', stroke=0, rot=0.0, skew=0, sc=kit.INK: kit.label(c, s, x, y, size, color, font=font or NS.KAL, align=align, stroke=stroke, stroke_col=sc, skew=0, rot=rot)
 NS.night, NS.add_light = _night_w, _add_w
@@ -77,6 +81,25 @@ SETS = {
  # street1920: people at s .36 so buildings read at the right scale; the line ends at the hero door (x 1020)
  'night/street1920': dict(fn=lambda: (setattr(NS, 'STREET_ERA', '1920'), NS.street(), setattr(NS, 'STREET_ERA', 'modern')), plane=0, extras='none', spots={'door': (1020, 860, .36), 'queue': (930, 864, .36)}),
  'night/kitchen':  dict(fn=NS.kitchen, plane=0, extras='none', spots={'left': (640, 1060, 1.05), 'right': (1180, 1060, 1.05)}),
+ # ---- The Nvidia Files, part 1 chapter 1
+ 'night/sg_street':  dict(real=RP.draw_sg_street, night=RP.sg_street_night, spots={'walk': (900, 905, .6), 'door': (960, 800, .5), 'left': (560, 905, .6), 'right': (1300, 905, .6)}),
+ 'night/nvidia_office': dict(real=RP.draw_nvidia_office, night=RP.nvidia_office_night, spots={'left': (700, 1010, 1.0), 'center': (960, 1010, 1.0), 'right': (1220, 1010, 1.0)}),
+ 'night/newsroom': dict(real=RP.draw_newsroom, night=RP.newsroom_night, spots={'center': (960, 1010, 1.0)}),
+ 'night/nvidia_hq': dict(real=RP.draw_nvidia_hq, night=RP.nvidia_hq_night, spots={'walkway': (860, 700, .55), 'stairs': (640, 900, .8), 'sign': (1150, 1000, 1.0)}, vignette=(0.25,)),   # real-colour night look (has its own navy vignette)
+ 'night/white_house': dict(real=RD.draw_white_house, night=RD.white_house_night, spots={'lawn_left': (620, 960, .8), 'lawn_right': (1300, 960, .8), 'podium': (960, 980, .95)}),
+ 'night/oval_office': dict(real=RD.draw_oval_office, real_fg=RD._oval_desk, night=RD.oval_office_night, spots={'desk': (960, 900, .98), 'front_left': (480, 1020, 1.0), 'front_right': (1440, 1020, 1.0)}),
+ 'night/af1_cabin':   dict(real=RD.draw_af1_cabin, real_fg=RD._af1_table, night=RD.af1_cabin_night, spots={'left': (700, 1010, 1.05), 'right': (1220, 1010, 1.05)}),
+ 'night/commerce_hq': dict(real=RD.draw_commerce_hq, night=RD.commerce_hq_night, spots={'steps': (960, 900, .7), 'left': (640, 960, .75), 'right': (1280, 960, .75)}),
+ 'night/commerce_room': dict(real=RD.draw_commerce_room, real_fg=RD._commerce_table, night=RD.commerce_room_night, spots={'left': (560, 1010, 1.0), 'right': (1380, 1010, 1.0), 'center': (960, 1010, 1.0)}),
+ 'night/study': dict(real=RS.draw_study, night=RS.study_night, spots={'center': (960, 1010, 1.0), 'left': (640, 1010, 1.0), 'right': (1280, 1010, 1.0)}),   # Analyst's study, ch5 (PENDING approval, 24 Nov)
+ 'night/nasdaq_tower':  dict(real=RI.draw_nasdaq_tower, night=RI.nasdaq_tower_night, spots={'pavement': (960, 880, .55), 'left': (520, 880, .55), 'right': (1400, 880, .55)}),   # LOCKED (24 Nov)
+ 'night/nasdaq_studio': dict(real=RI.draw_nasdaq_studio_full, real_fg=RI._podium, night=RI.nasdaq_studio_night, spots={'podium': (960, 1010, 1.0), 'left': (420, 1030, 1.0), 'right': (1500, 1030, 1.0)}),   # LOCKED
+ 'night/openai_hq':     dict(real=RI.draw_openai_hq, night=RI.openai_hq_night, spots={'door': (960, 880, .55), 'left': (500, 900, .6), 'right': (1420, 900, .6)}),   # LOCKED
+ 'night/desk_clean': dict(real=RP.draw_desk_clean, night=RP.desk_clean_night, spots={}),          # top-down desk WITHOUT the Ponzi leftovers (QA 22 Nov)
+ 'night/megaspeed':  dict(real=RP.draw_megaspeed, night=RP.megaspeed_night, spots={'desk_left': (330, 1010, 1.0), 'center': (960, 1000, 1.0), 'right': (1450, 1000, 1.0)}),
+ 'night/diner93':    dict(real=RP.draw_diner93, real_fg=RP._diner_table, night=RP.diner93_night, spots={'left': (800, 1010, 1.1), 'right': (1280, 1010, 1.1)}),
+ 'night/restaurant': dict(real=RP.draw_restaurant, real_fg=RP._rest_table, night=RP.restaurant_night, spots={'left': (760, 1060, 1.18), 'right': (1160, 1060, 1.18)}),
+ 'night/datacenter': dict(real=RP.draw_datacenter, night=RP.datacenter_night, spots={'aisle': (960, 700, .5), 'near_left': (620, 1010, .95), 'near_right': (1280, 1010, .95)}),
  'day/living':     dict(fn=DS.living_room, spots={'left': (600, 975, .98), 'right': (860, 985, .98)}),
  'day/kitchen':    dict(fn=DS.kitchen, spots={'center': (600, 1000, 1.0)}),
  'day/bank':       dict(fn=DS.bank, spots={'left': (760, 1020, 1.0), 'right': (1120, 1025, 1.0)}),
@@ -118,7 +141,7 @@ def _src_hash():
     folder = pathlib.Path(__file__).parent
     h = hashlib.md5()
     for p in ('sets_src/night_scenes.py', 'sets_src/day_scenes.py', 'sets_src/sales_floor.py',
-              'sets_src/boardroom.py', 'sets_src/courtroom.py', 'sets_src/documentary_locations.py', 'looks.py', 'kit.py', 'sets.py'):
+              'sets_src/boardroom.py', 'sets_src/courtroom.py', 'sets_src/documentary_locations.py', 'sets_src/real_places.py', 'sets_src/real_places_dc.py', 'sets_src/real_places_study.py', 'sets_src/real_places_ipo.py', 'logos.py', 'looks.py', 'kit.py', 'sets.py'):
         h.update((folder / p).read_bytes())
     for path in sorted((folder / 'story_assets').rglob('*.py')):
         h.update(path.read_bytes())
@@ -128,6 +151,19 @@ def _build(name):
     cfg = SETS[name]; kind = name.split('/')[0]
     if name == 'night/sales_floor':
         return SF.build(), None
+    if 'real' in cfg:                                   # real place: flat real colours, then our brand night pass (CLAUDE.md 3d)
+        surf = skia.Surface(W, H); cv = surf.getCanvas(); cv.clear(skia.ColorWHITE); cfg['real'](cv)
+        a = surf.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[..., :3].astype(float)
+        nt = cfg['night'](); sky = np.zeros((H, W), bool)
+        for h in nt.get('sky', ()): sky |= np.abs(a - looks.C(h)).sum(-1) < 6
+        rgb = looks.real_night(a, sky, nt.get('pools', ()), nt.get('glows', ()), nt.get('spot_gold', ()), nt.get('keep', ()),
+                               src_cols=nt.get('src_cols')).astype(np.uint8)
+        base = np.dstack([rgb, np.full((H, W), 255, np.uint8)]); fg = None
+        if 'real_fg' in cfg:                            # things in FRONT of the actors (tables): same pixels, masked
+            fs = skia.Surface(W, H); fc = fs.getCanvas(); fc.clear(skia.ColorTRANSPARENT); cfg['real_fg'](fc)
+            mask = fs.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[..., 3]
+            fg = np.dstack([rgb, mask])
+        return base, fg
     if 'draw' in cfg:
         room = skia.Surface(W, H)
         canvas = room.getCanvas()

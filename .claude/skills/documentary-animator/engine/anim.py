@@ -94,6 +94,18 @@ def flag(c, kind, cx, cy, w, h, t=0.0, style=None):
         x0 = cx - w / 2 + i * sw; u = i / n; dy = math.sin(u * 6 + t * 4) * h * .04 * u; shade = 1 - .12 * (math.sin(u * 6 + t * 4) * .5 + .5) * u
         def P(hexc):
             r_, g_, b_ = (int(hexc[k:k + 2], 16) for k in (1, 3, 5)); return (r_ * shade, g_ * shade, b_ * shade)
+        if kind in ('china', 'singapore', 'malaysia'):   # national flags (allowed exception to the no-green / colour rules)
+            if kind == 'china': cc = '#DE2910'
+            elif kind == 'singapore': cc = '#EF3340'
+            else: cc = '#CC0001'
+            if kind == 'singapore':
+                c.drawRect(skia.Rect(x0, cy - h / 2 + dy, x0 + sw + .8, cy + dy), fp(P('#EF3340'))); c.drawRect(skia.Rect(x0, cy + dy, x0 + sw + .8, cy + h / 2 + dy), fp(P('#FFFFFF')))
+            elif kind == 'malaysia':
+                for k in range(14):
+                    y0 = cy - h / 2 + k * h / 14 + dy; c.drawRect(skia.Rect(x0, y0, x0 + sw + .8, y0 + h / 14 + .8), fp(P('#CC0001' if k % 2 == 0 else '#FFFFFF')))
+                if u < .5: c.drawRect(skia.Rect(x0, cy - h / 2 + dy, x0 + sw + .8, cy - h / 2 + dy + h * 8 / 14), fp(P('#010066')))
+            else: c.drawRect(skia.Rect(x0, cy - h / 2 + dy, x0 + sw + .8, cy + h / 2 + dy), fp(P(cc)))
+            continue
         if kind == 'italy':
             cc = col['green'] if u < 1 / 3 else col['white'] if u < 2 / 3 else col['red']
             c.drawRect(skia.Rect(x0, cy - h / 2 + dy, x0 + sw + .8, cy + h / 2 + dy), fp(P(cc)))
@@ -103,6 +115,16 @@ def flag(c, kind, cx, cy, w, h, t=0.0, style=None):
                 c.drawRect(skia.Rect(x0, y0, x0 + sw + .8, y0 + h / 13 + .8), fp(P(cc)))
             if u < .42:
                 c.drawRect(skia.Rect(x0, cy - h / 2 + dy, x0 + sw + .8, cy - h / 2 + dy + h * 7 / 13), fp(P(col['blue'])))
+    if kind == 'china':   # one big star + four small, simplified
+        def star(x, y, r, rot=0):
+            pts = [skia.Point(x + (r if k % 2 == 0 else r * .4) * math.cos(math.radians(-90 + rot + k * 36)), y + (r if k % 2 == 0 else r * .4) * math.sin(math.radians(-90 + rot + k * 36))) for k in range(10)]
+            c.drawPath(skia.Path.Polygon(pts, True), fp('#FFDE00'))
+        star(cx - w * .33, cy - h * .2, h * .16)
+        for i, (dx, dy2) in enumerate(((-.17, -.38), (-.1, -.26), (-.1, -.1), (-.17, .02))): star(cx + w * dx, cy + h * dy2, h * .055, 20 * i)
+    if kind == 'singapore':
+        c.drawCircle(cx - w * .3, cy - h * .25, h * .16, fp('#FFFFFF')); c.drawCircle(cx - w * .26, cy - h * .25, h * .15, fp('#EF3340'))
+    if kind == 'malaysia':
+        c.drawCircle(cx - w * .3, cy - h * .2, h * .17, fp('#FFCC00')); c.drawCircle(cx - w * .27, cy - h * .2, h * .15, fp('#010066'))
     if kind == 'usa':
         for r_ in range(4):
             for k in range(5): c.drawCircle(cx - w / 2 + w * .05 + k * w * .075 + (r_ % 2) * w * .035, cy - h / 2 + h * .07 + r_ * h * .12, w * .012, fp(col['white']))
@@ -144,7 +166,7 @@ def newspaper(c, x, y, t, masthead, headline, sub=None, dur=.7):
     """Newspaper spins in and lands (classic film headline). Use the framed stage behind it."""
     k = ease_out(min(max(t / dur, 0), 1)); sc = lerp(.05, 1, k); rot = lerp(720, -3, k)
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(sc, sc)
-    rect(c, -560, -380, 560, 380, PAPER, 6); Wd.text(c, masthead.upper(), 0, -280, 90, NAVY, F_TITLE, 'center')
+    rect(c, -560, -380, 560, 380, PAPER, 6); ms = min(90, 90 * 1000 / max(Wd._font(F_TITLE, 90).measureText(masthead.upper()), 1)); Wd.text(c, masthead.upper(), 0, -280, ms, NAVY, F_TITLE, 'center')
     c.drawRect(skia.Rect(-520, -250, 520, -244), fp(NAVY)); c.drawRect(skia.Rect(-520, -236, 520, -232), fp(NAVY))
     for i, ln in enumerate(Wd.wrap(headline.upper().split(), F_LABEL, 96, 1000)): Wd.text(c, ' '.join(ln), 0, -130 + i * 100, 96, NAVY, F_LABEL, 'center')
     if sub: Wd.text(c, sub, 0, 240, 40, NAVY, F_TYPE, 'center')
@@ -288,3 +310,25 @@ def stamp_shake(hit):
     global _SHAKE_CANVAS
     if _SHAKE_CANVAS is None: _SHAKE_CANVAS = skia.Surface(4, 4)
     return lambda t: Wd.stamp(_SHAKE_CANVAS.getCanvas(), 'x', 0, 0, t - hit)
+
+
+def subscribe_next(c, t, next_title='PART 2', line='SUBSCRIBE SO YOU DON\'T MISS IT', series=None):
+    """Short end card instead of the end screen (owner, Nvidia Files): 'NEXT: <part>' + a subscribe button that gets 'pressed'
+    and a bell that rings. Navy / gold / white only."""
+    Wd.framed_bg(c)
+    if series: Wd.text(c, series.upper(), W / 2, 230, 50, '#9DB0DA', F_LABEL, 'center')
+    k = pop(K(t, .1, .4))
+    if k > 0:
+        c.save(); c.translate(W / 2, 400); c.scale(k, k); Wd.text(c, 'NEXT:', 0, -40, 70, GOLD, F_LABEL, 'center')
+        for i, ln in enumerate(Wd.wrap(next_title.upper().split(), F_TITLE, 96, 1500)): Wd.text(c, ' '.join(ln), 0, 70 + i * 104, 96, WHITE, F_TITLE, 'center', stroke=12)
+        c.restore()
+    kb = pop(K(t, .9, .4)); press = 1 - .1 * math.sin(math.pi * K(t, 1.8, .3))
+    if kb > 0:
+        c.save(); c.translate(W / 2 - 60, 820); c.scale(kb * press, kb * press)
+        rect(c, -260, -64, 260, 64, GOLD, 7, r=20); Wd.text(c, 'SUBSCRIBE', 0, 22, 66, NAVY, F_LABEL, 'center'); c.restore()
+        ang = math.sin(t * 18) * 18 * K(t, 2.1, .1) * (1 - K(t, 3.0, .6))
+        c.save(); c.translate(W / 2 + 290, 800); c.rotate(ang)
+        p = skia.Path(); p.moveTo(-40, 40); p.quadTo(-44, -40, 0, -46); p.quadTo(44, -40, 40, 40); p.close(); c.drawPath(p, fp(WHITE)); c.drawPath(p, ink(6))
+        circ(c, 0, 52, 11, WHITE, 5); c.restore()
+        if t > 2.1: [c.drawArc(skia.Rect(W / 2 + 290 - r_, 800 - r_, W / 2 + 290 + r_, 800 + r_), a0, 40, False, ink(7, GOLD, int(255 * (1 - K(t, 3.0, .6))))) for r_ in (80, 110) for a0 in (-60, 200)]
+    if t > 1.2: Wd.text(c, line, W / 2, 980, 46, '#9DB0DA', F_LABEL, 'center')

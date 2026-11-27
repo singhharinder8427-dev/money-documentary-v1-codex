@@ -1,6 +1,6 @@
 ---
 name: documentary-animator
-description: "Turns a finished documentary script (from the documentary-script skill) into the rendered long-form 16:9 animated video for the money documentary channel, in the LOCKED house style: rectangular-head glossy cast, night-print sets for story parts, day-print sets for lessons and courtroom scenes, locked fonts and navy/gold/orange palette, code-made music and SFX, ElevenLabs narrator + Kokoro character voices, 1920x1080 30 fps 24 Mbps. Use when the owner asks to animate / render / make the video for a script, make a test video, or names this skill. Always asks the owner whether to render on their PC or in the cloud before rendering."
+description: "Turns a finished documentary script (from the documentary-script skill) into the rendered long-form 16:9 animated video for the money documentary channel, in the LOCKED house style: rectangular-head glossy cast, night-print sets for story parts, day-print sets for the lesson part, locked fonts and navy/gold/orange palette, code-made music and SFX, ElevenLabs narrator + Kokoro character voices, 1920x1080 30 fps 24 Mbps. Use when the owner asks to animate / render / make the video for a script, make a test video, or names this skill. Always asks the owner whether to render on their PC or in the cloud before rendering."
 ---
 
 # Documentary animator (house style, locked)
@@ -12,22 +12,35 @@ fonts, sets or looks without the owner's say-so.
 Built on the drawing kit and pipeline of the **"Claude 2D Animation Long Form" skill, made by aivxer** (keep this
 credit), heavily modified for this channel.
 
-## Before anything else: read `FIXES.md`
+## Before anything else: follow `CLAUDE.md` (repo root)
+The owner's 7-point workflow in `CLAUDE.md` governs every video: (1) first read the whole repo, all skills and engine
+files and past videos; (2) ask script own / research / idea, the video length and PC vs cloud; (3) when the script is
+final, plan new characters (real person -> 2D character in our brand kit; role characters with their attire, e.g. a
+judge with robe + gavel), places (cafe, shop, airport, police station, bus stand, courtroom) and props, and build them
+first; (4) Ponzi-standard shot plan, and ask whether to add the end screen; (5) never render anything - videos, Shorts,
+stills, contact sheets - without the owner's consent; (6) 3 thumbnail variations from the owner's references;
+(7) only ever commit/push to `money-documentary-v1`. Where this file differs, `CLAUDE.md` wins.
+
+## Then read `FIXES.md`
 `FIXES.md` (in this folder) holds the owner's feedback from the first test render. Until every item there is done
 and the owner has approved the result, apply those instructions on every video. Standing rules from it:
 **music level stays as it is; sound effects quieter; typed text always uses a real typewriter sound.**
 
 ## Hard rules
+- **New places / offices / streets / company buildings / prop scenes = real-colour night look (CLAUDE.md 3d, locked 22 Nov 2026):**
+  draw the real place flat in its real colours in `engine/sets_src/real_places.py`, then `looks.real_night` puts the navy
+  night, dots, light pools and dark-navy vignette on it; register with `real=` + `night=` in `sets.py` (example `night/nvidia_hq`).
 
-1. **Wait for explicit approval before the full render.** Open the reviewed stills on the owner's Windows PC,
-   share their full local paths and opening cut timings, and wait for the owner to see and approve them.
-   Confirm Windows PC or cloud for each full render.
+1. **Ask before every render:** for each new video ask the owner at project start: *render on your Windows PC or in
+   the cloud?* Never assume, never reuse the last answer. **And never start any render (video, Shorts, stills, contact
+   sheets) without the owner's explicit OK** - build the shots first, then ask. Also ask every video: *how long should
+   it be?* and *add the end screen, or skip it?*
 2. **Never save, commit or push** anything without the owner's explicit permission. After every change, **ask the owner: "save now or later?"**
 3. **Locked style only** (BRAND.md):
    - Cast: rectangular head with curved chin, neck, rectangle body, trouser legs + shoes, ball hands, pupil eyes,
      glossy, drawn crisp on top of the backgrounds (never through the print pass, never grained).
-   - Story parts (hook, Ch1-Ch4, twist, ending) default to **night-print** sets. The lesson part (Ch5 "your wallet")
-     and all courtroom scenes use **day-print** sets.
+   - Story parts (hook, Ch1-Ch4, twist, ending) use **night-print** sets; the lesson part (Ch5 "your wallet") uses
+     **day-print** sets.
    - Colours: gold `#FCA311` = money / brand; orange `#F35B04` = losses only, always with a minus sign or a down
      arrow; gains in navy/white with an up arrow; **no green anywhere** (only exception: real national flags,
      e.g. in `anim.map_route(flag_a=..., flag_b=...)`, keep their true colours); gold and orange never touch.
@@ -46,7 +59,6 @@ and the owner has approved the result, apply those instructions on every video. 
    **Signature parts always stay the same:** the night/day print looks, palette, fonts, vignette, captions, character
    drawing style, title/chapter/text cards + typewriter, counters, stamps, the red-flags board, outro + end screen,
    and the animation tools (filled with each story's own content).
-   **Company marks:** add the house version where a logo helps identify a real company in the shot. Draw an original, simplified 2D mark with roughly 60% resemblance in the Dirty Dollar palette. Use natural placements such as relevant hardware, signage, packaging, and screens. See `BRAND.md`.
    **Real people:** design each real person's character from their real traits - face cut
    (`face_shape=(width, height)`), hair style + colour (`hair`, `hair_part`), facial hair (`moustache_style`), glasses,
    build/height (scale), signature outfit and props (e.g. Ponzi's boater + gold cane via `kit.cane`) - add it to
@@ -88,39 +100,30 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
    word timings) and makes every character line with that character's fixed Kokoro voice (`engine/voices.py`
    `CHARACTER_VOICES`). Without a narration file, narrator lines get a temporary Kokoro voice so work can start.
    Watch the log for `NOT MATCHED` lines and Kokoro OOV warnings (add the word to `lex_extra.txt`).
-4. **Shot list** - follow the original V1 [full Ponzi shot plan](../../../videos/ponzi-full/shots.py) and `FIXES.md`.
-   Plan the first 10 seconds cut by cut with start/end times, framing, character or prop, and the action in each
-   image. Start in the middle of story action. Give each sentence a visual and split a voice cue into multiple
-   pictures when needed. Cut to a genuinely new picture every 2-3 seconds in the hook. Across the episode, use
-   character action and reactions, story-specific props, and changes of angle and scale to carry the narration.
-5. **Creative quality check (mandatory, by Claude)** - render 3 frames per shot (start / middle / end) into ONE
+4. **Shot list** - copy `template/shots.py` to the video folder and write **one picture per sentence** (rules below).
+5. **Creative quality check (mandatory, by Claude) - follow `QA_CHECKLIST.md` (repo root) item by item every time** - run `python <skill>/make_video.py qa` (3 frames per shot with the REAL camera zoom/pan, HUD and captions -> `out/qa_sheet_N.jpg`; `QA_ONLY=n012,n013` re-checks only changed shots). Never skip it, never render before it. It means: render 3 frames per shot (start / middle / end) into ONE
    compact sheet and review every shot against this checklist; fix everything before the owner renders:
    - **Mistakes:** cut-off text or props, overlaps, empty first frames, characters hidden or too small, tables/props
      not readable, wrong colours (orange only for losses, no green), facts on screen that the script doesn't support.
-   - **Pacing and variation:** review neighboring shots in order with the measured cut timings. Check the first
-     10 seconds cut by cut. Zooms, lighting changes, and changing captions on the same composition do not count
-     as new pictures. Look for repeated action, framing, staging, and runs of similar cards or graphics.
+   - **Repetition:** no two shots in a row with the same composition; a new picture every 2-3 s (hook especially).
    - **Look:** dots subtle (not dominant), vignette on scene shots, framed stage for diagrams/documents.
-   - **Clarity:** check what each character, prop, and graphic contributes. Keep the cast focused and simplify
-     any crowded shot. Let an effective scene hold while the action develops.
-   - **Creativity:** for each shot, ask what would make the moment more engaging or clearer. Add a relevant
-     character action, prop interaction, reaction, or detail shot where it strengthens the story.
+   - **Creativity:** for every shot ask "would adding something make this more interesting, immersive or
+     eye-catching?" (a story-specific prop, a light sweep, a hand action, a detail close-up, a camera move) - add it.
+   - **Camera crop:** every pop label / tag / counter must be in `hud` (screen space) or placed where the zoomed camera still shows it; check the START and END frames, not just the middle. Every graphic needs visible motion for its whole shot (drift, pulse, orbit, sway), not one fixed pose.
    - Keep usage low: one compact sheet per round; after fixes re-check only the changed shots.
-   Tell the owner what was found and changed. Open the final review sheets on their Windows PC and share the full
-   paths, the first 10 seconds of cut timings, and the timing of any longer holds. Wait for explicit approval of
-   the episode stills after the owner has viewed them. Approval of a script, character, or prop covers that item.
-6. **Full render** - after the owner approves the stills and confirms PC or cloud, use `make_video.py render`
-   for the approved version (one MP4 per shot). If picture changes after approval, show the updated stills and
-   get approval again before rendering the changed shots.
+   Then tell the owner what was found and changed.
+6. **Ask PC or cloud**, then **render** - `make_video.py render` (one MP4 per shot, all CPU cores).
+   On the PC the owner runs the same commands; give them the exact commands in separate `bash` blocks.
 7. **Audio** - `make_video.py audio`: cleaned voices (narrator vs character chain, character level-matched to the
    narrator), code music from the mood map, SFX, ducking, two-pass loudnorm to -14 LUFS.
 8. **Final** - `make_video.py final` -> `out/final.mp4` + `out/frames.jpg` (one frame every 7 s). Check the sheet.
 9. **Check** - `make_video.py check`: transcript of the mix vs the script (aim > 0.9). Claude cannot hear or watch:
    tell the owner to watch once for timing.
-10. **Thumbnail prompt** - after the final render, use the `thumbnail-prompt` skill to give the owner one detailed, copy-ready prompt with the approved character and Dirty Dollar branding. The owner returns the prompt to the assistant for image generation.
+10. **Thumbnail** - Claude draws it with the engine and the video's own character (`thumbnail-prompt` skill).
 11. **Credits** - the typewriter key sounds are a real recording (CC BY 4.0): put the line from
    `assets/typewriter/ATTRIBUTION.md` in every video's description.
-12. **Deliver** - send the MP4 (or the PC commands), with: length, what is in it, facts not checked, dramatised
+12. **Thumbnail prompts (optional backup)** - write 2-3 prompts with the `thumbnail-prompt` skill.
+13. **Deliver** - send the MP4 (or the PC commands), with: length, what is in it, facts not checked, dramatised
     lines, and anything to watch for.
 
 ## Publishing checklist (every video)
@@ -136,34 +139,24 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
 
 ## Shot rules (retention)
 
-- **Build around story beats.** Vary what the viewer sees and what happens on screen. Choose from a wide
-  establishing shot, a close reaction, an action in progress, a story-specific prop, or a graphic according to
-  what the beat needs. Let an action or reaction carry the scene across narration lines when it reads well.
-- **Keep the cast focused.** Reuse established characters and introduce a new person when their role clarifies
-  the story. A single character or a prop can carry a beat. Use a group when the group itself matters.
-- **Use graphics and cards selectively.** Give them screen time when they clarify a relationship, comparison,
-  or key figure, or provide a meaningful structural pause. When a scene, action, or readable prop already
-  communicates the point, let it carry the explanation.
+- **One picture per sentence**; something new every 20-30 s (card, counter, stamp, chart, dialogue, place jump).
 - Every shot moves: push-in 5-10% (`zoom=(1.0, 1.07)`), small rotate on desk shots, whip on place jumps, shake on
   stamp hits. Never a frozen frame.
 - **Hook:** start in the middle of the action on a night set, a counter or stamp in the first 5 s, title card after
   the hook (sound logo plays automatically).
-- **Script line flags:** `card: true` marks a candidate for a typed text card. Choose it when the words deserve
-  their own frame. Use `widgets.counter` for figures that benefit from a count-up (orange + minus + down arrow
-  for losses; ticks + ding / low tone are added automatically). Chapter changes use a `chapter:N` shot
-  (navy, Alfa Slab, gold rule).
+- **Script line flags:** `card: true` -> full-screen typed text card (`shots.card('text', ...)`, gold for the key
+  word); `counter` -> `widgets.counter` (orange + minus + down arrow for losses; ticks + ding / low tone are added
+  automatically). Chapter changes -> chapter card (navy, Alfa Slab, gold rule) - add a `chapter:N` shot.
 - **Dialogue moments:** two characters, close-ups or a wide two-shot; the speaker's mouth follows its voice clip
   (`Actor.say(tl, line_id, mouths)` with `mouths = tl.mouths()`).
-- **Midpoint twist:** stage the reveal in whichever format makes it land. The music cuts to silence with a
-  low boom (automatic from the `TWIST` beat).
-- **Ch5 "your wallet":** use day sets (`day/...`) and show the practical takeaway clearly. A chart, counter,
-  sticky note, or card can help when the takeaway calls for it.
-- **Ending:** return to the opening set for the callback. Hold on the final question through a scene or text card,
-  then `anim.outro` (sound logo) and
+- **Midpoint twist:** text card; the music cuts to silence with a low boom (automatic from the `TWIST` beat).
+- **Ch5 "your wallet":** day sets (`day/...`), charts (`widgets.bar_chart`, `line_chart`), counters per American,
+  one practical takeaway on a sticky note or card.
+- **Ending:** return to the opening set (callback); final-question text card held, then `anim.outro` (sound logo) and
   `anim.end_screen` (~18 s). The timeline adds these automatically (`'outro'`, `'endscreen'` markers); the music
   resolves on a final chord and a soft bed plays under the end screen.
-- **Lesson part:** use a step-by-step red-flags board when the viewer needs to see the points build or compare.
-- **Story animations** (`anim`) are available for beats that call for a specific action, such as a hand slam or a stamp.
+- **Lesson part:** always a red-flags / how-to-spot-it board where the points pop in one by one with the narrator.
+- **Use the story animations** (`anim`) often: a hand slam, a stamp, a chart or a prop every 20-30 s.
 - **Captions:** small burned-in captions are added to every shot automatically (`engine/captions.py`; bottom centre,
   current word in gold; skipped on typed text cards). `final` also writes `out/captions.srt` for YouTube CC.
   `CAPTIONS=0` turns them off.
@@ -177,19 +170,10 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
 | `core` | `W, H, FPS`, palette constants, locked fonts (`F_COUNTER`, `F_TITLE`, `F_TYPE`, `F_LABEL`) |
 | `kit` | `draw_char` (locked character) + poses `down pocket hip present gesture chin hat hold push point phone facepalm cheer shrug cross wave count`, hair `bald slick silver bob curly buzz bun long`, outfits `suit open sweater hoodie`, eyes `dot half wide closed`, mouths `smile smirk flat o mid open grit`, `walk_legs`, `hand_pos` |
 | `cast` | `CAST` (locked: ceo, analyst, worker, banker, investor; archetypes: saver, grad, scammer, agent, reporter, retiree), `person(base, **changes)` for new people |
-| `sets` | `get_set(name)` -> `.draw(c, back=[...], front=[...])`, `.spots`, `.rim`, `.light`. Night: `night/office` `night/trading` `night/sales_floor` `night/investigation_room` `night/desk` `night/street` `night/kitchen`. Day: `day/living` `day/kitchen` `day/bank` `day/boardroom` `day/courtroom` `day/suburban_home` `day/hotel_ballroom` `day/street` `day/lesson`. Where a set has a furniture layer, actors in `back` stand behind it. Cached in `.cache/sets/` |
-
-See the [approved sales floor](../../../environments/sales-floor/README.md) for the staging example and reusable workstation props.
-
-The [approved sets and paper-trail props](../../../graphics/approved-sets-and-props/README.md) include full-size references, actor spots, and the Ponzi courtroom staging example.
-
-The [story asset library](../../../graphics/story-assets/README.md) lists 22 additional set keys, paper and screen props, furnishings, and seven supporting characters.
-
-See the [approved daytime boardroom](../../../daytime/boardroom/README.md) for the table layer and actor placement.
+| `sets` | `get_set(name)` -> `.draw(c, back=[...], front=[...])`, `.spots`, `.rim`, `.light`. Night: `night/office` `night/trading` `night/desk` `night/street` `night/kitchen`. Day: `day/living` `day/kitchen` `day/bank` `day/street` `day/lesson`. Desks/tables are a front layer: actors in `back` stand behind them. Cached in `.cache/sets/` |
 | `actor` | `Actor(who, x, y, s, face=, light=, rim=)` with `.pose(t, arms)`, `.expression(t, ...)`, `.walk_to(t0, t1, x1)`, `.say(tl, id, mouths)`; idle bob, blink, squash, overshoot built in |
 | `widgets` | `framed_bg` (owner's framed stage), `paper_card`, `big_label`, `arrow`, `text_card`, `chapter_card`, `title_card`, `counter`, `stamp` (returns shake), `pop_label`, `lower_third`, `place_tag`, `sticky`, `document`, `bar_chart`, `line_chart`, `bill`, `coin`, `cash_stack`, `gold_bar`, `falling_money`, `polaroid` |
 | `anim` | story animations: `hand_slam` (cash / paper / sticky, returns shake), `pyramid` (Ponzi diagram), `calendar` (tear-off countdown), `map_route`, `handcuffs`, `newspaper` (spin-in), `phone_ring`, `ledger`, `envelope`, `prison_bars`, `sleeve`, `police_car`, `phone_screen`, `coin_rain`, `queue` (line of people waiting at a door; `worried=`, `phones=`, `cast=`), `held` (cash / glowing phone in the queue's hands, as overlay), `stamp_shake(hit)` (camera shake for a stamp hit), `outro`, `end_screen` |
-| `explainers` | Timed evidence inset, border highlight, port pulses with grouped movement, goods-to-routes reveal, masked place label, portrait reveal and callback, selective emphasis, and object-first process |
 | `shots` | `wide(set, back, front, overlay, t0)`, `closeup(set, actor, focus)` (actor s~2.15, feet y~1390), `card(kind, dur, ...)`, `desk(overlay)`, `plain(overlay)` (framed stage by default) |
 | `render` | `render_shot` (24 Mbps), `still`, `contact_sheet`, `join`, `mux`, `frame_sheet` |
 | `audio` | mood music (`suspense`, `twist`, `lesson`, `ending`), SFX set (`SFX`), `sound_logo`, `voice_chain`, `mix` (-14 LUFS). Real tracks can replace a mood: put `music_<mood>.wav` in the video folder |
@@ -198,47 +182,6 @@ See the [approved daytime boardroom](../../../daytime/boardroom/README.md) for t
 
 Character scale guide: wide shot s 0.9-1.1 (feet y 950-1070), street s 0.5-0.6, close-up s 2.15 (feet y 1390).
 Use the set's `rim` and `light` for its actors (night: blue rim, key from the left; day: warm rim, key from the right).
-
-## Approved explainer overlays (styles 7–14)
-
-In a shot's `draw(canvas, time)` function, draw the story's background first and pass the shot-local time in
-seconds to the overlay. Use `widgets.framed_bg` for diagrams and the matching daytime or night-print set for
-place labels. The drawing callbacks supply story-specific labels, locations, icons, and evidence.
-
-| Style | Engine call | Use |
-|---|---|---|
-| 7 · Evidence inset | `explainers.evidence_inset` | Pass the connector points, the inset's pivot, and a document callback. Use its `highlight` progress to emphasize the relevant line. Keep the parent graphic readable while the inset opens. |
-| 8 · Animated border highlight | `explainers.border_highlight` | Pass a projected outline and a label callback. Repeat the first point at the end when the outline is closed. |
-| 9 · Port pulses and grouped movement | `explainers.port_pulses` | Pass a route, timed port markers, and drawing callbacks for ports and vessels. Adjust `group_size` and `spacing` for the shot. |
-| 10 · Goods-to-routes reveal | `explainers.goods_to_routes` | Pass the opening goods, route paths, and callbacks for goods and destinations. Draw the common hub at the same position through the transition. |
-| 11 · Masked place label | `explainers.masked_place_label` | Draw the complete place label in a callback. Supply its bounds and set when it opens, holds, and retracts. |
-
-The approved examples and four review frames per style can be regenerated with the installed Skia kit and fonts.
-From the repo root in PowerShell, use `D:\pyenv\Scripts\python.exe -B graphics/style-review/render_additional_previews.py "$env:TEMP\dirty-dollar-styles-07-to-11"`.
-See the example functions for complete map, inset, and label layouts. [Preview script](../../../graphics/style-review/render_additional_previews.py)
-
-**12 · Portrait reveal and callback.** Draw the approved character as a crisp `explainers.PORTRAIT_SIZE` image and
-pass it to `explainers.portrait_reveal`, with a callback for the name and role in the frame's local coordinates.
-Reuse the same image and nameplate in `explainers.portrait_callback` later in the story. Give it a document
-callback and a connector that ends next to the relevant field. The document callback receives separate progress
-values for the page reveal and the field highlight. Use the person's verified name, role, and evidence in a real story.
-
-From the repo root in PowerShell, regenerate the Style 12 stills with
-`D:\pyenv\Scripts\python.exe -B graphics/style-review/render_portrait_preview.py "$env:TEMP\dirty-dollar-portrait"`.
-Add `--motion` for the silent preview with FFmpeg on `PATH`. [Portrait preview script](../../../graphics/style-review/render_portrait_preview.py)
-
-**13 · Selective emphasis.** Give `explainers.selective_emphasis` the full group and the index of the item to
-highlight. Its drawing callback receives separate emphasis and inactive values. Keep every label readable while
-the active subject gains the gold accent. For a portrait group, use `muted_portrait_paint` and `emphasis_portrait_card`
-with `EMPHASIS_PORTRAIT_SIZE` images. Use the optional note to explain why the selected item matters.
-
-**14 · Object-first process.** Give `explainers.object_first_process` the completed object, its opening and final
-poses `(x, y, scale)`, the ordered steps, and the arrow positions. Let the viewer see the completed object before
-it moves aside. Keep the same object visible at the end of the flow while its steps appear in order.
-
-From the repo root in PowerShell, regenerate the Style 13 and 14 stills with
-`D:\pyenv\Scripts\python.exe -B graphics/style-review/render_emphasis_and_process.py "$env:TEMP\dirty-dollar-styles-13-and-14"`.
-Add `--motion` for the silent preview with FFmpeg on `PATH`. [Styles 13–14 preview script](../../../graphics/style-review/render_emphasis_and_process.py)
 
 ## Speed
 
