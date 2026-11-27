@@ -175,7 +175,7 @@ def draw_char(c, x, y, s, spec, face=0.0, eyes='dot', mouth='smile', brow=0.0, b
         side = -1 if hx0 < 0 else 1
         sh = skia.Path(); sh.addRRect(skia.RRect.MakeRectXY(skia.Rect(x1 - 22 + side * 8, y1 - 4, x1 + 22 + side * 8, y1 + 16), 9, 9)); shape(c, sh, spec.get('shoes', '#23201E'), lw)
     c.translate(0, -bob); c.scale(1 + squash * .6, 1 - squash)
-    if spec.get('hair') in ('bob', 'long'):   # back of the hair sits behind the neck and body
+    if spec.get('hair') in ('bob', 'long', 'long_layers'):   # back of the hair sits behind the neck and body
         c.save(); c.translate(0, HEAD_CY); c.rotate(tilt); bk = skia.Path(); bot = 96 if spec['hair'] == 'bob' else 190
         bk.addRRect(skia.RRect.MakeRectXY(skia.Rect(-R - 16, -R - 6, R + 16, bot), 44, 44)); shape(c, bk, spec.get('hair_col', '#1C1B22'), lw); c.restore()
     nk = skia.Path(); nk.addRRect(skia.RRect.MakeRectXY(skia.Rect(-22, HEAD_CY + 70, 22, BODY_TOP + 16), 8, 8)); shape(c, nk, spec['skin_d'], lw)
@@ -237,6 +237,13 @@ def draw_char(c, x, y, s, spec, face=0.0, eyes='dot', mouth='smile', brow=0.0, b
         lp2 = skia.Path(); lp2.moveTo(-26, BODY_TOP - 6); lp2.lineTo(0, BODY_TOP + 108); lp2.lineTo(26, BODY_TOP - 6); c.drawPath(lp2, ink(lw * .7, spec['lanyard']))
         rect(c, -17, BODY_TOP + 104, 17, BODY_TOP + 146, '#F4EFE2', lw * .5, r=4); c.drawRect(skia.Rect(-11, BODY_TOP + 112, 11, BODY_TOP + 124), fp(spec['lanyard']))
      c.restore(); c.drawPath(body, ink(lw))
+    if spec.get('necklace'):
+        chain = skia.Path()
+        chain.moveTo(-37, BODY_TOP + 10)
+        chain.cubicTo(-24, BODY_TOP + 50, 24, BODY_TOP + 50, 37, BODY_TOP + 10)
+        c.drawPath(chain, ink(lw * .45, spec['necklace']))
+        for stone_x, stone_y, radius in ((-16, 34, 4), (0, 39, 6), (16, 34, 4)):
+            circ(c, stone_x, BODY_TOP + stone_y, radius, spec['necklace'], lw * .38)
     def _draw_arm(side, a):
         e, h, show = _arm(a); m = 1 if side < 0 else -1
         sx, sy = SHOULDER[0] * m, SHOULDER[1]; ex, ey, hx_, hy_ = e[0] * m, e[1], h[0] * m, h[1]
@@ -307,6 +314,31 @@ def draw_char(c, x, y, s, spec, face=0.0, eyes='dot', mouth='smile', brow=0.0, b
         cap.moveTo(-R - 10, -R - 10); cap.lineTo(R + 10, -R - 10); cap.lineTo(R + 10, top + 30); cap.cubicTo(R - 20, top, -R + 20, top, -R - 10, top + 30); cap.close()
         c.drawPath(cap, fp(hcol)); c.drawPath(cap, ink(lw * (0.7 if hair == 'buzz' else 0.9))); c.restore()
     c.drawPath(head, ink(lw))
+    if hair == 'long_layers':
+        part = -23 + face * 12
+        fringe = skia.Path()
+        fringe.moveTo(part, -R - 10)
+        fringe.cubicTo(-101, -R - 24, -125, -66, -115, 22)
+        fringe.cubicTo(-111, 79, -129, 130, -106, 169)
+        fringe.cubicTo(-73, 152, -65, 112, -77, 58)
+        fringe.cubicTo(-87, -8, -78, -64, part, -80)
+        fringe.cubicTo(21, -72, 65, -50, 77, -8)
+        fringe.cubicTo(91, 48, 74, 119, 105, 166)
+        fringe.cubicTo(130, 131, 107, 86, 120, 22)
+        fringe.cubicTo(131, -52, 99, -112, 48, -119)
+        fringe.quadTo(8, -125, part, -R - 10)
+        fringe.close()
+        shape(c, fringe, hcol, lw)
+        for start, control, end in (
+            ((-71, -92), (-113, -36), (-99, 46)),
+            ((-102, 64), (-96, 122), (-107, 147)),
+            ((part + 33, -103), (93, -87), (105, 9)),
+            ((95, 45), (90, 103), (107, 141)),
+        ):
+            strand = skia.Path()
+            strand.moveTo(*start)
+            strand.quadTo(*control, *end)
+            c.drawPath(strand, ink(lw * .72, spec.get('hair_highlight', '#C29D6B')))
     if hair == 'swoop':   # tall, thick swept-up-and-over hair with a big front lock hanging over the forehead (Trump-style volume)
         fs = face * 8; hs = skia.Path(); hs.moveTo(-R - 6, -2); hs.lineTo(-R - 12, -56)
         hs.cubicTo(-R - 26, -R - 26, -60, -R - 66, 24 + fs, -R - 62); hs.cubicTo(96 + fs, -R - 60, R + 26, -R - 18, R + 12, -50); hs.lineTo(R + 6, -2); hs.lineTo(R - 12, -30)

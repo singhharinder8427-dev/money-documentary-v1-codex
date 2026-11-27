@@ -32,6 +32,8 @@ Code lives in `.claude/skills/documentary-animator/engine/` (`cast.py`, `sets.py
 | Howard Lutnick | `lutnick` | bald top, short grey sides, close-trimmed grey beard + moustache, wide ruddy face, wide grin, dark suit, white shirt, navy patterned tie (REAL, from owner's reference) | Nvidia Files Part 2 | LOCKED (23 Nov) |
 | The Officer (intel) | `intel` | dark grey-navy suit, white shirt, dark tie, gold-badge lanyard, short dark hair (generic; NOT the hi-vis Inspector) | Nvidia Files Part 2 | LOCKED (23 Nov) |
 | The Reporter (no bun) | `reporter2` | short brown bob, glasses, soft blue jacket, press lanyard (generic) | Nvidia Files Part 2 | LOCKED (23 Nov) |
+| Colette Kress | `colette_kress` | Long light-brown hair with blonde highlights and a side part, black high-neck top, silver-toned necklace. [Nvidia Newsroom portrait](https://nvidianews.nvidia.com/bios/colette-kress) | Nvidia Files Part 3 | LOCKED |
+| Harvey C. Jones | `harvey_jones` | Swept silver hair, strong brows, dark blazer and an open light-blue shirt. [Nvidia board presentation, page 9](https://s201.q4cdn.com/141608511/files/doc_presentations/2022/12/Fall-2022-Shareholder-Meetings-Presentation-%28final%29.pdf#page=9) | Nvidia Files Part 3 | LOCKED |
 
 ## Sets / places  (`engine/sets.py`, key = `get_set(name)`)
 NEW places from 22 Nov 2026 are made in the real-colour night look (CLAUDE.md 3d): flat 2D real colours -> `looks.real_night`.

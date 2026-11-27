@@ -137,3 +137,21 @@ REAL.update({
 ARCHETYPES['trader2'] = dict(ARCHETYPES['trader'], hair='curly', hair_col='#1A1414', skin='#B97A50', skin_d='#9A6038', suit='#2B4A7A', suit_d='#1F3860')
 CAST.update(REAL); CAST['trader2'] = ARCHETYPES['trader2']
 NAMES.update({'dario': 'DARIO AMODEI', 'daniela': 'DANIELA AMODEI', 'altman': 'SAM ALTMAN', 'trader2': 'THE SECOND TRADER'})
+
+# The Nvidia Files Part 3. Both designs are owner-approved and LOCKED in ASSET_LIBRARY.md.
+part3_cast = {
+    'colette_kress': dict(
+        skin='#E9BE9D', skin_d='#CA9C7C', suit='#26262D', suit_d='#171820',
+        shirt='#202028', outfit='sweater', hair='long_layers', hair_col='#9A7049',
+        hair_highlight='#D7B481', face_shape=(.94, 1.03), eye_h=.88,
+        brow_col='#795436', necklace='#C2C4CC',
+    ),
+    'harvey_jones': dict(
+        skin='#E3B798', skin_d='#C49A7F', suit='#383336', suit_d='#242126',
+        shirt='#BBCBE0', tie=None, outfit='open', hair='quiff', hair_col='#D4D1CA',
+        hair_grey='#E6E3DB', face_shape=(.98, 1.06), eye_h=.80, brow_col='#625953',
+    ),
+}
+REAL.update(part3_cast)
+CAST.update(part3_cast)
+NAMES.update({'colette_kress': 'COLETTE KRESS', 'harvey_jones': 'HARVEY C. JONES'})
