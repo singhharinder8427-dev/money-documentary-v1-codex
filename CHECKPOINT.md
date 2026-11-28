@@ -1,6 +1,11 @@
 # Checkpoint • 28 Nov 2026
 
-## Latest · The Nvidia Files, Part 3
+## Latest owner decision · Painted asset workflow (28 Nov 2026)
+
+- **Style and workflow approved.** Use the owner's future reference images for the subject and the painted **SAME DAY** artwork for the finish. The [Part 3 experiment](experiments/part3-painted-style/review.html) illustrates the approved treatment across characters, backgrounds, and props.
+- **Reuse first.** Check existing painted art, confirm consent and call count for any fresh image generation, then save the new art as reusable background or transparent layers for code-based staging and animation. The full workflow is in `CLAUDE.md` §3e and `BRAND.md`.
+
+## The Nvidia Files, Part 3 closeout
 
 - **Production complete (owner, 28 Nov 2026).** The finished video and upload package are ready. The next experiment starts only after the owner gives explicit consent for its scope.
 - Working repo is `singhharinder8427-dev/money-documentary-v1-codex` on `main`. The original `money-documentary-v1` is a read-only reference.
@@ -9,7 +14,7 @@
 - Part 3 files are under `videos/nvidia-files-part3/`. The checkout includes the script, shot plan, ending artwork, 71 Kokoro voice clips and their measured cues, plus the verified `captions.srt`.
 - **Publishing package.** [youtube.md](videos/nvidia-files-part3/youtube.md) contains the recommended title, three alternatives, description, verified chapter times, tags, upload settings, and the approved **LEARN** pinned comment.
 - **The painted thumbnail style is approved and locked.** The owner favored the original **SAME DAY** image with Jensen gripping the chair and requested a seated crown variant. Both are in the [SAME DAY comparison](videos/nvidia-files-part3/thumbnails/painted/same-day-comparison.jpg). The four painted options, upload JPEGs, PNG masters, and exact generation prompts are saved in `videos/nvidia-files-part3/thumbnails/painted/`.
-- Use the painted set for future thumbnails per `BRAND.md` and the `thumbnail-prompt` skill. The owner may want to use the character treatment in a future animation cast update.
+- Use the painted set for future thumbnails per `BRAND.md` and the `thumbnail-prompt` skill.
 - The 1.5 GB cloud master is in `videos/nvidia-files-part3/out/final.mp4` on the cloud workspace. GitHub’s standard file cap keeps the rendered master out of the checkout.
 - The owner gave five production notes for future videos after watching Part 3. Apply the standing rules in `CLAUDE.md` §4a and `QA_CHECKLIST.md`, with the feedback recorded in `.claude/skills/documentary-animator/FIXES.md` (Round 4).
 
@@ -62,7 +67,7 @@ The resulting upload file is `out/final.mp4`. In YouTube Studio, add the Part 2 
     unconfirmed facts in `videos/nvidia-files-part1/sources.md`.
 - **Next video:** Part 2 (or a new story) - start with CLAUDE.md step 2 (script / length / PC-or-cloud questions).
 
-## 2. The NEW LOOK for every new asset (locked 22 Nov 2026) - CLAUDE.md 3d
+## 2. Code-drawn real-colour night reference (locked 22 Nov 2026) - CLAUDE.md 3d
 1. Draw the real place / office / street / company building / prop scene in **flat 2D with its REAL colours**, matching the real
    one (reference photos give layout + colours; draw fresh in code, never paste or trace a photo). Code goes in
    `engine/sets_src/real_places.py` as `draw_<name>(c)` + `<name>_night()` (light pools, lamp glows, logo colours to keep, which

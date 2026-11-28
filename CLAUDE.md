@@ -67,7 +67,7 @@ approves -> lock into the library):
   and used as the main character in the video AND the thumbnail. Also every role character with their
   trademark attire/props: e.g. a judge in robes with a gavel and court bench, police officer in uniform, teller, reporter.
 - **Places.** Every story-specific location the script needs (cafe, shop, airport, police station, bus stand, courtroom,
-  office...), in the real-colour night look (rule 3d). Show the current set library so reuse vs new is the owner's choice.
+  office...), in the approved painted style for reference-based assets (rule 3e). Show the current set library so reuse vs new is the owner's choice.
 - **Props** the story needs (documents, evidence, signs, vehicles).
 The library keeps growing; never reuse the same office/street for every story.
 
@@ -89,9 +89,9 @@ first so the owner can choose reuse vs new. Never rename or change a LOCKED asse
 Imported codex assets (see the bottom of `ASSET_LIBRARY.md`) are used ONLY when the story needs them, never many at once, and each is
 restyled to our print look (with a preview for the owner) the first time it is used.
 
-## 3d. NEW ASSETS: real-colour night look (hard rule, owner-locked 22 Nov 2026)
-From now on EVERY new place, office, street, company building, room and prop scene is made in this exact way
-(reference still: `branding/real_night_look_nvidia_hq.png`, code: `engine/looks.py real_night` + `engine/sets_src/real_places.py`):
+## 3d. Code-drawn real-colour night assets (owner-locked 22 Nov 2026)
+The code-drawn set library follows the workflow shown in `branding/real_night_look_nvidia_hq.png`. The implementation
+lives in `engine/looks.py` (`real_night`) and `engine/sets_src/real_places.py`.
 1. **Draw the real place in flat 2D with its REAL colours** - same building / layout / mood as the real one (use reference
    photos for layout and colours): green grass stays green, glass, concrete, wood and the company's own colours stay as they
    are. Simple flat shapes, thin dark outlines, no gradients, no photo textures. Drawn fresh in code - never a traced or
@@ -103,9 +103,24 @@ From now on EVERY new place, office, street, company building, room and prop sce
    22 Nov 2026 - no round vignette); paper grain.
 3. Register it as a set with `real=` + `night=` in `engine/sets.py` (see `night/nvidia_hq`), show the owner a preview with
    a character in front, then add it to `ASSET_LIBRARY.md` (rule 3c).
-The Ponzi-era night-print sets stay LOCKED and reusable; every set made for The Nvidia Files was redrawn in this look and the old
-navy versions deleted. New assets ONLY use this look. Do not go back to monochrome line-art
-recreations for new places.
+The Ponzi-era night-print sets and the real-colour night sets are available in the asset library. Use §3e for new
+reference-based painted assets.
+
+## 3e. Painted assets from owner references (locked, 28 Nov 2026)
+
+When the owner sends a reference for a background, prop, character, or other visual asset, use it for the subject’s
+identity, layout, scale, function, and true colors. Use the approved painted **SAME DAY** artwork and Part 3 asset
+study for the finish. Match the visible gouache brushwork, warm directional light, deep navy shadows, dimensional
+materials, and recognizable Dirty Dollar silhouettes. See `BRAND.md` for the reference links.
+
+1. Check `ASSET_LIBRARY.md` and the painted Part 3 study for suitable art before asking for fresh generation.
+2. Tell the owner which new assets need image generation and how many calls are planned. Get explicit consent for the
+   scope under §5, including any additional variants or retries beyond it.
+3. For approved new art, use the subject reference and approved painted style reference together. Save a clean
+   widescreen background plate or a separate transparent PNG for a character or prop. Keep time-sensitive text,
+   graphics, motion, and camera work editable in the animation code.
+4. Check identity, geometry, materials, clean edges, and lighting. Show the original reference alongside the painted
+   asset and check it in a scene when staging matters. Save the exact prompt and record the asset under one name once the owner approves it.
 
 ## 4. Shot plan (the "Ponzi standard")
 Plan the shot list like `videos/ponzi-full`: a hook that starts mid-action, frequent visual changes, a visual beat

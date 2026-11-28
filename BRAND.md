@@ -103,7 +103,17 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   space and use it to add a clue to the title. Check the action and lettering at 180 pixels wide.
 - Use white and cream for high contrast, gold for emphasis, and orange for loss, danger, or a cutoff. Use green where
   it belongs to an approved real brand mark or a flag. Use Alfa Slab One or a close heavy slab-serif treatment.
-- The owner also liked the painted character treatment as a reference for a possible future animation cast update.
+
+## Painted animation assets (locked)
+
+The [Part 3 painted asset study](experiments/part3-painted-style/review.html) and [painted SAME DAY artwork](videos/nvidia-files-part3/thumbnails/painted/part3-painted-a-same-day.jpg)
+define the treatment for owner-supplied references. Preserve the subject’s identity, proportions, layout, and true
+colors. Render the forms with visible gouache brushwork, warm edge light, deep blue shadows, and clear silhouettes.
+Use naturally lit materials and keep authentic brand and flag colors recognizable.
+
+Save backgrounds as clean widescreen plates. Save characters and props as transparent PNG layers with clean outlines,
+consistent scale, and usable contact points. Reuse approved layers in code for staging and motion. Follow `CLAUDE.md`
+§3e for generation consent, review, and reuse.
 
 ## Voices (locked) - test in the first short render
 - **Narrator:** ElevenLabs (owner makes it from `voice_script.md`).

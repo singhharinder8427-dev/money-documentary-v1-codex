@@ -1,0 +1,425 @@
+[
+  {
+    "group": "characters",
+    "key": "agent",
+    "label": "Staff member in crowd",
+    "source": "CAST['agent']",
+    "note": "",
+    "reference": "reference/characters/agent.png",
+    "painted": "painted/characters/agent.png"
+  },
+  {
+    "group": "characters",
+    "key": "alice",
+    "label": "Alice Huang (Alleged)",
+    "source": "CAST['alice']",
+    "note": "",
+    "reference": "reference/characters/alice.png",
+    "painted": "painted/characters/alice.png"
+  },
+  {
+    "group": "characters",
+    "key": "analyst",
+    "label": "The Analyst",
+    "source": "CAST['analyst']",
+    "note": "",
+    "reference": "reference/characters/analyst.png",
+    "painted": "painted/characters/analyst.png"
+  },
+  {
+    "group": "characters",
+    "key": "clerk",
+    "label": "The Clerk",
+    "source": "CAST['clerk']",
+    "note": "",
+    "reference": "reference/characters/clerk.png",
+    "painted": "painted/characters/clerk.png"
+  },
+  {
+    "group": "characters",
+    "key": "colette_kress",
+    "label": "Colette Kress",
+    "source": "CAST['colette_kress']",
+    "note": "",
+    "reference": "reference/characters/colette_kress.png",
+    "painted": "painted/characters/colette_kress.png"
+  },
+  {
+    "group": "characters",
+    "key": "director2",
+    "label": "Director in crowd",
+    "source": "CAST['director2']",
+    "note": "",
+    "reference": "reference/characters/director2.png",
+    "painted": "painted/characters/director2.png"
+  },
+  {
+    "group": "characters",
+    "key": "harvey_jones",
+    "label": "Harvey C. Jones",
+    "source": "CAST['harvey_jones']",
+    "note": "",
+    "reference": "reference/characters/harvey_jones.png",
+    "painted": "painted/characters/harvey_jones.png"
+  },
+  {
+    "group": "characters",
+    "key": "inspector",
+    "label": "The Inspector",
+    "source": "CAST['inspector']",
+    "note": "",
+    "reference": "reference/characters/inspector.png",
+    "painted": "painted/characters/inspector.png"
+  },
+  {
+    "group": "characters",
+    "key": "intel",
+    "label": "Compliance officer",
+    "source": "CAST['intel']",
+    "note": "",
+    "reference": "reference/characters/intel.png",
+    "painted": "painted/characters/intel.png"
+  },
+  {
+    "group": "characters",
+    "key": "investor",
+    "label": "The colleague",
+    "source": "CAST['investor']",
+    "note": "",
+    "reference": "reference/characters/investor.png",
+    "painted": "painted/characters/investor.png"
+  },
+  {
+    "group": "characters",
+    "key": "jensen",
+    "label": "Jensen Huang",
+    "source": "CAST['jensen']",
+    "note": "",
+    "reference": "reference/characters/jensen.png",
+    "painted": "painted/characters/jensen.png"
+  },
+  {
+    "group": "characters",
+    "key": "manager",
+    "label": "The editor",
+    "source": "CAST['manager']",
+    "note": "",
+    "reference": "reference/characters/manager.png",
+    "painted": "painted/characters/manager.png"
+  },
+  {
+    "group": "characters",
+    "key": "reporter2",
+    "label": "The reporter",
+    "source": "CAST['reporter2']",
+    "note": "",
+    "reference": "reference/characters/reporter2.png",
+    "painted": "painted/characters/reporter2.png"
+  },
+  {
+    "group": "characters",
+    "key": "trader",
+    "label": "The Trader",
+    "source": "CAST['trader']",
+    "note": "",
+    "reference": "reference/characters/trader.png",
+    "painted": "painted/characters/trader.png"
+  },
+  {
+    "group": "characters",
+    "key": "trader2",
+    "label": "Second trader",
+    "source": "CAST['trader2']",
+    "note": "",
+    "reference": "reference/characters/trader2.png",
+    "painted": "painted/characters/trader2.png"
+  },
+  {
+    "group": "characters",
+    "key": "trump",
+    "label": "Donald Trump",
+    "source": "CAST['trump']",
+    "note": "",
+    "reference": "reference/characters/trump.png",
+    "painted": "painted/characters/trump.png"
+  },
+  {
+    "group": "characters",
+    "key": "worker",
+    "label": "Employee in crowd",
+    "source": "CAST['worker']",
+    "note": "",
+    "reference": "reference/characters/worker.png",
+    "painted": "painted/characters/worker.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "nvidia_office",
+    "label": "Nvidia executive office",
+    "source": "night/nvidia_office",
+    "note": "",
+    "reference": "reference/backgrounds/nvidia_office.png",
+    "painted": "painted/backgrounds/nvidia_office.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "megaspeed",
+    "label": "Megaspeed office",
+    "source": "night/megaspeed",
+    "note": "",
+    "reference": "reference/backgrounds/megaspeed.png",
+    "painted": "painted/backgrounds/megaspeed.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "newsroom",
+    "label": "Newsroom",
+    "source": "night/newsroom",
+    "note": "",
+    "reference": "reference/backgrounds/newsroom.png",
+    "painted": "painted/backgrounds/newsroom.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "nvidia_hq",
+    "label": "Nvidia headquarters entrance",
+    "source": "night/nvidia_hq",
+    "note": "",
+    "reference": "reference/backgrounds/nvidia_hq.png",
+    "painted": "painted/backgrounds/nvidia_hq.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "datacenter",
+    "label": "Data-center aisle",
+    "source": "night/datacenter",
+    "note": "",
+    "reference": "reference/backgrounds/datacenter.png",
+    "painted": "painted/backgrounds/datacenter.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "sg_street",
+    "label": "Singapore shophouse street",
+    "source": "night/sg_street",
+    "note": "",
+    "reference": "reference/backgrounds/sg_street.png",
+    "painted": "painted/backgrounds/sg_street.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "commerce_hq",
+    "label": "U.S. Commerce building",
+    "source": "night/commerce_hq",
+    "note": "",
+    "reference": "reference/backgrounds/commerce_hq.png",
+    "painted": "painted/backgrounds/commerce_hq.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "white_house",
+    "label": "White House at night",
+    "source": "night/white_house",
+    "note": "",
+    "reference": "reference/backgrounds/white_house.png",
+    "painted": "painted/backgrounds/white_house.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "commerce_room",
+    "label": "Washington hearing-room background",
+    "source": "night/commerce_room",
+    "note": "",
+    "reference": "reference/backgrounds/commerce_room.png",
+    "painted": "painted/backgrounds/commerce_room.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "nasdaq_tower",
+    "label": "Nasdaq MarketSite exterior",
+    "source": "night/nasdaq_tower",
+    "note": "",
+    "reference": "reference/backgrounds/nasdaq_tower.png",
+    "painted": "painted/backgrounds/nasdaq_tower.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "nasdaq_studio",
+    "label": "Nasdaq studio",
+    "source": "night/nasdaq_studio",
+    "note": "",
+    "reference": "reference/backgrounds/nasdaq_studio.png",
+    "painted": "painted/backgrounds/nasdaq_studio.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "desk_clean",
+    "label": "Evidence desk",
+    "source": "night/desk_clean",
+    "note": "",
+    "reference": "reference/backgrounds/desk_clean.png",
+    "painted": "painted/backgrounds/desk_clean.png"
+  },
+  {
+    "group": "backgrounds",
+    "key": "framed-graphics-stage",
+    "label": "Framed graphics stage",
+    "source": "widgets.framed_bg / Part 3 plain shots",
+    "note": "",
+    "reference": "reference/backgrounds/framed-graphics-stage.png",
+    "painted": "painted/backgrounds/framed-graphics-stage.png"
+  },
+  {
+    "group": "props",
+    "key": "executive-chair",
+    "label": "Executive swivel chair",
+    "source": "props_nvidia_p3.executive_chair",
+    "note": "Preserve the blue-charcoal padded swivel chair, casters and perspective.",
+    "reference": "reference/props/executive-chair.png",
+    "painted": "painted/props/executive-chair.png"
+  },
+  {
+    "group": "props",
+    "key": "witness-microphone",
+    "label": "Witness microphone",
+    "source": "props_nvidia_p3.witness_microphone",
+    "note": "Keep the grille, gooseneck and grounded tabletop base.",
+    "reference": "reference/props/witness-microphone.png",
+    "painted": "painted/props/witness-microphone.png"
+  },
+  {
+    "group": "props",
+    "key": "purchase-order",
+    "label": "Illustrative purchase order",
+    "source": "props_nvidia_p3.trade_documents / buyer",
+    "note": "Keep the title PURCHASE ORDER and highlighted BUYER field readable. Keep the ILLUSTRATIVE RECORD label.",
+    "reference": "reference/props/purchase-order.png",
+    "painted": "painted/props/purchase-order.png"
+  },
+  {
+    "group": "props",
+    "key": "shipping-record",
+    "label": "Illustrative shipping record",
+    "source": "props_nvidia_p3.trade_documents / destination",
+    "note": "Keep the title SHIPPING RECORD and highlighted DESTINATION field readable. Keep the ILLUSTRATIVE RECORD label.",
+    "reference": "reference/props/shipping-record.png",
+    "painted": "painted/props/shipping-record.png"
+  },
+  {
+    "group": "props",
+    "key": "investigation-folder",
+    "label": "Investigation folder",
+    "source": "props_dc.memo_folder",
+    "note": "Show cream pages inside the opening manila folder. The tab reads INVESTIGATION.",
+    "reference": "reference/props/investigation-folder.png",
+    "painted": "painted/props/investigation-folder.png"
+  },
+  {
+    "group": "props",
+    "key": "entity-list-notice",
+    "label": "Entity List document template",
+    "source": "widgets.document / Part 3 Entity List",
+    "note": "Preserve ENTITY LIST, Megaspeed International, and Effective November 23, 2026. This represents the shared filing template.",
+    "reference": "reference/props/entity-list-notice.png",
+    "painted": "painted/props/entity-list-notice.png"
+  },
+  {
+    "group": "props",
+    "key": "nvidia-chip",
+    "label": "Nvidia AI chip",
+    "source": "props.chip",
+    "note": "Use the painted chip reference for navy ceramic casing, Nvidia-green die and metallic contacts.",
+    "reference": "reference/props/nvidia-chip.png",
+    "painted": "painted/props/nvidia-chip.png"
+  },
+  {
+    "group": "props",
+    "key": "nvidia-sign",
+    "label": "Nvidia sign",
+    "source": "props.nvidia_logo",
+    "note": "Retain the source eye mark and exact word NVIDIA.",
+    "reference": "reference/props/nvidia-sign.png",
+    "painted": "painted/props/nvidia-sign.png"
+  },
+  {
+    "group": "props",
+    "key": "megaspeed-sign",
+    "label": "Megaspeed office wordmark",
+    "source": "Part 3 office overlay",
+    "note": "Use the exact text MEGASPEED on a readable sign with the source letter proportions.",
+    "reference": "reference/props/megaspeed-sign.png",
+    "painted": "painted/props/megaspeed-sign.png"
+  },
+  {
+    "group": "props",
+    "key": "interview-phone",
+    "label": "Interview phone",
+    "source": "kit.draw_char / phone pose",
+    "note": "Paint the simple dark smartphone with its blue screen. Show the phone without a hand.",
+    "reference": "reference/props/interview-phone.png",
+    "painted": "painted/props/interview-phone.png"
+  },
+  {
+    "group": "props",
+    "key": "server-crate",
+    "label": "Sealed server crate",
+    "source": "props.crate / data-center dressing",
+    "note": "Retain the sealed case, folded edges, cross-tape and exact SERVERS stencil.",
+    "reference": "reference/props/server-crate.png",
+    "painted": "painted/props/server-crate.png"
+  },
+  {
+    "group": "props",
+    "key": "server-rack",
+    "label": "Server rack",
+    "source": "props.server_rack / data-center dressing",
+    "note": "Retain the vertical data-center rack and small gold status lights.",
+    "reference": "reference/props/server-rack.png",
+    "painted": "painted/props/server-rack.png"
+  },
+  {
+    "group": "props",
+    "key": "executive-desk",
+    "label": "Executive desk",
+    "source": "Part 3 make_hero / occupied chair",
+    "note": "Preserve the dark walnut panel and broad wooden top at the original front-facing angle.",
+    "reference": "reference/props/executive-desk.png",
+    "painted": "painted/props/executive-desk.png"
+  },
+  {
+    "group": "props",
+    "key": "witness-desk",
+    "label": "Senate witness table",
+    "source": "Part 3 make_hero / witness",
+    "note": "Keep a broad witness-table surface where a separate gooseneck microphone can sit.",
+    "reference": "reference/props/witness-desk.png",
+    "painted": "painted/props/witness-desk.png"
+  },
+  {
+    "group": "props",
+    "key": "earnings-lectern",
+    "label": "Earnings-call lectern",
+    "source": "Part 3 make_scene / microphone shot",
+    "note": "Keep the original compact lectern with a clean tabletop for the separate microphone.",
+    "reference": "reference/props/earnings-lectern.png",
+    "painted": "painted/props/earnings-lectern.png"
+  },
+  {
+    "group": "props",
+    "key": "passing-car",
+    "label": "Background street car",
+    "source": "ambience.cars",
+    "note": "Isolate the source side-view navy car, two grounded wheels and a warm headlight.",
+    "reference": "reference/props/passing-car.png",
+    "painted": "painted/props/passing-car.png"
+  },
+  {
+    "group": "props",
+    "key": "street-pedestrian",
+    "label": "Background walking silhouette",
+    "source": "ambience.silhouettes",
+    "note": "Paint the same distant walking silhouette. Keep it simple, with a restrained cool rim light.",
+    "reference": "reference/props/street-pedestrian.png",
+    "painted": "painted/props/street-pedestrian.png"
+  }
+]

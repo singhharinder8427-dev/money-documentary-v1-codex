@@ -64,11 +64,11 @@ fix them all, re-check the changed shots, then report.
 - Use the map / explainer modules where the story moves between countries or companies (only where needed).
 
 ## 7. Props and assets
-- Every new prop the story needs is BUILT as a proper prop in `engine/props.py` (not drawn ad hoc inside a shot),
-  given one clear name, previewed to the owner, and listed in `ASSET_LIBRARY.md` (rule 3c).
-- Every NEW place / office / street / company building / prop scene uses the real-colour night look (CLAUDE.md 3d):
-  real colours drawn flat, then `looks.real_night` - navy edges + dots, light only from real sources, logo colours exact.
-  Flag any new asset still made as a monochrome line-art recreation.
+- Give every new prop one reusable asset name, preview it for the owner, and list it in `ASSET_LIBRARY.md`. The source
+  can be a code-drawn prop or an approved transparent painted PNG.
+- Review new reference-based art against the owner’s reference and the painted Part 3 examples (`CLAUDE.md` §3e).
+  Check the subject's identity, geometry, and authentic brand colors. Inspect transparent edges and verify the asset
+  sits on the correct surface under compatible light when placed in the scene. Check code-drawn sets against §3d.
 
 ## 8. Voice (speech-to-text on every clip; Claude cannot hear)
 - Run Parakeet on every clip and diff with the script: flag mispronounced names, words that come out as a rude or wrong

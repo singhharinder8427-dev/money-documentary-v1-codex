@@ -6,6 +6,13 @@ here in the same step, then ask "save now or later?". New videos start by showin
 Status: **LOCKED** = owner approved, never change without asking. **PENDING** = built, waiting for the owner's OK.
 Code lives in `.claude/skills/documentary-animator/engine/` (`cast.py`, `sets.py`, `sets_src/`, `props.py`, `anim.py`, `widgets.py`).
 
+## Painted asset reference (owner approved 28 Nov 2026)
+
+Use the [Part 3 painted study](experiments/part3-painted-style/review.html) as the style and workflow reference. The
+[asset inventory](experiments/part3-painted-style/assets.json) maps 17 characters, 13 backgrounds, and 17 props to their
+original references and painted PNGs. Check it for reusable art before generating from a new owner reference. Follow
+`CLAUDE.md` §3e for approval and registration in production.
+
 ## Characters  (`engine/cast.py`, key = what you pass to Actor / person)
 | Name (on screen) | Key | Look (signature traits) | From video | Status |
 |---|---|---|---|---|
@@ -36,7 +43,7 @@ Code lives in `.claude/skills/documentary-animator/engine/` (`cast.py`, `sets.py
 | Harvey C. Jones | `harvey_jones` | Swept silver hair, strong brows, dark blazer and an open light-blue shirt. [Nvidia board presentation, page 9](https://s201.q4cdn.com/141608511/files/doc_presentations/2022/12/Fall-2022-Shareholder-Meetings-Presentation-%28final%29.pdf#page=9) | Nvidia Files Part 3 | LOCKED |
 
 ## Sets / places  (`engine/sets.py`, key = `get_set(name)`)
-NEW places from 22 Nov 2026 are made in the real-colour night look (CLAUDE.md 3d): flat 2D real colours -> `looks.real_night`.
+The code-drawn set library uses the real-colour night look in `CLAUDE.md` §3d. Reference-based painted backgrounds follow §3e.
 | Name | Key | What it is | From video | Status |
 |---|---|---|---|---|
 | CEO Office (night) | `night/office` | corner office, skyline window | Ponzi | LOCKED |
