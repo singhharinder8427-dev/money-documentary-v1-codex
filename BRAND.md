@@ -91,20 +91,19 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   **Signature parts never change:** looks, palette, fonts, vignette, captions, character style, title/chapter/text
   cards + typewriter, counters, stamps, red-flags board, outro + end screen.
 - Every real person a video is about gets a character built from their **real traits** (face cut, hair, facial hair,
-  glasses, build, signature outfit and props) in our 2D style, and **the same character appears in the video and on
-  the thumbnail**. Claude draws the thumbnail in code with the channel engine.
+  glasses, build, signature outfit and props) in our 2D style. Carry the same character identity and signature traits
+  from the video into the painted thumbnail.
 
 ## Thumbnails (locked) - `.claude/skills/thumbnail-prompt/`
-- **Locked style (owner-approved "$20 MILLION GONE" v3):** the channel's own night-print set as a sharp background, a
-  huge emotional main character with shock lines and a glow, the whole story packed around him (crowd, police car +
-  spotlight, newspaper headline, key prop, flying cash, coins, crash arrow), a big Alfa Slab headline (white + one
-  orange/gold accent). Drawn by Claude in code with the engine.
-- Made by the owner in an AI image tool from **detailed prompts written at the end of every video** (after render),
-  2-3 options per video.
-- Every prompt names the locked palette (hex + jobs, no green) and describes **our character style**; real people
-  drawn in our style with their signature traits.
-- Formula: top text band (white + one gold/orange word), one big expressive face, one glowing story object,
-  dark blurred story background, dramatic rim light.
+- **Owner-approved reference set (28 Nov 2026).** [The painted Nvidia Part 3 thumbnails](videos/nvidia-files-part3/thumbnails/painted/feed-preview.jpg)
+  define the look. Use visible digital gouache brushwork, dimensional painted surfaces, warm directional highlights,
+  deep navy shadows, and clear silhouettes. Carry the texture through the character, props, and setting.
+- **One story moment per thumbnail.** Show an expressive character interacting with a key prop, or make the prop or
+  graphic carry the action. Compose three distinct hooks from the finished video. Set a short, bold headline in clear
+  space and use it to add a clue to the title. Check the action and lettering at 180 pixels wide.
+- Use white and cream for high contrast, gold for emphasis, and orange for loss, danger, or a cutoff. Use green where
+  it belongs to an approved real brand mark or a flag. Use Alfa Slab One or a close heavy slab-serif treatment.
+- The owner also liked the painted character treatment as a reference for a possible future animation cast update.
 
 ## Voices (locked) - test in the first short render
 - **Narrator:** ElevenLabs (owner makes it from `voice_script.md`).
@@ -150,7 +149,7 @@ or down arrow; gains in navy ink with an up arrow (no green); small handwriting 
   7. Audio: voice clean-up, code-made music + SFX from the mood map, ducking, -14 LUFS, muxed onto the video.
   8. Check: transcribe the final audio with a free speech-to-text model against the script; one frame per shot
      on a contact sheet; the owner watches once for timing.
-  9. Thumbnail prompts (`thumbnail-prompt` skill) after the render.
+  9. Painted thumbnail options (`thumbnail-prompt` skill) after the render.
 - **Changes from the uploaded skill:** our cast, fonts, night/day print looks and text cards instead of its round
   heads, handwritten fonts, glow and white handwriting cards; 24 Mbps instead of its quality setting; our mood map
   instead of its single jazzy track; ElevenLabs narration + Kokoro characters handled as separate files.

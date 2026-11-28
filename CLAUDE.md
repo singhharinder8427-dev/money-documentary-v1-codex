@@ -3,12 +3,11 @@
 These rules apply to EVERY new video and every time this repo or one of its skills is called. The owner should never
 have to repeat them. Details of the look live in `BRAND.md`; the handover is `START_HERE.md`.
 
-## 0. Repo isolation (hard rule)
-- The ONLY repository to read-write, commit or push is **`singhharinder8427-dev/money-documentary-v1`** (branch `main`).
-- Never touch any other repo (`-google`, `-codex`, `harry-shorts`, `claude-cartoon-engine`, ...), even if attached.
-  Exception (owner, 22 Nov 2026): when the owner asks, Claude may READ from `singhharinder8427-dev/money-documentary-v1-codex`
-  (read-only clone) to import graphics/code into `money-documentary-v1`. Never write, commit or push to the codex repo.
-- Still never save / commit / push without the owner's OK: after every change ask **"save now or later?"**
+## 0. Repo isolation and consent to save
+- The active Codex workspace saves approved work to **`singhharinder8427-dev/money-documentary-v1-codex`** on `main`.
+  The original `singhharinder8427-dev/money-documentary-v1` is a read-only reference in this workspace.
+- Get the owner's approval before saving, committing, or pushing project changes. When approval is pending, ask
+  **"save now or later?"**. A direct request to save the work supplies consent for that scope.
 
 ## 1. FIRST STEP, every time the repo or a skill is called: read everything
 Before answering anything, read the whole repo so no context has to be repeated. Read, in this order:
@@ -143,16 +142,18 @@ After the shots are coded and before asking to render: run `make_video.py qa` (3
 the emotion, every movement has a sound, stamps gold, no overflow, no repeated backdrops, new props built properly, speech-to-text on
 every clip. Log findings as a numbered list, fix all, re-check. After a render, repeat it on frames from the finished video. The QA stills are part of the owner's standing workflow; the video render still needs consent.
 
-## 5. Never render without consent
-- Never start ANY render (video, YouTube Shorts, stills, contact sheets, test frames) without the owner's explicit OK
-  for that render. Build assets and shot code first, then ask.
+## 5. Explicit consent before production and experiments (owner, 28 Nov 2026)
+- Get the owner's explicit approval before beginning a new experiment or production change, generating or rendering
+  any output, changing an approved design, or publishing. Describe what will be tested or changed and wait for consent.
+  A direct request authorizes the action it names. Get fresh consent when the scope changes.
+- Render approval covers the specified video, Shorts, stills, contact sheets, or test frames.
 - The PC/cloud answer from step 2 decides where; confirm it again at the moment of asking to render.
 
 ## 6. Thumbnails (final stage)
-When the video is finished, ask the owner for **reference thumbnails**, then deliver **3 different variations** as
-thorough, ready-to-use prompts (the `thumbnail-prompt` skill): brand kit applied (palette, character style, Alfa Slab
-headline), the real characters/props/places of THIS video, composition engineered for click-through. Claude knows the
-whole script and shot plan, so each prompt is specific and truthful. Say which to test first and why.
+When the video is finished, use the owner’s references and the approved painted Part 3 set in `BRAND.md` as the style
+anchor. Use the `thumbnail-prompt` skill to develop **three distinct hooks** from the video's actual characters, props,
+and events. Generate the painted thumbnails when the owner asks for images, or deliver ready-to-use prompts when asked.
+Verify the finished art at feed size and say which option to test first and why.
 
 ## 7. Working style
 - Owner is not a developer: PowerShell commands one per code block, step by step. Owner is in India (IST).

@@ -19,7 +19,7 @@ final, plan new characters (real person -> 2D character in our brand kit; role c
 judge with robe + gavel), places (cafe, shop, airport, police station, bus stand, courtroom) and props, and build them
 first; (4) Ponzi-standard shot plan, and ask whether to add the end screen; (5) never render anything - videos, Shorts,
 stills, contact sheets - without the owner's consent; (6) 3 thumbnail variations from the owner's references;
-(7) only ever commit/push to `money-documentary-v1`. Where this file differs, `CLAUDE.md` wins.
+(7) save approved changes to the working repository identified in `CLAUDE.md`. Its consent rules also apply to experiments.
 
 ## Then read `FIXES.md`
 `FIXES.md` (in this folder) holds the owner's feedback from the first test render. Until every item there is done
@@ -119,7 +119,7 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
 8. **Final** - `make_video.py final` -> `out/final.mp4` + `out/frames.jpg` (one frame every 7 s). Check the sheet.
 9. **Check** - `make_video.py check`: transcript of the mix vs the script (aim > 0.9). Claude cannot hear or watch:
    tell the owner to watch once for timing.
-10. **Thumbnail** - Claude draws it with the engine and the video's own character (`thumbnail-prompt` skill).
+10. **Thumbnail** - use the `thumbnail-prompt` skill and the approved painted Part 3 references. Carry the video's character identity into the painted artwork.
 11. **Credits** - the typewriter key sounds are a real recording (CC BY 4.0): put the line from
    `assets/typewriter/ATTRIBUTION.md` in every video's description.
 12. **Thumbnail prompts (optional backup)** - write 2-3 prompts with the `thumbnail-prompt` skill.

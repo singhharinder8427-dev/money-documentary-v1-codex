@@ -12,19 +12,19 @@ render anything without consent; 3 thumbnail variations from the owner's referen
 - **Channel:** **Dirty Dollar** (@DirtyDollarFile) - long-form 16:9 animated money documentaries for a **US audience**:
   scams, fraud, corruption, con artists, business scandals + a money lesson ("your wallet"). Videos 4-10 min
   (aim 8-10 min from now on: mid-roll ads need 8+).
-- **Repo:** github.com/singhharinder8427-dev/money-documentary-v1 (branch `main`). The `-codex` and `-google` repos are separate copies: **never read-write, commit or push to them**.
+- **Repo for this Codex workspace:** `singhharinder8427-dev/money-documentary-v1-codex` (branch `main`). The original `money-documentary-v1` is a read-only reference here.
 - **Owner's PC:** Windows, PowerShell, **everything on D:** - project `D:\money-documentary-v1`, Python venv
   `D:\pyenv` (Python 3.12), voice models `D:\models` (`DOCANIM_MODELS`), ffmpeg `D:\ffmpeg`. The owner is in India (IST).
 
 ## Working rules (always)
 1. **Never save / commit / push without the owner's OK.** After every change ask: **"save now or later?"**
-2. **Never render or generate anything the owner didn't ask for.** Ask **PC or cloud** before every render.
+2. **Get explicit consent before each experiment, production change, generation, render, or publication.** Confirm **PC or cloud** before rendering. See `CLAUDE.md` §5.
 3. **Listen first** when the owner gives feedback: collect the full list, don't start changing things mid-list.
 4. Give PowerShell commands **one per code block**, step by step, short and clear (the owner is not a developer).
 5. **Before every new video ask:** (a) new character(s) or existing? (b) new places + props or reuse existing?
    New ones: owner sends references -> design in our style -> iterate until approved -> lock -> add to the library.
 6. **Mandatory Claude creative quality check** before the owner renders: 3 frames per shot on one compact sheet;
-   fix mistakes, repetition (new picture every 2-3 s), readability, and ask per shot "would adding something make it
+   fix mistakes, repetition (distinct story visuals every 3 to 3.5 s), readability, and ask per shot "would adding something make it
    more interesting / immersive / eye-catching?" (`.claude/skills/documentary-animator/SKILL.md`, step 5).
 7. Keep usage low: one compact review sheet per round, re-check only changed shots.
 
@@ -32,8 +32,8 @@ render anything without consent; 3 thumbnail variations from the owner's referen
 1. `documentary-script` - researched, sourced script (Template A), `script.json`, voice script, sources.
 2. `documentary-animator` - the engine (`engine/`), runner `make_video.py` (`voices`, `stills`, `render`, `audio`,
    `final`, `check`), per-video `videos/<slug>/shots.py`. Read its `SKILL.md` and `FIXES.md` (owner feedback 1-38).
-3. `thumbnail-prompt` - **Claude draws the thumbnail in code** in the LOCKED style ("$20 MILLION GONE" v3:
-   sharp night-print set, huge emotional character, whole story packed in, big Alfa Slab headline).
+3. `thumbnail-prompt` - generate three story-driven thumbnail options in the approved painted Part 3 style documented
+   in `BRAND.md`.
 4. Publishing checklist + `videos/<slug>/youtube.md` (titles, description with chapters + sources, tags).
 
 ## Locked look (details in BRAND.md)

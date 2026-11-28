@@ -2,15 +2,18 @@
 
 ## Latest · The Nvidia Files, Part 3
 
+- **Production complete (owner, 28 Nov 2026).** The finished video and upload package are ready. The next experiment starts only after the owner gives explicit consent for its scope.
 - Working repo is `singhharinder8427-dev/money-documentary-v1-codex` on `main`. The original `money-documentary-v1` is a read-only reference.
 - The approved cut ran **7:21.23** at **1920×1080, 30 fps**, with 159 shots. The **Case File** end screen starts at **7:13.23** and holds for exactly **8 seconds**. It shows Part 2 on the left and the Dirty Dollar logo on the right.
 - The Windows render is ready at `videos/nvidia-files-part3/out/final.mp4` (1.40 GB). Full video and audio decoding passed, and the end screen matched all 240 frames. Whisper matched 96.6% of the script. The isolated “Kress” line at 1:14 still needs a listening check.
 - Part 3 files are under `videos/nvidia-files-part3/`. The checkout includes the script, shot plan, ending artwork, 71 Kokoro voice clips and their measured cues, plus the verified `captions.srt`.
-- **Part 3 remains open for thumbnail review.** Three 1280×720 drafts are in `videos/nvidia-files-part3/thumbnails/`. A (`part3-a-same-day.jpg`) is the suggested first test. Suggested title is **Nvidia’s CEO Returned. Then the U.S. Blacklisted a Customer**.
+- **Publishing package.** [youtube.md](videos/nvidia-files-part3/youtube.md) contains the recommended title, three alternatives, description, verified chapter times, tags, upload settings, and the approved **LEARN** pinned comment.
+- **The painted thumbnail style is approved and locked.** The owner favored the original **SAME DAY** image with Jensen gripping the chair and requested a seated crown variant. Both are in the [SAME DAY comparison](videos/nvidia-files-part3/thumbnails/painted/same-day-comparison.jpg). The four painted options, upload JPEGs, PNG masters, and exact generation prompts are saved in `videos/nvidia-files-part3/thumbnails/painted/`.
+- Use the painted set for future thumbnails per `BRAND.md` and the `thumbnail-prompt` skill. The owner may want to use the character treatment in a future animation cast update.
 - The 1.5 GB cloud master is in `videos/nvidia-files-part3/out/final.mp4` on the cloud workspace. GitHub’s standard file cap keeps the rendered master out of the checkout.
-- The owner gave five production notes for future videos after watching Part 3. Apply the standing rules in `CLAUDE.md` §4a and `QA_CHECKLIST.md`, with the feedback recorded in `.claude/skills/documentary-animator/FIXES.md` (Round 4). Keep the approved Part 3 render and continue with thumbnails.
+- The owner gave five production notes for future videos after watching Part 3. Apply the standing rules in `CLAUDE.md` §4a and `QA_CHECKLIST.md`, with the feedback recorded in `.claude/skills/documentary-animator/FIXES.md` (Round 4).
 
-### Produce the upload MP4 on Windows
+### Rebuild the upload MP4 on Windows if needed
 
 Open PowerShell in your existing `money-documentary-v1-codex` checkout. Use the project’s installed Python packages, fonts and FFmpeg. The bundled voice clips already contain the narration and dialogue used in the cloud cut.
 

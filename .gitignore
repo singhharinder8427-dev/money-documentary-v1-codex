@@ -7,3 +7,5 @@ videos/*/out/
 videos/*/voices/
 !branding/*.png
 !videos/*/thumbnails/*.png
+!videos/nvidia-files-part3/thumbnails/painted/*.png
+!videos/nvidia-files-part3/thumbnails/story-first/*.png
