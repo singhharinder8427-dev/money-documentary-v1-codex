@@ -10,8 +10,11 @@ from engine.kit import ease, lerp, C, vignette as _vignette
 def _enc_args():
     enc = os.environ.get('DOCANIM_ENCODER', 'libx264')
     rate = ['-b:v', VIDEO_BITRATE, '-maxrate', VIDEO_BITRATE, '-bufsize', '48M']
-    if enc == 'libx264': return ['-c:v', 'libx264', '-preset', 'medium', *rate, '-pix_fmt', 'yuv420p']
-    return ['-c:v', enc, *rate, '-pix_fmt', 'yuv420p']
+    # Use whole MP4 ticks per frame so concat does not round each shot to milliseconds.
+    timescale = str(FPS * 1000)
+    container = ['-pix_fmt', 'yuv420p', '-video_track_timescale', timescale, '-movie_timescale', timescale]
+    preset = ['-preset', 'medium'] if enc == 'libx264' else []
+    return ['-c:v', enc, *preset, *rate, *container]
 
 def _focus(focus, e):
     """focus = (x, y) or a pan ((x0, y0), (x1, y1)) eased over the shot."""
@@ -27,14 +30,16 @@ def _clamp(focus, z):
     hx, hy = W / (2 * z), H / (2 * z)
     return (min(max(focus[0], hx), W - hx), min(max(focus[1], hy), H - hy))
 
-def render_shot(out, dur, draw, zoom=(1.0, 1.07), focus=(960, 540), rot=(0.0, 0.0), whip_in=False, whip_out=False, shake=None, hud=None):
+def render_shot(out, dur, draw, zoom=(1.0, 1.07), focus=(960, 540), rot=(0.0, 0.0), whip_in=False, whip_out=False, shake=None, hud=None, frame_count=None):
     """Render one shot to `out` (mp4).
     draw(c, t): draws the frame at local time t (seconds) in 1920x1080 world space.
     zoom: camera push-in from zoom[0] to zoom[1] with ease-in-out (every shot moves 5-10%). focus: world point kept centred.
     rot: small camera rotation in degrees (top-down desk shots). whip_in/out: horizontal whip-blur transition.
     shake(t) -> (dx, dy) optional camera shake (e.g. from widgets.stamp).
-    hud(c, t): drawn on top in SCREEN space (name tags, place tags, labels) so the camera never crops them."""
-    n = max(1, round(dur * FPS)); surf = skia.Surface(W, H); c = surf.getCanvas(); tmp = out + '.tmp.mp4'
+    hud(c, t): drawn on top in SCREEN space (name tags, place tags, labels) so the camera never crops them.
+    frame_count: optional length based on the shot's absolute cut boundaries."""
+    n = frame_count if frame_count is not None else max(1, round(dur * FPS))
+    surf = skia.Surface(W, H); c = surf.getCanvas(); tmp = out + '.tmp.mp4'
     p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-',
                           *_enc_args(), '-r', str(FPS), tmp], stdin=subprocess.PIPE)
     for f in range(n):
@@ -73,7 +78,9 @@ def contact_sheet(paths, out, cols=3):
 
 def join(shot_files, out):
     """Concatenate shot MP4s without re-encoding (all shots share size, fps, encoder)."""
-    lst = pathlib.Path(out).with_suffix('.txt'); lst.write_text(''.join(f"file '{pathlib.Path(s).resolve()}'\n" for s in shot_files))
+    lst = pathlib.Path(out).with_suffix('.txt')
+    paths = [pathlib.Path(s).resolve().as_posix().replace("'", "'\\''") for s in shot_files]
+    lst.write_text(''.join(f"file '{path}'\n" for path in paths), encoding='utf-8')
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(lst), '-c', 'copy', out], check=True); return out
 
 def mux(video, wav, out):

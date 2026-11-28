@@ -215,3 +215,11 @@ Reference notes: `graphics/codex-library/*.md`. Status for all rows: **IMPORTED*
 | Fund screen (waffle 10x10) | `props_dc.fund_screen(c, x, y, s, t, title, share, grid)` | nvidia-files-part2 ch5 | LOCKED |
 | Chip box (H200) | `props_dc.chip_box(c, x, y, s, rot, label_text)` | nvidia-files-part2 ch5 | LOCKED |
 | Question card | `props_dc.question_card(c, x, y, s, rot, n, line1, line2, u)` | nvidia-files-part2 ch5 | LOCKED |
+
+### The Nvidia Files Part 3 props
+
+| Name | Code key | Use and reference | Status |
+|---|---|---|---|
+| Executive chair close-up | `props_nvidia_p3.executive_chair` | High-backed swivel chair for the opening and callback. General furniture reference. [Herman Miller product sheet](https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/eames_soft_pad_executive_chair_product_sheet.pdf) | PENDING |
+| Purchase order and shipping record | `props_nvidia_p3.trade_documents` | Illustrative forms with separate buyer and destination highlights. [Purchase order layout](https://www.bepragma.ai/blogs/ultimate-guide-to-purchase-order-format-templates-best-practices) · [FedEx shipment fields](https://www.fedex.com/content/dam/fedex/meisa-middle-east/downloads/IN_EN__2021_05_master_web_Oxygen-Concentrators-Import-SOP_mkt.pdf) | PENDING |
+| Senate witness microphone | `props_nvidia_p3.witness_microphone` | Tabletop gooseneck microphone for the closing shot. [Senate Banking Committee hearing photo](https://www.banking.senate.gov/newsroom/photo-gallery/considering-the-index-fund-voting-process) | PENDING |

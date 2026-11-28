@@ -10,11 +10,13 @@ BEAT_MOOD = {'HOOK': 'suspense', 'CH1': 'suspense', 'CH2': 'suspense', 'CH3': 's
 GAP, LEAD, CARD = 0.26, 0.3, 1.5
 
 def load_script(path): return json.load(open(path))['lines'] if path.endswith('.json') else path
-def build(lines, clips, shot_breaks=(), title_after=None, title_dur=2.5, chapter_dur=2.2, ending=True, hold=1.8, outro_dur=3.0, end_screen=18.0):
+def build(lines, clips, shot_breaks=(), title_after=None, title_dur=2.5, chapter_dur=2.2, ending=True, hold=1.8, outro_dur=3.0, end_screen=18.0, line_holds=None):
     """lines: script lines (dicts). clips: {id: (wav, seconds)} for every voiced line.
     shot_breaks: ids that start a new shot (+0.3 s lead). title_after: id of the last hook line (title card follows).
+    line_holds: extra time after the regular pause, keyed by line ID.
     Chapter cards are inserted automatically when the chapter name changes. Returns a Timeline."""
     t = 0.0; cues = {}; events = []; last_ch = None
+    line_holds = line_holds or {}
     for ln in lines:
         ch = ln.get('chapter')
         if ch and ch != last_ch and ln.get('beat', '').startswith('CH'):
@@ -22,7 +24,7 @@ def build(lines, clips, shot_breaks=(), title_after=None, title_dur=2.5, chapter
         last_ch = ch or last_ch
         if ln['id'] in shot_breaks: t += LEAD
         d = clips[ln['id']][1] if ln['id'] in clips else CARD
-        cues[ln['id']] = (t, d); t += d + GAP
+        cues[ln['id']] = (t, d); t += d + GAP + line_holds.get(ln['id'], 0.0)
         if ln['id'] == title_after: events.append(dict(kind='title', t0=t, t1=t + title_dur)); t += title_dur + LEAD
     if ending:   # owner: the end must be obvious - hold the final card, outro card, then the end screen
         t += hold; events.append(dict(kind='outro', t0=t, t1=t + outro_dur)); t += outro_dur

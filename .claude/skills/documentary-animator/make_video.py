@@ -22,7 +22,9 @@ def clips():
 def shots_mod():
     spec = importlib.util.spec_from_file_location('shots_video', V / 'shots.py'); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
 def timeline():
-    s = script(); m = shots_mod(); return T.build(s['lines'], clips(), shot_breaks=getattr(m, 'SHOT_BREAKS', ()), title_after=s.get('title_after'), end_screen=s.get('end_screen', 18.0))
+    s = script(); m = shots_mod()
+    return T.build(s['lines'], clips(), shot_breaks=getattr(m, 'SHOT_BREAKS', ()), title_after=s.get('title_after'),
+                   end_screen=s.get('end_screen', 18.0), line_holds=getattr(m, 'LINE_HOLDS', None))
 def shot_list():
     tl = timeline(); sh = shots_mod().build(tl); t = 0.0
     for i, x in enumerate(sh): x.setdefault('name', f'{i:03d}'); x['t0'] = t; t += x['dur']
@@ -59,10 +61,13 @@ def _with_captions(tl, x):
         cap.draw(c, t0 + t, cy)
     return h
 def _render_one(i):
+    from engine.core import FPS
     tl, sh = shot_list(); x = sh[i]; f = str(OUT / f"shot_{x['name']}.mp4")
     if os.path.exists(f) and not os.environ.get('FORCE'): return f
+    # Round absolute boundaries so rounding remainders do not accumulate across cuts.
+    frames = max(1, round((x['t0'] + x['dur']) * FPS) - round(x['t0'] * FPS))
     return render.render_shot(f, x['dur'], x['draw'], x.get('zoom', (1.0, 1.07)), x.get('focus', (960, 540)), x.get('rot', (0, 0)),
-                              x.get('whip_in', False), x.get('whip_out', False), x.get('shake'), _with_captions(tl, x))
+                              x.get('whip_in', False), x.get('whip_out', False), x.get('shake'), _with_captions(tl, x), frame_count=frames)
 def cmd_render():
     tl, sh = shot_list(); print(f'{len(sh)} shots, {sum(x["dur"] for x in sh):.1f} s')
     from concurrent.futures import ProcessPoolExecutor
@@ -70,6 +75,7 @@ def cmd_render():
     print('shots rendered')
 
 def cmd_audio():
+    from engine.widgets import type_times
     tl, sh = shot_list(); total = sum(x['dur'] for x in sh)
     narr = [k for k, v in tl.clips.items() if tl.by_id[k].get('speaker', 'NARRATOR') == 'NARRATOR']
     ref = np.mean([A.rms(A.voice_chain(A.load(tl.clips[k][0]), 'narrator')) for k in narr[:6]]) if narr else None
@@ -77,12 +83,29 @@ def cmd_audio():
     files = {m: str(p) for m in A.MOODS for p in V.glob(f'music_{m}.wav')}          # optional real tracks per mood
     mus = A.music(tl.mood_segments(), total, files=files or None)
     sfx = np.zeros(int(total * A.SR) + A.SR)
+    timed_cards = set()
+    timed_counters = set()
     for x in sh:                                                                      # per-shot SFX events
+        line_id = x.get('source_line')
+        if x.get('typing'):
+            card, duration = x['typing']
+            A.add(sfx, A.typing(type_times(card, duration), card), x['t0'], .25)
+            timed_cards.add(line_id)
+        if x.get('music_drop'):
+            end = int((x['t0'] + x['dur']) * A.SR)
+            start = end - int(x['music_drop'] * A.SR)
+            fade = int(.08 * A.SR)
+            mus[start - fade:start] *= np.linspace(1, 0, fade)
+            mus[start:end] = 0
+            mus[end:end + fade] *= np.linspace(0, 1, fade)
         for ev in x.get('sfx', ()):
             tr, name = ev[0], ev[1]; d = ev[2] if len(ev) > 2 else None   # (t, name) or (t, name, duration) for runs / beds
             if name == 'flips': A.add(sfx, A.page_flips(d), x['t0'] + tr, .9)
             elif name == 'ring': A.add(sfx, A.phone_ring(d), x['t0'] + tr, .3)   # owner 22 Nov: ring was too loud
             elif name == 'steps': A.add(sfx, A.footsteps(d), x['t0'] + tr, .8)
+            elif name == 'counter_ticks':
+                A.add(sfx, A.counter_ticks(d), x['t0'] + tr, .6)
+                timed_counters.add(line_id)
             elif name.startswith('amb:'): A.add(sfx, A.room_tone(name[4:], d or x['dur']), x['t0'] + tr, .55)
             else: A.add(sfx, A.SFX[name]() if callable(A.SFX[name]) else A.SFX[name], x['t0'] + tr)
         if x.get('whip_out'): A.add(sfx, A.whoosh(), x['t0'] + x['dur'] - .2, .8)
@@ -99,10 +122,9 @@ def cmd_audio():
         if e['kind'] == 'outro': A.add(sfx, A.sound_logo(), e['t0'] + .05)
     for l in tl.lines:                                                                # text cards type, counters tick
         t0, d = tl.cues[l['id']]
-        if l.get('card'):
-            from engine.widgets import type_times
+        if l.get('card') and l['id'] not in timed_cards:
             A.add(sfx, A.typing(type_times(l['text'], d), l['text']), t0, .25)   # owner 22 Nov: typing softer   # one key per letter, synced to the card
-        if l.get('counter'):
+        if l.get('counter') and l['id'] not in timed_counters:
             A.add(sfx, A.counter_ticks(1.4), t0 + .2, .6); A.add(sfx, A.low_tone() if l['counter'].get('colour') == 'orange' else A.ding(), t0 + 1.6, .7)
     out = A.mix(voice[:int(total * A.SR)], mus, sfx[:int(total * A.SR)], str(OUT / 'mix.wav')); print(out)
 

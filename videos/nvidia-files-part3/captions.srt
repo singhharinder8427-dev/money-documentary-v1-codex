@@ -1,0 +1,759 @@
+1
+00:00:00,000 --> 00:00:02,461
+Jensen Huang is back at Nvidia.
+
+2
+00:00:02,571 --> 00:00:05,667
+That same day, Washington blacklists Megaspeed,
+
+3
+00:00:05,667 --> 00:00:08,140
+a company that bought Nvidia chips.
+
+4
+00:00:08,250 --> 00:00:09,507
+By the closing bell,
+
+5
+00:00:09,507 --> 00:00:11,543
+Nvidia stock is up thirty-one and
+
+6
+00:00:11,543 --> 00:00:12,652
+a half percent.
+
+7
+00:00:12,762 --> 00:00:15,444
+Six days earlier, Nvidia’s chair had told
+
+8
+00:00:15,444 --> 00:00:17,998
+investors the board had no intention of
+
+9
+00:00:17,998 --> 00:00:19,489
+bringing Huang back.
+
+10
+00:00:19,599 --> 00:00:21,459
+So what changed between that call
+
+11
+00:00:21,459 --> 00:00:22,553
+and Monday morning?
+
+12
+00:00:22,553 --> 00:00:23,756
+Start with the person
+
+13
+00:00:23,756 --> 00:00:24,945
+who took his seat.
+
+14
+00:00:30,355 --> 00:00:31,978
+November seventeenth.
+
+15
+00:00:31,978 --> 00:00:33,899
+Nvidia’s earnings call.
+
+16
+00:00:34,009 --> 00:00:36,455
+The company has just reported almost a
+
+17
+00:00:36,455 --> 00:00:38,902
+hundred and sixteen billion dollars in
+
+18
+00:00:38,902 --> 00:00:40,093
+quarterly revenue.
+
+19
+00:00:40,093 --> 00:00:41,661
+About twice what it made
+
+20
+00:00:41,661 --> 00:00:42,815
+a year earlier.
+
+21
+00:00:42,925 --> 00:00:45,757
+And the person reporting those results is
+
+22
+00:00:45,757 --> 00:00:46,768
+Colette Kress.
+
+23
+00:00:46,768 --> 00:00:49,869
+She’s been Nvidia’s finance chief since 2013.
+
+24
+00:00:49,869 --> 00:00:51,772
+Now she has a second job.
+
+25
+00:00:51,882 --> 00:00:55,031
+Five days earlier, Nvidia had announced Huang’s
+
+26
+00:00:55,031 --> 00:00:58,443
+resignation after he disclosed personal conduct the
+
+27
+00:00:58,443 --> 00:01:01,546
+company said was inconsistent with its code.
+
+28
+00:01:01,656 --> 00:01:04,325
+Kress took over as interim CEO and
+
+29
+00:01:04,325 --> 00:01:06,076
+kept her job as CFO.
+
+30
+00:01:06,186 --> 00:01:08,997
+Chair Harvey Jones told investors the board
+
+31
+00:01:08,997 --> 00:01:11,041
+had hired a search firm to find
+
+32
+00:01:11,041 --> 00:01:12,277
+a permanent CEO.
+
+33
+00:01:12,387 --> 00:01:13,886
+Who’s running the company?
+
+34
+00:01:13,996 --> 00:01:14,896
+Kress.
+
+35
+00:01:14,949 --> 00:01:15,987
+And the search?
+
+36
+00:01:16,097 --> 00:01:17,451
+Already started.
+
+37
+00:01:17,561 --> 00:01:20,033
+The earnings call gave investors a strong
+
+38
+00:01:20,033 --> 00:01:21,975
+quarter and a plan for who would
+
+39
+00:01:21,975 --> 00:01:23,126
+run the company.
+
+40
+00:01:23,236 --> 00:01:26,075
+But Nvidia announced something else that day.
+
+41
+00:01:26,075 --> 00:01:28,112
+Its board had set up a committee
+
+42
+00:01:28,112 --> 00:01:31,349
+to oversee national security and export controls.
+
+43
+00:01:31,459 --> 00:01:32,740
+The search firm would
+
+44
+00:01:32,740 --> 00:01:33,729
+help find a CEO.
+
+45
+00:01:33,729 --> 00:01:35,942
+The committee would have to ask where
+
+46
+00:01:35,942 --> 00:01:37,548
+Nvidia’s chips ended up.
+
+47
+00:01:37,658 --> 00:01:40,294
+And that question led back to Singapore.
+
+48
+00:01:42,904 --> 00:01:44,822
+On the same day as that earnings
+
+49
+00:01:44,822 --> 00:01:47,845
+call, the Commerce and Justice departments released
+
+50
+00:01:47,845 --> 00:01:49,738
+their timeline for Megaspeed.
+
+51
+00:01:49,848 --> 00:01:51,411
+It started in 2024.
+
+52
+00:01:51,411 --> 00:01:55,004
+Commerce says it opened an investigation into
+
+53
+00:01:55,004 --> 00:01:57,341
+possible export violations.
+
+54
+00:01:57,451 --> 00:02:00,692
+In May 2025, investigators asked Nvidia for
+
+55
+00:02:00,692 --> 00:02:03,344
+records of direct or indirect sales
+
+56
+00:02:03,344 --> 00:02:04,376
+to Megaspeed.
+
+57
+00:02:04,376 --> 00:02:06,954
+In June, Nvidia put the company on
+
+58
+00:02:06,954 --> 00:02:08,725
+its own no-sell list.
+
+59
+00:02:08,835 --> 00:02:10,712
+What records do they want?
+
+60
+00:02:10,822 --> 00:02:11,978
+Direct sales.
+
+61
+00:02:11,978 --> 00:02:13,779
+Indirect sales too.
+
+62
+00:02:13,889 --> 00:02:15,729
+That second category matters.
+
+63
+00:02:15,729 --> 00:02:17,877
+An invoice can tell you who bought
+
+64
+00:02:17,877 --> 00:02:18,797
+the equipment.
+
+65
+00:02:18,797 --> 00:02:21,005
+Investigators also want to know who
+
+66
+00:02:21,005 --> 00:02:22,321
+ended up using it.
+
+67
+00:02:22,431 --> 00:02:25,537
+United States and Singaporean officials checked a
+
+68
+00:02:25,537 --> 00:02:28,333
+Megaspeed site and interviewed its then-CEO,
+
+69
+00:02:28,333 --> 00:02:31,402
+Alice Huang, according to the joint statement.
+
+70
+00:02:31,512 --> 00:02:34,122
+The Justice Department later took the lead
+
+71
+00:02:34,122 --> 00:02:37,035
+on the criminal investigation into the company.
+
+72
+00:02:37,035 --> 00:02:39,766
+Megaspeed has denied that there was evidence
+
+73
+00:02:39,766 --> 00:02:41,555
+of illicit chip transfers.
+
+74
+00:02:41,665 --> 00:02:43,948
+By the time Nvidia was looking for
+
+75
+00:02:43,948 --> 00:02:45,904
+a new CEO, it had already cut
+
+76
+00:02:45,904 --> 00:02:46,883
+Megaspeed off.
+
+77
+00:02:46,883 --> 00:02:49,772
+The federal investigation was still open.
+
+78
+00:02:49,882 --> 00:02:51,098
+And over the weekend,
+
+79
+00:02:51,098 --> 00:02:53,198
+the question of who would lead Nvidia
+
+80
+00:02:53,198 --> 00:02:54,619
+reached the president.
+
+81
+00:02:57,229 --> 00:03:00,077
+Pull up the November seventeenth transcript.
+
+82
+00:03:00,077 --> 00:03:02,038
+Here’s the phrase to remember.
+
+83
+00:03:02,038 --> 00:03:04,443
+Jones said the board “does not intend
+
+84
+00:03:04,443 --> 00:03:06,428
+to reinstate Jensen as CEO.”
+
+85
+00:03:06,538 --> 00:03:08,922
+Then President Trump got involved.
+
+86
+00:03:08,922 --> 00:03:11,102
+He told CNBC he had spoken with
+
+87
+00:03:11,102 --> 00:03:13,487
+Nvidia’s board and persuaded it to
+
+88
+00:03:13,487 --> 00:03:14,863
+bring Huang back.
+
+89
+00:03:14,973 --> 00:03:18,032
+Nvidia confirmed the board received input from
+
+90
+00:03:18,032 --> 00:03:20,115
+senior United States officials.
+
+91
+00:03:20,115 --> 00:03:22,523
+It also said directors held a series
+
+92
+00:03:22,523 --> 00:03:25,276
+of discussions and meetings with Huang.
+
+93
+00:03:25,386 --> 00:03:28,167
+What did the administration actually review?
+
+94
+00:03:28,277 --> 00:03:31,236
+Reuters, citing people familiar with the matter,
+
+95
+00:03:31,236 --> 00:03:34,315
+reported that the Justice Department had conducted
+
+96
+00:03:34,315 --> 00:03:37,092
+no formal investigation into Huang before the
+
+97
+00:03:37,092 --> 00:03:39,235
+president pushed for his return.
+
+98
+00:03:39,345 --> 00:03:42,648
+Those sources said Attorney General Todd Blanche
+
+99
+00:03:42,648 --> 00:03:46,153
+based his assessment on ongoing investigations into
+
+100
+00:03:46,153 --> 00:03:49,051
+Nvidia customers and had found no evidence
+
+101
+00:03:49,051 --> 00:03:50,954
+Huang had broken the law.
+
+102
+00:03:51,064 --> 00:03:52,939
+Do we have the board’s decision?
+
+103
+00:03:53,049 --> 00:03:54,189
+Pull the filing.
+
+104
+00:03:54,189 --> 00:03:55,412
+Check the date.
+
+105
+00:03:55,522 --> 00:03:56,935
+The news broke Monday.
+
+106
+00:03:56,935 --> 00:03:58,716
+The date on the filing takes
+
+107
+00:03:58,716 --> 00:03:59,972
+you back one day.
+
+108
+00:04:00,082 --> 00:04:02,270
+Sunday, November twenty-second.
+
+109
+00:04:02,270 --> 00:04:04,664
+Five days after the earnings call,
+
+110
+00:04:04,664 --> 00:04:08,289
+Nvidia’s board reinstated Jensen Huang as president,
+
+111
+00:04:08,289 --> 00:04:09,739
+CEO, and director.
+
+112
+00:04:09,849 --> 00:04:11,643
+The vote was unanimous.
+
+113
+00:04:12,853 --> 00:04:15,383
+On Monday, Nvidia said its board was
+
+114
+00:04:15,383 --> 00:04:18,528
+confident the reinstatement posed no national
+
+115
+00:04:18,528 --> 00:04:19,703
+security risk.
+
+116
+00:04:19,813 --> 00:04:21,418
+In the same announcement,
+
+117
+00:04:21,418 --> 00:04:24,690
+Nvidia said its independent board investigation into
+
+118
+00:04:24,690 --> 00:04:27,159
+reports that Huang had been targeted by
+
+119
+00:04:27,159 --> 00:04:30,148
+a foreign intelligence effort would continue.
+
+120
+00:04:30,258 --> 00:04:31,332
+Huang was back.
+
+121
+00:04:31,332 --> 00:04:33,762
+The investigation was still open.
+
+122
+00:04:33,872 --> 00:04:35,560
+And before Monday was over,
+
+123
+00:04:35,560 --> 00:04:37,881
+Washington had a filing of its own.
+
+124
+00:04:40,491 --> 00:04:43,587
+Employees cheered as Huang returned to Nvidia’s
+
+125
+00:04:43,587 --> 00:04:44,640
+headquarters.
+
+126
+00:04:44,750 --> 00:04:47,842
+In Washington, the Commerce Department added seven
+
+127
+00:04:47,842 --> 00:04:50,085
+entities to a trade blacklist called
+
+128
+00:04:50,085 --> 00:04:51,116
+the Entity List.
+
+129
+00:04:51,116 --> 00:04:53,602
+Megaspeed’s Singapore company was on it,
+
+130
+00:04:53,602 --> 00:04:56,541
+along with entities in Malaysia and Thailand.
+
+131
+00:04:56,651 --> 00:04:59,840
+Commerce cited the risk that advanced computing
+
+132
+00:04:59,840 --> 00:05:02,763
+equipment could be diverted to unauthorized
+
+133
+00:05:02,763 --> 00:05:03,910
+users or uses.
+
+134
+00:05:04,020 --> 00:05:06,722
+For items covered by United States export
+
+135
+00:05:06,722 --> 00:05:10,195
+rules, the listing meant transactions involving those
+
+136
+00:05:10,195 --> 00:05:12,919
+companies generally required a license.
+
+137
+00:05:13,029 --> 00:05:16,092
+Regulators would review those applications with a
+
+138
+00:05:16,092 --> 00:05:17,652
+presumption of denial.
+
+139
+00:05:17,762 --> 00:05:19,311
+Can we release the order?
+
+140
+00:05:19,421 --> 00:05:21,062
+It needs a license.
+
+141
+00:05:21,172 --> 00:05:22,253
+Will we get one?
+
+142
+00:05:22,363 --> 00:05:24,402
+The starting position is no.
+
+143
+00:05:24,512 --> 00:05:27,108
+Earlier, one supplier had decided to stop
+
+144
+00:05:27,108 --> 00:05:28,468
+selling to Megaspeed.
+
+145
+00:05:28,468 --> 00:05:30,817
+Now a federal rule changed what other
+
+146
+00:05:30,817 --> 00:05:33,563
+suppliers could do with covered products.
+
+147
+00:05:33,673 --> 00:05:36,046
+The two decisions on Monday answered
+
+148
+00:05:36,046 --> 00:05:37,392
+different questions.
+
+149
+00:05:37,392 --> 00:05:40,277
+Nvidia’s board decided who would run Nvidia.
+
+150
+00:05:40,277 --> 00:05:43,739
+Commerce decided who could receive certain technology
+
+151
+00:05:43,739 --> 00:05:45,621
+under United States rules.
+
+152
+00:05:45,731 --> 00:05:46,949
+At the closing bell,
+
+153
+00:05:46,949 --> 00:05:49,096
+Nvidia shares were up thirty-one and
+
+154
+00:05:49,096 --> 00:05:50,175
+a half percent.
+
+155
+00:05:50,285 --> 00:05:52,289
+Reuters put the gain at nearly a
+
+156
+00:05:52,289 --> 00:05:54,354
+trillion dollars in market value.
+
+157
+00:05:54,354 --> 00:05:56,783
+Even that rebound left the shares below
+
+158
+00:05:56,783 --> 00:05:59,726
+where they’d traded before Huang’s departure.
+
+159
+00:05:59,836 --> 00:06:01,681
+How much did Nvidia gain?
+
+160
+00:06:01,791 --> 00:06:03,971
+Almost a trillion in market value.
+
+161
+00:06:04,081 --> 00:06:04,992
+In the bank?
+
+162
+00:06:05,102 --> 00:06:06,099
+On the ticker.
+
+163
+00:06:06,209 --> 00:06:08,300
+If you’d held a thousand dollars of
+
+164
+00:06:08,300 --> 00:06:10,449
+Nvidia shares at the previous close,
+
+165
+00:06:10,449 --> 00:06:12,714
+that move would have added about three
+
+166
+00:06:12,714 --> 00:06:15,096
+hundred and fifteen dollars to the value
+
+167
+00:06:15,096 --> 00:06:16,291
+of your position.
+
+168
+00:06:16,401 --> 00:06:18,566
+It was a price investors were willing
+
+169
+00:06:18,566 --> 00:06:20,539
+to pay for the shares that day.
+
+170
+00:06:20,649 --> 00:06:23,379
+Two days later, Senator Cory Booker asked
+
+171
+00:06:23,379 --> 00:06:25,979
+Nvidia to preserve records connected to
+
+172
+00:06:25,979 --> 00:06:27,169
+Huang’s return.
+
+173
+00:06:27,279 --> 00:06:29,725
+He asked who in government had spoken
+
+174
+00:06:29,725 --> 00:06:32,430
+to the board and whether export licensing
+
+175
+00:06:32,430 --> 00:06:35,606
+or enforcement came up in those conversations.
+
+176
+00:06:35,716 --> 00:06:38,493
+The public documents establish the sequence.
+
+177
+00:06:38,493 --> 00:06:41,332
+The content of those private conversations is
+
+178
+00:06:41,332 --> 00:06:42,963
+still an open question.
+
+179
+00:06:43,073 --> 00:06:45,603
+On Tuesday, Nvidia told investors it was
+
+180
+00:06:45,603 --> 00:06:48,221
+looking for someone to fill that chair.
+
+181
+00:06:48,331 --> 00:06:50,715
+By Sunday, every director had voted to
+
+182
+00:06:50,715 --> 00:06:52,700
+give it back to Jensen Huang.
+
+183
+00:06:52,810 --> 00:06:54,848
+There’s another chair waiting for
+
+184
+00:06:54,848 --> 00:06:55,986
+him in Washington.
+
+185
+00:06:55,986 --> 00:06:58,743
+The Senate Banking Committee has listed Huang
+
+186
+00:06:58,743 --> 00:07:00,901
+as a witness for its December third
+
+187
+00:07:00,901 --> 00:07:02,729
+hearing on export controls.
+
+188
+00:07:02,839 --> 00:07:05,347
+The board has answered who runs Nvidia.
+
+189
+00:07:05,457 --> 00:07:06,960
+Now the Senate gets to ask
+
+190
+00:07:06,960 --> 00:07:08,335
+where the chips went.

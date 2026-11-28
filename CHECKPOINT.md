@@ -1,6 +1,41 @@
-# Checkpoint - 24 Nov 2026 (read this right after START_HERE.md)
+# Checkpoint • 28 Nov 2026
 
-## 0. Latest (24 Nov 2026)
+## Latest · The Nvidia Files, Part 3
+
+- Working repo is `singhharinder8427-dev/money-documentary-v1-codex` on `main`. The original `money-documentary-v1` is a read-only reference.
+- The approved cut ran **7:21.23** at **1920×1080, 30 fps**, with 159 shots. The **Case File** end screen starts at **7:13.23** and holds for exactly **8 seconds**. It shows Part 2 on the left and the Dirty Dollar logo on the right.
+- The final MP4 passed full video and audio decoding. Speech recognition matched 92.7% of the script. The isolated “Kress” line still needs an ear check.
+- Part 3 files are under `videos/nvidia-files-part3/`. The checkout includes the script, shot plan, ending artwork, 71 Kokoro voice clips and their measured cues, plus the verified `captions.srt`.
+- All three 1280×720 thumbnail JPEGs are in `thumbnails/`. A (`part3-a-same-day.jpg`) is the recommended first test. Suggested title is **Nvidia’s CEO Returned. Then the U.S. Blacklisted a Customer**.
+- The 1.5 GB cloud master is in `videos/nvidia-files-part3/out/final.mp4` on the cloud workspace. GitHub’s standard file cap keeps the rendered master out of the checkout.
+
+### Produce the upload MP4 on Windows
+
+Open PowerShell in your existing `money-documentary-v1-codex` checkout. Use the project’s installed Python packages, fonts and FFmpeg. The bundled voice clips already contain the narration and dialogue used in the cloud cut.
+
+```powershell
+git pull --ff-only origin main
+```
+
+```powershell
+Set-Location .\videos\nvidia-files-part3
+```
+
+```powershell
+python ..\..\.claude\skills\documentary-animator\make_video.py render
+```
+
+```powershell
+python ..\..\.claude\skills\documentary-animator\make_video.py audio
+```
+
+```powershell
+python ..\..\.claude\skills\documentary-animator\make_video.py final
+```
+
+The resulting upload file is `out/final.mp4`. In YouTube Studio, add the Part 2 video and the subscribe element over the final 8 seconds to make the end screen clickable.
+
+## 0. Part 2 handoff (24 Nov 2026)
 - **The Nvidia Files - Part 2** ("Who Warned Trump About Nvidia's CEO?", 6:10) is **DONE and LIVE on YouTube** (category
   Education). Rendered on the owner's PC; the owner made the thumbnail. Details: `videos/nvidia-files-part2/CHECKPOINT.md`.
 - All Part 1 + Part 2 assets are LOCKED in `ASSET_LIBRARY.md`.
@@ -58,7 +93,7 @@ Read `research/APPLY_NEXT_VIDEO.md` (owner's competitor-style research, files in
 
 ## 4. On the owner's PC
 ```
-cd D:\money-documentary-v1
+cd D:\money-documentary-v1-codex
 git pull
 claude
 ```

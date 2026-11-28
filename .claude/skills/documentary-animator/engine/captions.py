@@ -11,18 +11,36 @@ MAXW, SIZE, Y = 7, 50, 1045
 
 def chunks(tl):
     out = []                                                # [(t0, t1, [(word, w0, w1), ...])]
-    for l in tl.lines:
-        if l.get('card') or l['id'] not in tl.clips: continue
+    caption_cards = getattr(tl, 'caption_cards', ())
+    minimum = getattr(tl, 'min_caption_seconds', 0)
+    for line_index, l in enumerate(tl.lines):
+        if (l.get('card') and l['id'] not in caption_cards) or l['id'] not in tl.clips: continue
         t0, d = tl.cues[l['id']]; words = l['text'].split()
         if not words: continue
         weights = [len(w) + 1 for w in words]; tot = sum(weights); acc = 0.0; timed = []
         for w, wt in zip(words, weights):
             a = t0 + d * acc / tot; acc += wt; timed.append((w, a, t0 + d * acc / tot))
-        cur = []
+        cur = []; groups = []
         for i, item in enumerate(timed):
             cur.append(item)
             brk = len(cur) >= MAXW or re.search(r'[.!?;:]$', item[0]) or (re.search(r',$', item[0]) and len(cur) >= 4)
-            if brk or i == len(timed) - 1: out.append((cur[0][1], cur[-1][2] + .15, cur)); cur = []
+            if brk or i == len(timed) - 1:
+                groups.append(cur)
+                cur = []
+        if minimum:
+            for prev, group in zip(groups, groups[1:]):
+                while (len(prev) > 1 and len(group) < MAXW and group[-1][2] - group[0][1] < minimum
+                       and prev[-2][2] - prev[0][1] >= minimum and not re.search(r'[.!?;:]$', prev[-1][0])):
+                    group.insert(0, prev.pop())
+        for i, group in enumerate(groups):
+            stop = group[-1][2] + .15
+            if minimum:
+                if i + 1 < len(groups):
+                    stop = groups[i + 1][0][1]
+                else:
+                    boundary = tl.start(tl.lines[line_index + 1]['id']) if line_index + 1 < len(tl.lines) else tl.total
+                    stop = min(boundary, max(stop, group[0][1] + minimum))
+            out.append((group[0][1], stop, group))
     return out
 
 class Captions:
@@ -39,7 +57,11 @@ class Captions:
             ds(c, w, x, y, f, ink(9, (10, 17, 36))); ds(c, w, x, y, f, fp(col)); x += wd + sp
 
 def srt(tl, path):
-    def ts(s): h, s = divmod(s, 3600); m, s = divmod(s, 60); return f'{int(h):02d}:{int(m):02d}:{int(s):02d},{int(round((s % 1) * 1000)) % 1000:03d}'
+    def ts(value):
+        seconds, ms = divmod(round(value * 1000), 1000)
+        minutes, seconds = divmod(seconds, 60)
+        hours, minutes = divmod(minutes, 60)
+        return f'{hours:02d}:{minutes:02d}:{seconds:02d},{ms:03d}'
     lines = []
     for i, (t0, t1, words) in enumerate(chunks(tl), 1): lines += [str(i), f'{ts(t0)} --> {ts(t1)}', ' '.join(w for w, _, _ in words), '']
     open(path, 'w', encoding='utf-8').write('\n'.join(lines)); return path
