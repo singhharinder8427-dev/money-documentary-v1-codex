@@ -16,10 +16,15 @@ fix them all, re-check the changed shots, then report.
 - Every prop is HELD or RESTING on something: nothing floats (phones, hair dryers, papers, folders). Phones lie flat on
   tables. Furniture stands on the floor with legs: desks have tops, legs and height; monitors sit on stands on the desk.
 - Vehicles have drivers; tools have hands; documents have a desk or a hand under them.
+- For moving figures seen through office windows, follow their path across the shot. Check that their feet stay on
+  visible exterior ground at the right depth and scale, and that the glass and window frame contain the motion.
 
 ## 2. Does every face match the line's emotion?
 - Talking mouths must follow the emotion: no grin on a threat, bad news, a question or a shock line.
   Angry / suspicious -> flat or frown + brows down; shocked -> o-mouth + wide eyes; worried -> flat + brows up.
+- Watch each dialogue beat with sound. Check for a facial and physical reaction as the emotion changes, and look for
+  subtle gestures or posture shifts timed to the line. A sad line can lower the gaze and shoulders. A shock can widen
+  the eyes and pull the body back.
 - Characters who look alike in outfit must not be confused (e.g. an investor must not wear the inspector's hi-vis vest).
 
 ## 3. Does every movement have a sound?
@@ -36,6 +41,9 @@ fix them all, re-check the changed shots, then report.
 ## 5. Text, numbers and labels
 - No text overflows its box (calendar years, mastheads, plates, stamps, tags) or the frame; nothing hides under the
   caption bar (bottom ~120 px) or at the frame edges after the camera zoom (check START and END frames).
+- Check the rendered orange digital counter at its widest animated and final values. Center the complete glyph bounds
+  inside the box and verify clear space on all four sides, including around decimal points, signs, and percent symbols.
+- Play each chapter title at normal speed. Verify that the whole title is easy to read during its fully visible hold.
 - Labels read in the right order ("down more than 5%", not "-5.0% MORE THAN"). No duplicate labels in one shot.
 - Typed cards finish typing by about half the line so the viewer can read them; the typing never trails the voice.
 - **Every caption, one by one** (owner, 26 Nov 2026, Hindi test): read `out/captions.srt` line by line next to the voice.
@@ -51,7 +59,8 @@ fix them all, re-check the changed shots, then report.
 ## 6. Repetition and immersion (the owner dislikes repeated backdrops)
 - Count shots on the plain framed navy backdrop; keep it for typed quote cards and a few big beats only. Documents go
   on desks / in hands, counters and charts on screens in real rooms, newspapers on a newsroom desk.
-- No more than 2 near-identical shots in a row (same board, same set, same angle). Vary angle or cut to a small scene.
+- Check consecutive story beats on the timeline. Use each background composition and graphic element once, and switch to
+  a distinct, script-relevant visual every 3 to 3.5 seconds. A six-second line needs multiple visual beats.
 - Use the map / explainer modules where the story moves between countries or companies (only where needed).
 
 ## 7. Props and assets

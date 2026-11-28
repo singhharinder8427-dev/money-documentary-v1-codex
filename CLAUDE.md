@@ -109,7 +109,7 @@ navy versions deleted. New assets ONLY use this look. Do not go back to monochro
 recreations for new places.
 
 ## 4. Shot plan (the "Ponzi standard")
-Plan the shot list like `videos/ponzi-full`: a hook that starts mid-action, a new picture every 2-3 s, a visual beat
+Plan the shot list like `videos/ponzi-full`: a hook that starts mid-action, frequent visual changes, a visual beat
 (card / counter / stamp / chart / dialogue / place jump) every 20-30 s, moving camera, varied angles (no repeated wides),
 story-specific animation (`anim`: hand slams, stamps, newspapers, calendars, police car + spotlight), the red-flags
 board in the lesson part, the creative quality check (3 frames per shot, "would adding something make it more
@@ -122,6 +122,20 @@ Alice Huang is always tagged "alleged"; generic dramatised roles get "THE <ROLE>
 record it in the shot hint. Never skip it and never wait for the owner to ask.
 
 ("Shorts" in the owner's point 3 means SHOTS - the shot plan - not YouTube Shorts.)
+
+### 4a. Production rules from The Nvidia Files, Part 3 (28 Nov 2026)
+
+- **Background movement.** Keep outdoor pedestrians on an actual exterior walking surface at the correct scale. In an
+  office view, place their path behind the glass and clip it to the window so the figures stay outside the room.
+- **Chapter titles.** Lengthen the fully visible hold between the entrance and exit animations. Play each title at
+  normal speed and give viewers enough time to read the whole title, including longer titles.
+- **Visual variety.** Use each story background composition and graphic element for one beat. Change the main visual
+  every 3 to 3.5 seconds. Break longer lines into distinct, script-relevant visual beats and plan enough scenes, props,
+  diagrams, documents, or character reactions to show what each line describes.
+- **Digital counters.** Center the rendered orange digits horizontally and vertically inside the border. Keep visible
+  padding around the full value, including signs and symbols, throughout the count and at the final value.
+- **Character acting.** Match facial expressions and body language to each spoken line and update them as the emotion
+  shifts. Time subtle movements such as a hand raise, head turn, or change of posture to the dialogue and reactions.
 
 ## 4b. Quality check BEFORE any render (hard rule, owner-set 22 Nov 2026)
 After the shots are coded and before asking to render: run `make_video.py qa` (3 frames per shot, real camera), review every sheet against SKILL.md step 5, fix, re-check changed shots, and tell the owner what was found.
@@ -143,3 +157,4 @@ whole script and shot plan, so each prompt is specific and truthful. Say which t
 ## 7. Working style
 - Owner is not a developer: PowerShell commands one per code block, step by step. Owner is in India (IST).
 - Listen first when feedback comes; collect the full list before changing anything. Keep usage low.
+- The owner may give instructions in Hindi. Reply in English and save project notes, documentation, and other repository updates in English.

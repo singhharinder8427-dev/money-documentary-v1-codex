@@ -100,12 +100,12 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
    word timings) and makes every character line with that character's fixed Kokoro voice (`engine/voices.py`
    `CHARACTER_VOICES`). Without a narration file, narrator lines get a temporary Kokoro voice so work can start.
    Watch the log for `NOT MATCHED` lines and Kokoro OOV warnings (add the word to `lex_extra.txt`).
-4. **Shot list** - copy `template/shots.py` to the video folder and write **one picture per sentence** (rules below).
+4. **Shot list** - copy `template/shots.py` to the video folder and break each script line into visual beats using `CLAUDE.md` §4.
 5. **Creative quality check (mandatory, by Claude) - follow `QA_CHECKLIST.md` (repo root) item by item every time** - run `python <skill>/make_video.py qa` (3 frames per shot with the REAL camera zoom/pan, HUD and captions -> `out/qa_sheet_N.jpg`; `QA_ONLY=n012,n013` re-checks only changed shots). Never skip it, never render before it. It means: render 3 frames per shot (start / middle / end) into ONE
    compact sheet and review every shot against this checklist; fix everything before the owner renders:
    - **Mistakes:** cut-off text or props, overlaps, empty first frames, characters hidden or too small, tables/props
      not readable, wrong colours (orange only for losses, no green), facts on screen that the script doesn't support.
-   - **Repetition:** no two shots in a row with the same composition; a new picture every 2-3 s (hook especially).
+   - **Repetition:** check the one-use rule for story compositions and graphics and the 3 to 3.5 second cadence in `CLAUDE.md` §4a.
    - **Look:** dots subtle (not dominant), vignette on scene shots, framed stage for diagrams/documents.
    - **Creativity:** for every shot ask "would adding something make this more interesting, immersive or
      eye-catching?" (a story-specific prop, a light sweep, a hand action, a detail close-up, a camera move) - add it.
@@ -139,7 +139,8 @@ Work in `videos/<slug>/` (the video folder). The runner is `make_video.py` in th
 
 ## Shot rules (retention)
 
-- **One picture per sentence**; something new every 20-30 s (card, counter, stamp, chart, dialogue, place jump).
+- **Script-driven visual beats.** Change the main story visual every 3 to 3.5 seconds and use each background composition
+  and graphic element once. Keep larger beats such as a chapter change or story turn distinct.
 - Every shot moves: push-in 5-10% (`zoom=(1.0, 1.07)`), small rotate on desk shots, whip on place jumps, shake on
   stamp hits. Never a frozen frame.
 - **Hook:** start in the middle of the action on a night set, a counter or stamp in the first 5 s, title card after

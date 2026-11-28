@@ -116,6 +116,19 @@ next render** (the full-length Ponzi video). Do not re-render the test video.
     Jensen's missing phone (28). Fix: n022 now uses the 'phone' pose (phone drawn in the hand). Rule in QA_CHECKLIST.md 1:
     every hand-at-head frame is checked for a real prop.
 
+## Round 4 - The Nvidia Files, Part 3 (owner feedback, 28 Nov 2026)
+
+The owner approved the Part 3 render and asked to apply this feedback starting with the next video. Part 3 stays open
+for thumbnail review. The production rules are in `CLAUDE.md` §4a and the review steps are in `QA_CHECKLIST.md`.
+
+40. **Ground background motion.** Outdoor pedestrians appeared to walk across the office floor. Keep them on exterior
+    ground behind the windows and clip the movement to the visible glass.
+41. **Lengthen chapter titles.** Give the title a longer fully visible hold so viewers have time to read it.
+42. **Change story visuals every 3 to 3.5 seconds.** Use each background composition or graphic once and pull more
+    distinct, relevant visuals from the script. A six-second line needs more than one visual beat.
+43. **Pad the digital counters.** Center the orange number inside its border and keep clear space on all sides.
+44. **Act out the dialogue.** Match expressions to emotional changes and time subtle hand and body movements to the line.
+
 ## Next
 - Make the **full-length Ponzi video** (full Template A script, ~10 min) with the `documentary-script` skill, then
   animate it with all fixes above applied. Ask the owner PC or cloud before rendering.
