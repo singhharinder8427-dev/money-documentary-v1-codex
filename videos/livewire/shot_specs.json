@@ -1,0 +1,1671 @@
+[
+  {
+    "id": 1,
+    "cue": "n001",
+    "event": null,
+    "art": [
+      "B1",
+      "M1",
+      "P01"
+    ],
+    "visual": "Low macro. Tag fills the front third in amber under the lamp, already resting in its holder. Pull sideways to uncover the front wheel.",
+    "audio": "Low room tone; one small card tick."
+  },
+  {
+    "id": 2,
+    "cue": "n001–n002",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Hard cut to a low side wide of the painted orange LiveWire with both wheels planted on the showroom stand. Let the setup read in silhouette.",
+    "audio": "Restrained showroom air."
+  },
+  {
+    "id": 3,
+    "cue": "n002–n003",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Top-down cut to the dated 2021 investor slide on the Evidence Desk. A hand moves off the 2025 projection to clear the number.",
+    "audio": "Paper lands on the desk."
+  },
+  {
+    "id": 4,
+    "cue": "n003",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Punch into the projected total for 2025. Display the gold 53,341 counter and hold the final value.",
+    "audio": "Fast, quiet ticks, then a soft finish."
+  },
+  {
+    "id": 5,
+    "cue": "n004",
+    "event": null,
+    "art": [
+      "B2",
+      "P01"
+    ],
+    "visual": "Match-cut to the tag resting against its sales holder as the actual count 653 resolves. Keep the date and ACTUAL visible above captions.",
+    "audio": "Short physical flip, muted ticks and settle."
+  },
+  {
+    "id": 6,
+    "cue": "n005",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Low wide down the edge of the display plinth. One lit motorcycle holds while dim floor markers recede in a strict grid.",
+    "audio": "Showroom tone, soft count ticks."
+  },
+  {
+    "id": 7,
+    "cue": "n005",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "High overhead. Isolate one filled bay from a grid labeled about 82 projected per one sold. Graphic scale, not a physical inventory.",
+    "audio": "One soft tick on the filled bay."
+  },
+  {
+    "id": 8,
+    "cue": "n006",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Macro straight down on the dashboard glass. Sales needle makes its first rise. The cash dial stays dark.",
+    "audio": "One restrained gauge tick."
+  },
+  {
+    "id": 9,
+    "cue": "n007",
+    "event": null,
+    "art": [
+      "B1",
+      "P01"
+    ],
+    "visual": "Reverse wide toward the showroom windows. Keep the tag on a dark exhibit holder under a narrow pool of light.",
+    "audio": "Music drops on the question."
+  },
+  {
+    "id": 10,
+    "cue": "n007",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Cut closer on the front wheel and empty floor behind it, with the showroom tone carrying through.",
+    "audio": "Showroom tone alone."
+  },
+  {
+    "id": 11,
+    "cue": "Main title",
+    "event": "title",
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Side-profile silhouette against the rear window, then the working title appears over the live light falloff. Keep the motorcycle and title clear of captions.",
+    "audio": "Quiet typewriter keys matched to the title reveal."
+  },
+  {
+    "id": 12,
+    "cue": "Chapter title",
+    "event": "chapter:1",
+    "art": [
+      "B4"
+    ],
+    "visual": "Chapter 1 over a slow lateral drift past the lab lamp. Use a readable fully visible title hold.",
+    "audio": "Lab bed crossfade; small chapter accent."
+  },
+  {
+    "id": 13,
+    "cue": "n008",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Overhead. The dated 2018 announcement lands on the Evidence Desk under an amber lamp. Mark Silicon Valley above it.",
+    "audio": "Paper slide and one desk tap."
+  },
+  {
+    "id": 14,
+    "cue": "n008",
+    "event": null,
+    "art": [
+      "B4"
+    ],
+    "visual": "Wide. Move past an empty testing station toward the electronics bench. Use a small place tag to establish the illustrative lab.",
+    "audio": "Low ventilation."
+  },
+  {
+    "id": 15,
+    "cue": "n009",
+    "event": null,
+    "art": [
+      "B4",
+      "P10"
+    ],
+    "visual": "Macro. Rake warm light over the fins of the battery housing resting on a rubber mat.",
+    "audio": "Quiet bench hum."
+  },
+  {
+    "id": 16,
+    "cue": "n009",
+    "event": null,
+    "art": [
+      "B4",
+      "P11"
+    ],
+    "visual": "Tighter reverse macro. Shift light to the separate controller and its connected leads. Type UNDER THE BODYWORK over the dark corner.",
+    "audio": "One soft connector click and synced keys."
+  },
+  {
+    "id": 17,
+    "cue": "n010",
+    "event": null,
+    "art": [
+      "B4",
+      "P12"
+    ],
+    "visual": "Side-on close shot. The orange fairing rests on a bench stand; push toward its edge.",
+    "audio": "Bench room tone."
+  },
+  {
+    "id": 18,
+    "cue": "n010",
+    "event": null,
+    "art": [
+      "B1",
+      "C1"
+    ],
+    "visual": "Wide from just inside the doors. Customer enters with curiosity and pauses at the line where the showroom lights begin.",
+    "audio": "Door and two footsteps. Lower third THE CUSTOMER · Dramatized."
+  },
+  {
+    "id": 19,
+    "cue": "n011",
+    "event": null,
+    "art": [
+      "M4",
+      "D"
+    ],
+    "visual": "Tall close insert of the documented prototype image treatment. Animate a dated strip beneath the grounded bike silhouette.",
+    "audio": "Soft timeline click."
+  },
+  {
+    "id": 20,
+    "cue": "n012",
+    "event": null,
+    "art": [
+      "B4",
+      "M1",
+      "P12"
+    ],
+    "visual": "Match cut from the prototype chassis to the production bike’s fairing edge in profile.",
+    "audio": "Soft cut accent."
+  },
+  {
+    "id": 21,
+    "cue": "n012",
+    "event": null,
+    "art": [
+      "B4",
+      "P10",
+      "P11"
+    ],
+    "visual": "Top-down shallow push over the equipment laid on its mat. Highlight the underbody materials in turn.",
+    "audio": "Bench hum and connector tap."
+  },
+  {
+    "id": 22,
+    "cue": "n013",
+    "event": null,
+    "art": [
+      "B1",
+      "M1",
+      "P02"
+    ],
+    "visual": "Low three-quarter showroom entrance view with the 2019 model on the hero stand and its placard resting at the near edge.",
+    "audio": "Room bed and soft placard set-down."
+  },
+  {
+    "id": 23,
+    "cue": "n014",
+    "event": null,
+    "art": [
+      "B2",
+      "P01"
+    ],
+    "visual": "Tight counter insert. The first model tag settles flat, MSRP $29,799. Let the number finish and read.",
+    "audio": "Counter ticks, soft finish."
+  },
+  {
+    "id": 24,
+    "cue": "n015",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "P01"
+    ],
+    "visual": "Eye-level close-up as the Customer’s brows lift and their eyes flick down toward the tag.",
+    "audio": "Dialogue and soft shop room tone."
+  },
+  {
+    "id": 25,
+    "cue": "n016",
+    "event": null,
+    "art": [
+      "B2",
+      "C2",
+      "P01"
+    ],
+    "visual": "Reverse with the Dealer turning the tag on the counter, face relaxed and matter-of-fact.",
+    "audio": "Card scrape beneath dialogue. Lower third THE DEALER · Dramatized."
+  },
+  {
+    "id": 26,
+    "cue": "n017",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Tight insert. Open dated Reuters notes and mark the scope as interviews with participating U.S. dealers.",
+    "audio": "Page rustle."
+  },
+  {
+    "id": 27,
+    "cue": "n018",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Measured move across a geographic map of the U.S. with sampled dealer locations represented as regional markers. Label it dealer reporting.",
+    "audio": "Quiet marker pops, no invented exact locations."
+  },
+  {
+    "id": 28,
+    "cue": "n018",
+    "event": null,
+    "art": [
+      "B1",
+      "C1"
+    ],
+    "visual": "View from behind a bike rack. An illustrative figure already in riding gear looks toward the display; Customer hesitates in the opposite foreground. Keep groups qualitative.",
+    "audio": "Soft showroom air; one fabric move."
+  },
+  {
+    "id": 29,
+    "cue": "n019",
+    "event": null,
+    "art": [
+      "B3",
+      "C1",
+      "M1",
+      "P06"
+    ],
+    "visual": "Side tracking at dusk. Helmeted rider and bike travel together on a paved forecourt, with wheels making contact throughout.",
+    "audio": "Tire hush, restrained electric whir."
+  },
+  {
+    "id": 30,
+    "cue": "n020",
+    "event": null,
+    "art": [
+      "B3",
+      "C1",
+      "M1"
+    ],
+    "visual": "Low reverse at the doorway as the bike rolls to a stop. Cut before needing a dismount pose.",
+    "audio": "Electric whir fades into a tire stop."
+  },
+  {
+    "id": 31,
+    "cue": "n020",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "P03"
+    ],
+    "visual": "Over-counter insert. Customer sets the key down and looks past it to the price tag.",
+    "audio": "Key clink."
+  },
+  {
+    "id": 32,
+    "cue": "n021",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "P05"
+    ],
+    "visual": "Shoulder close-up. Customer holds a palm above the counter and glances toward the brochure.",
+    "audio": "Dialogue and soft sleeve movement."
+  },
+  {
+    "id": 33,
+    "cue": "n022",
+    "event": null,
+    "art": [
+      "B2",
+      "C2",
+      "P03",
+      "P04",
+      "P05"
+    ],
+    "visual": "Side medium. Brochure slides into the Customer’s reach. Dealer hangs the key on the rail on the second phrase.",
+    "audio": "Paper slide then distinct key hook clink."
+  },
+  {
+    "id": 34,
+    "cue": "n023",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Oblique desk shot. Close the 2019 report under a clearly dated heading for early dealer reactions.",
+    "audio": "Paper fold."
+  },
+  {
+    "id": 35,
+    "cue": "n023",
+    "event": null,
+    "art": [
+      "B1"
+    ],
+    "visual": "Long-lens view toward a new display under a cloth edge. A time card advances to the next launch.",
+    "audio": "Soft calendar flip."
+  },
+  {
+    "id": 36,
+    "cue": "n024",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Medium profile. The old placard is lifted from its holder as the 2019 display goes dark.",
+    "audio": "Placard scrape, controlled lighting click."
+  },
+  {
+    "id": 37,
+    "cue": "n024",
+    "event": null,
+    "art": [
+      "B2",
+      "P01",
+      "P02"
+    ],
+    "visual": "Macro. Slide the lower-price tag into a fresh holder; leave the number for its next cue.",
+    "audio": "Paper swish."
+  },
+  {
+    "id": 38,
+    "cue": "Chapter title",
+    "event": "chapter:2",
+    "art": [
+      "B1"
+    ],
+    "visual": "Chapter 2 over a warehouse-window angle of the showroom, lighting still moving under the title.",
+    "audio": "Room bed and soft chapter accent."
+  },
+  {
+    "id": 39,
+    "cue": "n025",
+    "event": null,
+    "art": [
+      "B1",
+      "M2",
+      "P02"
+    ],
+    "visual": "Tight badge match cut to a white LiveWire ONE. Keep the stylized mark small and the bike’s silhouette clear.",
+    "audio": "Soft match-cut accent."
+  },
+  {
+    "id": 40,
+    "cue": "n025",
+    "event": null,
+    "art": [
+      "B1",
+      "M2"
+    ],
+    "visual": "High diagonal reveal of the full bike in a separate display bay. Date super July 2021.",
+    "audio": "Showroom room tone."
+  },
+  {
+    "id": 41,
+    "cue": "n026",
+    "event": null,
+    "art": [
+      "B2",
+      "P01"
+    ],
+    "visual": "Close on the new tag in a warm pool. Read $21,999 starting price before incentives.",
+    "audio": "Quiet counter ticks."
+  },
+  {
+    "id": 42,
+    "cue": "n027",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "P06"
+    ],
+    "visual": "Medium at the counter. Customer puts down a helmet before glancing sideways at the display.",
+    "audio": "Helmet heel thump, then dialogue."
+  },
+  {
+    "id": 43,
+    "cue": "n028",
+    "event": null,
+    "art": [
+      "B2",
+      "C2",
+      "P01"
+    ],
+    "visual": "From the Customer’s shoulder, Dealer aligns the two dated MSRP tags so the change reads at once.",
+    "audio": "Two small paper slides."
+  },
+  {
+    "id": 44,
+    "cue": "n029",
+    "event": null,
+    "art": [
+      "B2",
+      "P01"
+    ],
+    "visual": "Straight overhead. Brief hold on the lower-price tag beside the hand responding to it.",
+    "audio": "Shop tone; no accent under the line."
+  },
+  {
+    "id": 45,
+    "cue": "n030",
+    "event": null,
+    "art": [
+      "D",
+      "P01"
+    ],
+    "visual": "Graphic match from the edges of the tag to a darker investor-deck cover at desk level.",
+    "audio": "One page flip."
+  },
+  {
+    "id": 46,
+    "cue": "n030",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Overhead wipe across the presentation’s opening sheet, changing the scale of the frame from a retail tag to a deal document.",
+    "audio": "Paper on wood."
+  },
+  {
+    "id": 47,
+    "cue": "n031",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Split-depth desk shot. LiveWire folder enters from the left.",
+    "audio": "Soft folder slide."
+  },
+  {
+    "id": 48,
+    "cue": "n031",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Reverse desk insert. The AEA-Bridges Impact Corp. folder enters from the opposite side with a LISTED label.",
+    "audio": "Distinct second slide."
+  },
+  {
+    "id": 49,
+    "cue": "n031",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Clean diagram. One tile is the operating business, the other the listed merger partner. A route joins them at center.",
+    "audio": "Two quiet tile clicks."
+  },
+  {
+    "id": 50,
+    "cue": "n032",
+    "event": null,
+    "art": [
+      "D",
+      "C4"
+    ],
+    "visual": "Low-angle office two-shot lead, favor Analyst. Push the LiveWire folder toward the center of the desk.",
+    "audio": "Felt slide beneath dialogue. Lower third THE ANALYST · Dramatized."
+  },
+  {
+    "id": 51,
+    "cue": "n033",
+    "event": null,
+    "art": [
+      "D",
+      "C5"
+    ],
+    "visual": "Cut to Clerk from the opposite shoulder. Slide the listed partner folder into the gap.",
+    "audio": "Felt slide beneath dialogue. Lower third THE CLERK · Dramatized."
+  },
+  {
+    "id": 52,
+    "cue": "n034",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Tight overhead. Both folders aligned. Gold DEAL CLOSED stamp lands beside September 26, 2022.",
+    "audio": "One stamp thud at contact."
+  },
+  {
+    "id": 53,
+    "cue": "n035",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Reveal the net closing proceeds column on the document, framed by its hand-held paper corners.",
+    "audio": "Page scrape."
+  },
+  {
+    "id": 54,
+    "cue": "n035",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Push to a centered gold $294 million net proceeds counter. Add safe padding, while the source line stays small and readable.",
+    "audio": "Count ticks and quiet finish accent."
+  },
+  {
+    "id": 55,
+    "cue": "n036",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Two contributor routes brighten in sequence, Harley-Davidson then KYMCO; include the listed partner as a smaller reference line.",
+    "audio": "One soft click for each movement."
+  },
+  {
+    "id": 56,
+    "cue": "n036",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Desk-level close. Trace the two named contributions in the source record with an underline.",
+    "audio": "Pencil line."
+  },
+  {
+    "id": 57,
+    "cue": "n037",
+    "event": null,
+    "art": [
+      "B4",
+      "P11"
+    ],
+    "visual": "Side-lit lab bench, tied to product development.",
+    "audio": "Soft electronics hum."
+  },
+  {
+    "id": 58,
+    "cue": "n037",
+    "event": null,
+    "art": [
+      "B5",
+      "P07"
+    ],
+    "visual": "Horizontal assembly insert followed by a change in framing toward the dispatch lane. Keep the uses illustrative.",
+    "audio": "Restrained assembly bed, short mechanical contact."
+  },
+  {
+    "id": 59,
+    "cue": "n038",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Begin tight on Harley’s ownership line in the closing paperwork. Show that the date describes ownership at closing.",
+    "audio": "One pencil tap."
+  },
+  {
+    "id": 60,
+    "cue": "n038",
+    "event": null,
+    "art": [
+      "G",
+      "P03"
+    ],
+    "visual": "Ten-key ownership board. Illuminate nine together with the approximate stake label and hold.",
+    "audio": "Quiet metal key ticks."
+  },
+  {
+    "id": 61,
+    "cue": "n039",
+    "event": null,
+    "art": [
+      "D",
+      "C4"
+    ],
+    "visual": "Medium close, Analyst at the desk. Follow gaze toward the ticker update.",
+    "audio": "Quiet dialogue and one paper tap."
+  },
+  {
+    "id": 62,
+    "cue": "n040",
+    "event": null,
+    "art": [
+      "D",
+      "C5",
+      "P18"
+    ],
+    "visual": "Reverse. Clerk taps the Harley ownership line; reaction stays amused and brief.",
+    "audio": "Single fingertip tap."
+  },
+  {
+    "id": 63,
+    "cue": "n041",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Close on deal paperwork with an illustrative funding slip stacked on it.",
+    "audio": "Paper settles."
+  },
+  {
+    "id": 64,
+    "cue": "n041",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Push upward on the veiled forecast curve. Stop before the top years are visible.",
+    "audio": "Low transition swell under voice."
+  },
+  {
+    "id": 65,
+    "cue": "Chapter title",
+    "event": "chapter:3",
+    "art": [
+      "D"
+    ],
+    "visual": "Chapter 3 over desk light moving across the closed investor slide cover. Hold title in the safe area.",
+    "audio": "Page rustle and understated chapter accent."
+  },
+  {
+    "id": 66,
+    "cue": "n042",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Overhead. Draw the cover back to the real investor presentation and key THE SALES CURVE.",
+    "audio": "Paper drag with exact typewriter ticks."
+  },
+  {
+    "id": 67,
+    "cue": "n043",
+    "event": null,
+    "art": [
+      "B1",
+      "M2",
+      "M5",
+      "M6",
+      "P02"
+    ],
+    "visual": "Asset lineup in wide silhouette, with the premium ONE on the first stand and the covered planned models further down.",
+    "audio": "Showroom bed."
+  },
+  {
+    "id": 68,
+    "cue": "n043",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Insert the dated 2021 investor slide. Call out planned model range with an underline.",
+    "audio": "Soft paper tap."
+  },
+  {
+    "id": 69,
+    "cue": "n044",
+    "event": null,
+    "art": [
+      "B1",
+      "P01",
+      "P02",
+      "M5",
+      "M6"
+    ],
+    "visual": "Lateral close pass across price-tag shapes without assigning prices to the planned bikes.",
+    "audio": "Quiet cloth rustle."
+  },
+  {
+    "id": 70,
+    "cue": "n044",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Change to three customer silhouettes with differentiated posture and scale, clearly illustrative.",
+    "audio": "One muted marker click per transition."
+  },
+  {
+    "id": 71,
+    "cue": "n045",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Slide along the opening slope of a forecast-only graph with year labels. Keep the actuals separate.",
+    "audio": "Light ticker ticks."
+  },
+  {
+    "id": 72,
+    "cue": "n045",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Macro punch onto the last projected year column before the next line.",
+    "audio": "Tick bed ends on the punch."
+  },
+  {
+    "id": 73,
+    "cue": "n046",
+    "event": null,
+    "art": [
+      "D",
+      "C4"
+    ],
+    "visual": "Frontal medium. Analyst holds up three fingers low over the planning table, then points to the rider silhouettes.",
+    "audio": "Dialogue and faint sleeve brush. Re-show role tag after the gap."
+  },
+  {
+    "id": 74,
+    "cue": "n047",
+    "event": null,
+    "art": [
+      "D",
+      "C5"
+    ],
+    "visual": "Counter angle. Clerk slides the forecast to the side and holds the response with dry, level brows.",
+    "audio": "Paper slide. Re-show role tag after the gap."
+  },
+  {
+    "id": 75,
+    "cue": "n048",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "High-angle reprise of the opening investor column as a desk insert, cropped from a different side.",
+    "audio": "Soft paper tap."
+  },
+  {
+    "id": 76,
+    "cue": "n048",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Raking close-up on the forecast heading and 2025 date before the report flips to actuals.",
+    "audio": "Subtle page flex."
+  },
+  {
+    "id": 77,
+    "cue": "n049",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Side-by-side 2024 and 2025 actual totals under the same scale. Hold 653 from the hook. No single-year forecast joined to the actual line.",
+    "audio": "Two muted ticks."
+  },
+  {
+    "id": 78,
+    "cue": "n050",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Tight view on the genuine year-over-year improvement with the actuals still labeled.",
+    "audio": "Soft tick at settlement."
+  },
+  {
+    "id": 79,
+    "cue": "n050",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Cut to the original forecast reference with the 2025 actual slip beside it. Dates visible without reanimating both counters.",
+    "audio": "One paper slap at the cut."
+  },
+  {
+    "id": 80,
+    "cue": "n051",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Medium angle. Separate Harley term-loan sheet from the September 2022 closing papers.",
+    "audio": "Folder scrape."
+  },
+  {
+    "id": 81,
+    "cue": "n051",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Punch onto $75 million original borrowing, labeled LOAN and dated December 2025.",
+    "audio": "Quiet counter ticks."
+  },
+  {
+    "id": 82,
+    "cue": "n052",
+    "event": null,
+    "art": [
+      "D",
+      "P17"
+    ],
+    "visual": "Macro. Cash receipt sits beside a dated December 2025 tab, with the maturity flap closed.",
+    "audio": "Paper taps."
+  },
+  {
+    "id": 83,
+    "cue": "n052",
+    "event": null,
+    "art": [
+      "D",
+      "P17"
+    ],
+    "visual": "Reverse side insert. The tabs catch the lamp but the later date stays hidden.",
+    "audio": "Small divider flick."
+  },
+  {
+    "id": 84,
+    "cue": "n053",
+    "event": null,
+    "art": [
+      "D",
+      "C5"
+    ],
+    "visual": "Desk-level close. Clerk lifts the loan papers just above the investment folder.",
+    "audio": "Paper crease below dialogue."
+  },
+  {
+    "id": 85,
+    "cue": "n054",
+    "event": null,
+    "art": [
+      "D",
+      "C4"
+    ],
+    "visual": "Cut to Analyst opening the separate loan tab. MONEY OWED types in above the desk line.",
+    "audio": "Tab flip; short keyed typewriter run."
+  },
+  {
+    "id": 86,
+    "cue": "n055",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Wide enough to see both gauges. Put warm light on the rising sales tally and type SALES CLIMB AGAIN.",
+    "audio": "Tally ticks and synchronized keys."
+  },
+  {
+    "id": 87,
+    "cue": "n056",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Read 599 for January–September 2026. Label the period large and keep the full-year comparison visually separate.",
+    "audio": "Light tally ticks."
+  },
+  {
+    "id": 88,
+    "cue": "n056",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Overhead. Place the 2025 full-year total, 653, on a dated slip next to the nine-month filing.",
+    "audio": "Soft paper set-down."
+  },
+  {
+    "id": 89,
+    "cue": "n057",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Fast cut to the October filing. Camera moves onto Harley’s disclosed future-funding position.",
+    "audio": "Music ducks out at the start of the disclosure."
+  },
+  {
+    "id": 90,
+    "cue": "n057",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Macro. Underline funding beyond the existing loan. Hold the source and THE NEXT CHECK in silence after the line.",
+    "audio": "No music. Give the reveal a two-second hold."
+  },
+  {
+    "id": 91,
+    "cue": "n058",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Two physical sheets enter from left and right, one marked OWNER and the other LENDER.",
+    "audio": "One movement sound per sheet."
+  },
+  {
+    "id": 92,
+    "cue": "n058",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "High-angle composition with Harley at the common point. Keep the two roles identifiable.",
+    "audio": "One restrained click."
+  },
+  {
+    "id": 93,
+    "cue": "Chapter title",
+    "event": "chapter:4",
+    "art": [
+      "P09"
+    ],
+    "visual": "Chapter 4 over the darkened dashboard. Slow light across both dials, title held until legible.",
+    "audio": "Low chapter accent with the pulse tucked beneath voice."
+  },
+  {
+    "id": 94,
+    "cue": "n059",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Reverse macro from left dial to right. Reveal the cash gauge beneath the question.",
+    "audio": "One soft relay tick."
+  },
+  {
+    "id": 95,
+    "cue": "n059",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Refocus from a delivery slip to the nearby cash statement. Set up the two measurements.",
+    "audio": "Paper touch; leave space under the line."
+  },
+  {
+    "id": 96,
+    "cue": "n060",
+    "event": null,
+    "art": [
+      "B1",
+      "M1",
+      "M3",
+      "P02"
+    ],
+    "visual": "Low wide on two display heights for the full-size original and the shorter Honcho. Stage both on clean floor contacts.",
+    "audio": "Showroom bed."
+  },
+  {
+    "id": 97,
+    "cue": "n061",
+    "event": null,
+    "art": [
+      "D",
+      "P18",
+      "M3"
+    ],
+    "visual": "Oblique filing insert highlights LiveWire’s explanation of the shift in product mix; one small bike plate beside the page.",
+    "audio": "Pencil underline."
+  },
+  {
+    "id": 98,
+    "cue": "n062",
+    "event": null,
+    "art": [
+      "B2",
+      "P01"
+    ],
+    "visual": "Macro on the Trail model’s $4,999 launch price tag. Distinguish it from the earlier ONE launch.",
+    "audio": "Quiet tag tap."
+  },
+  {
+    "id": 99,
+    "cue": "n062",
+    "event": null,
+    "art": [
+      "B1",
+      "M3"
+    ],
+    "visual": "Close profile from wheel to handlebar showing the short wheelbase, knobby tires and mini-moto proportions.",
+    "audio": "Showroom tone."
+  },
+  {
+    "id": 100,
+    "cue": "n063",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "M3"
+    ],
+    "visual": "Side close. Customer bends slightly to read the small bike’s tag. Curious face, hands below the counter line.",
+    "audio": "Short fabric movement under dialogue. Re-show THE CUSTOMER · Dramatized."
+  },
+  {
+    "id": 101,
+    "cue": "n064",
+    "event": null,
+    "art": [
+      "B2",
+      "C2",
+      "P02"
+    ],
+    "visual": "Reverse medium. Dealer pulls the two placards a short distance apart to show two buyer categories.",
+    "audio": "Slide at the hand action. Re-show THE DEALER · Dramatized."
+  },
+  {
+    "id": 102,
+    "cue": "n065",
+    "event": null,
+    "art": [
+      "G",
+      "M2",
+      "M3"
+    ],
+    "visual": "Two stands on one clean stage as an illustrative comparison. A more affordable model moves off first with wheels touching the stage.",
+    "audio": "One restrained tire roll."
+  },
+  {
+    "id": 103,
+    "cue": "n065",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Top-down receipts overlay in dollars. Unit tally moves more quickly than the receipt stack, labeled illustrative and kept free of invented financial data.",
+    "audio": "Ticks and a short paper shuffle."
+  },
+  {
+    "id": 104,
+    "cue": "n066",
+    "event": null,
+    "art": [
+      "D",
+      "C5",
+      "P18"
+    ],
+    "visual": "Medium close. Clerk slides the delivery tally to the right, briefly upbeat.",
+    "audio": "Paper slide. Re-show THE CLERK · Dramatized."
+  },
+  {
+    "id": 105,
+    "cue": "n067",
+    "event": null,
+    "art": [
+      "D",
+      "C4",
+      "P18"
+    ],
+    "visual": "Reverse close. Analyst sets the operating statement beside the tally and points once.",
+    "audio": "Single desk tap. Re-show THE ANALYST · Dramatized."
+  },
+  {
+    "id": 106,
+    "cue": "n068",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Low glide across the motorcycle segment’s quarterly statement; the source header stays in view.",
+    "audio": "Paper touch."
+  },
+  {
+    "id": 107,
+    "cue": "n068",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Centered $2.7 million gold REVENUE readout; keep the quarterly period above and captions below.",
+    "audio": "Counter ticks and soft settle."
+  },
+  {
+    "id": 108,
+    "cue": "n069",
+    "event": null,
+    "art": [
+      "B5",
+      "P07"
+    ],
+    "visual": "Wide looking down the assembly aisle, with a fixture pass and empty assembly stands in perspective.",
+    "audio": "Low shop rail and fan bed."
+  },
+  {
+    "id": 109,
+    "cue": "n069",
+    "event": null,
+    "art": [
+      "B4",
+      "P11"
+    ],
+    "visual": "Tight tools and electronics insert to illustrate engineering costs.",
+    "audio": "Soft bench relay."
+  },
+  {
+    "id": 110,
+    "cue": "n069",
+    "event": null,
+    "art": [
+      "B1",
+      "P02"
+    ],
+    "visual": "Counter-side view of a showroom sales desk with a distinct focal prop.",
+    "audio": "Room tone in the brief crossfade."
+  },
+  {
+    "id": 111,
+    "cue": "n070",
+    "event": null,
+    "art": [
+      "B6",
+      "P14",
+      "P07"
+    ],
+    "visual": "High-angle workshop analogy. Rent envelope lands beside two bike positions. Tag the example as illustrative.",
+    "audio": "Firm envelope contact and small shop fan."
+  },
+  {
+    "id": 112,
+    "cue": "n070",
+    "event": null,
+    "art": [
+      "B6",
+      "P07"
+    ],
+    "visual": "Move to low bench level as mechanic-guided bike silhouettes roll along a grounded floor path and the envelope remains fixed.",
+    "audio": "Tire rolls in perspective."
+  },
+  {
+    "id": 113,
+    "cue": "n071",
+    "event": null,
+    "art": [
+      "B6",
+      "C3",
+      "P13",
+      "P14"
+    ],
+    "visual": "Medium. Mechanic lifts a torque wrench into the work area. Keep the prop in hand and the bench contact readable.",
+    "audio": "Tool pick-up. Lower third THE MECHANIC · Dramatized."
+  },
+  {
+    "id": 114,
+    "cue": "n071",
+    "event": null,
+    "art": [
+      "B6",
+      "P14"
+    ],
+    "visual": "Closer to the envelope as its corner catches the steady lamp. A second tool action plays out of focus.",
+    "audio": "Soft ratchet click, low room tone."
+  },
+  {
+    "id": 115,
+    "cue": "n072",
+    "event": null,
+    "art": [
+      "D",
+      "C5",
+      "P16"
+    ],
+    "visual": "Close on Clerk with pencil touching ledger edge, then a puzzled lift without moving toward the head.",
+    "audio": "Pencil touch and dialogue."
+  },
+  {
+    "id": 116,
+    "cue": "n073",
+    "event": null,
+    "art": [
+      "D",
+      "C4",
+      "P14"
+    ],
+    "visual": "On the reply cut to Analyst tapping the envelope with a straight face, then cut out on tap.",
+    "audio": "One fingertip tap."
+  },
+  {
+    "id": 117,
+    "cue": "n074",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Show same-quarter operating result columns side by side. Highlight the improved direction with a small reading underline.",
+    "audio": "Pencil tick."
+  },
+  {
+    "id": 118,
+    "cue": "n074",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Crop closer into the space between break-even and the result. This is a directional lead-in, with the exact loss held for the next shot.",
+    "audio": "Music space before the reveal."
+  },
+  {
+    "id": 119,
+    "cue": "n075",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Centered orange $17 million OPERATING LOSS. Use a separate labeled area from revenue and check full animated glyph width.",
+    "audio": "Soft count ticks, low settle."
+  },
+  {
+    "id": 120,
+    "cue": "n076",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Desk-level page turn between operating statement and statement of cash flows, with separate tabs.",
+    "audio": "Paper flip timed to contact."
+  },
+  {
+    "id": 121,
+    "cue": "n076",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "High close locked on cash document heading. FOLLOW THE CASH keys take the beat.",
+    "audio": "Synced typing, no accent over narration."
+  },
+  {
+    "id": 122,
+    "cue": "n077",
+    "event": null,
+    "art": [
+      "D",
+      "C5",
+      "P15"
+    ],
+    "visual": "Tight. Clerk holds the invoice over both sheets and glances at the Analyst.",
+    "audio": "Dialogue and light paper flex."
+  },
+  {
+    "id": 123,
+    "cue": "n078",
+    "event": null,
+    "art": [
+      "D",
+      "C4",
+      "P15"
+    ],
+    "visual": "Reverse angled close. Analyst moves the invoice until it rests fully on the cash side.",
+    "audio": "Invoice slide beneath dialogue."
+  },
+  {
+    "id": 124,
+    "cue": "n079",
+    "event": null,
+    "art": [
+      "D",
+      "P17",
+      "P18"
+    ],
+    "visual": "Nine-month calendar aligns beside the cash flow statement. Period remains visible all the way through.",
+    "audio": "Three soft page ticks."
+  },
+  {
+    "id": 125,
+    "cue": "n079",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Orange counter lands at $38.3 million under OPERATING CASH USED. Date range stays readable.",
+    "audio": "Counter ticks then quiet."
+  },
+  {
+    "id": 126,
+    "cue": "n080",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "A separate bar identifies the September 30 cash and equivalents balance, $39.9 million. The previous period’s cash use stays dated on its own bar.",
+    "audio": "One soft bar cue."
+  },
+  {
+    "id": 127,
+    "cue": "n080",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Desk close. Tilt from balance date to cash flow period line to keep the different measures grounded in the documents.",
+    "audio": "No added sound over the line."
+  },
+  {
+    "id": 128,
+    "cue": "n081",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Macro on the actual going-concern language under the lamp with a slow push and correct timeframe.",
+    "audio": "Quiet room tone as music dips."
+  },
+  {
+    "id": 129,
+    "cue": "n081",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Settle on SUBSTANTIAL DOUBT. Brief readable hold with the document still identifiable.",
+    "audio": "Sync a restrained text cue; hold with no stinger."
+  },
+  {
+    "id": 130,
+    "cue": "n082",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Wide overhead. Set the committee mandate on the desk with a dated corner label.",
+    "audio": "Paper lands."
+  },
+  {
+    "id": 131,
+    "cue": "n082",
+    "event": null,
+    "art": [
+      "D"
+    ],
+    "visual": "Pan to two open folder positions for sale and restructuring. Keep both visibly possible.",
+    "audio": "Distinct folder movements."
+  },
+  {
+    "id": 132,
+    "cue": "n083",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Close on illustrative loan and share documents placed in separate folders.",
+    "audio": "Two paper contacts."
+  },
+  {
+    "id": 133,
+    "cue": "n083",
+    "event": null,
+    "art": [
+      "D",
+      "P03"
+    ],
+    "visual": "Low insert. The loan side retains a repayment tab, then a separate ownership key lands beside the shares.",
+    "audio": "Tab movement and one key tap."
+  },
+  {
+    "id": 134,
+    "cue": "n083",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "Two readouts, REPAYMENT and OWNERSHIP, enter and settle without implying either option was chosen.",
+    "audio": "Two muted graphic ticks."
+  },
+  {
+    "id": 135,
+    "cue": "n084",
+    "event": null,
+    "art": [
+      "D",
+      "P17"
+    ],
+    "visual": "Original calendar tab returns. Swing around to the closed edge of the same loan folder.",
+    "audio": "One audible tab contact."
+  },
+  {
+    "id": 136,
+    "cue": "n084",
+    "event": null,
+    "art": [
+      "D",
+      "P17"
+    ],
+    "visual": "Overhead cut as the maturity tab flips to December 2027. Keep the text clear of captions.",
+    "audio": "Timed paper flip."
+  },
+  {
+    "id": 137,
+    "cue": "n085",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Oblique wide on the prospective investor folder with empty signature space.",
+    "audio": "Soft paper slide."
+  },
+  {
+    "id": 138,
+    "cue": "n085",
+    "event": null,
+    "art": [
+      "B5"
+    ],
+    "visual": "Cut to the dimming assembly aisle as an image of lower spending, with no closure implication.",
+    "audio": "Assembly bed falls back."
+  },
+  {
+    "id": 139,
+    "cue": "n086",
+    "event": null,
+    "art": [
+      "B1",
+      "M1",
+      "P01",
+      "P08"
+    ],
+    "visual": "Return to the showroom from a new reverse angle with a dark charging cable grounded at the bike. Tag is held on its mount.",
+    "audio": "Low electrical room tone."
+  },
+  {
+    "id": 140,
+    "cue": "n086",
+    "event": null,
+    "art": [
+      "B1",
+      "P01"
+    ],
+    "visual": "Push toward the illuminated tag while the motorcycle softens behind it.",
+    "audio": "Small cable settle."
+  },
+  {
+    "id": 141,
+    "cue": "n087",
+    "event": null,
+    "art": [
+      "B2",
+      "C1",
+      "P03",
+      "P01"
+    ],
+    "visual": "Counter close. The customer picks up the tag and keys. Reestablish the Customer role tag if the wider pose is used.",
+    "audio": "Key lift and gentle ring."
+  },
+  {
+    "id": 142,
+    "cue": "n087",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Top-angled pass across the displayed bike and its empty tag holder. Keep the foreground silhouette distinct.",
+    "audio": "Shop room tone."
+  },
+  {
+    "id": 143,
+    "cue": "n088",
+    "event": null,
+    "art": [
+      "D",
+      "P18"
+    ],
+    "visual": "Investor forecast briefly reflected in a match from glass to the paper sheet, with the 2025 projection clearly sourced.",
+    "audio": "Soft page flick."
+  },
+  {
+    "id": 144,
+    "cue": "n088",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Cut back to glass with the original tag shape fading out of reflection.",
+    "audio": "Quiet gauge bed."
+  },
+  {
+    "id": 145,
+    "cue": "n089",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Sales tally rises on the left, with the right dial dark at the edge.",
+    "audio": "Small counter ticks."
+  },
+  {
+    "id": 146,
+    "cue": "n089",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Rack focus from the left tally to the second dial without changing its reading.",
+    "audio": "Background music thins."
+  },
+  {
+    "id": 147,
+    "cue": "n089",
+    "event": null,
+    "art": [
+      "G"
+    ],
+    "visual": "WHO FUNDS THE NEXT MILE? types beside the dashboard silhouette.",
+    "audio": "Soft, synchronized typewriter keys."
+  },
+  {
+    "id": 148,
+    "cue": "n089",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Profile macro on the amber warning indicator coming into focus.",
+    "audio": "Single muted indicator relay."
+  },
+  {
+    "id": 149,
+    "cue": "n090",
+    "event": null,
+    "art": [
+      "B1",
+      "M1"
+    ],
+    "visual": "Brief low-wide return to the motorcycle under the last showroom spotlight.",
+    "audio": "Room tone under the last spoken line."
+  },
+  {
+    "id": 150,
+    "cue": "n090",
+    "event": null,
+    "art": [
+      "P09"
+    ],
+    "visual": "Final full-frame dashboard close. Cash warning stays amber. Hold the painted image through the close.",
+    "audio": "End on low electrical room tone and fade."
+  },
+  {
+    "id": 151,
+    "cue": "Closing music",
+    "event": "endscreen",
+    "art": [
+      "Case File"
+    ],
+    "visual": "Hold the approved Case File layout. Set The Nvidia Files, Part 3 on the left and the Dirty Dollar logo on the right. Keep both YouTube element areas clear.",
+    "audio": "Carry the closing music under the hold and fade at 07:42.00."
+  }
+]

@@ -1,0 +1,811 @@
+1
+00:00:00,000 --> 00:00:02,747
+Harley-Davidson put an electric motorcycle
+
+2
+00:00:02,747 --> 00:00:03,983
+in the showroom.
+
+3
+00:00:04,093 --> 00:00:05,879
+The forecast was huge.
+
+4
+00:00:05,989 --> 00:00:08,373
+More than fifty-three thousand units in
+
+5
+00:00:08,373 --> 00:00:09,715
+twenty twenty-five.
+
+6
+00:00:09,825 --> 00:00:12,708
+LiveWire sold six hundred and fifty-three.
+
+7
+00:00:12,818 --> 00:00:15,531
+For every eighty-two bikes in that original
+
+8
+00:00:15,531 --> 00:00:17,197
+forecast, one made it into
+
+9
+00:00:17,197 --> 00:00:18,518
+the sales figures.
+
+10
+00:00:18,628 --> 00:00:20,312
+And yet, the following year,
+
+11
+00:00:20,312 --> 00:00:22,203
+sales started climbing again.
+
+12
+00:00:22,313 --> 00:00:24,417
+Why did the company sound more worried
+
+13
+00:00:24,417 --> 00:00:26,508
+when the bikes were finally moving?
+
+14
+00:00:31,918 --> 00:00:33,590
+Before the sales forecast,
+
+15
+00:00:33,590 --> 00:00:35,634
+Harley set up a research shop in
+
+16
+00:00:35,634 --> 00:00:36,775
+Silicon Valley.
+
+17
+00:00:36,885 --> 00:00:39,195
+The company said the team would work
+
+18
+00:00:39,195 --> 00:00:42,068
+on electric vehicles, including batteries and
+
+19
+00:00:42,068 --> 00:00:43,404
+power electronics.
+
+20
+00:00:43,514 --> 00:00:45,812
+Harley was building a different kind of
+
+21
+00:00:45,812 --> 00:00:47,996
+motorcycle, and it wanted a different
+
+22
+00:00:47,996 --> 00:00:49,180
+kind of customer.
+
+23
+00:00:49,290 --> 00:00:51,212
+The prototype was already part of
+
+24
+00:00:51,212 --> 00:00:52,436
+the story by then.
+
+25
+00:00:52,546 --> 00:00:54,467
+Now Harley was putting a team on
+
+26
+00:00:54,467 --> 00:00:56,796
+the work that customers would never see
+
+27
+00:00:56,796 --> 00:00:58,110
+under the bodywork.
+
+28
+00:00:58,220 --> 00:01:00,432
+Then the first LiveWire reached dealers
+
+29
+00:01:00,432 --> 00:01:01,687
+in twenty nineteen.
+
+30
+00:01:01,797 --> 00:01:04,232
+The asking price was just under thirty
+
+31
+00:01:04,232 --> 00:01:05,506
+thousand dollars.
+
+32
+00:01:05,616 --> 00:01:07,127
+That’s the starting price?
+
+33
+00:01:07,237 --> 00:01:08,767
+Before you add anything.
+
+34
+00:01:08,876 --> 00:01:11,421
+Reuters spoke to dealers carrying the bike.
+
+35
+00:01:11,531 --> 00:01:14,500
+Some described interest from riders Harley already
+
+36
+00:01:14,500 --> 00:01:16,479
+knew, rather than the wave of new
+
+37
+00:01:16,479 --> 00:01:18,666
+buyers the company hoped to reach.
+
+38
+00:01:18,776 --> 00:01:20,090
+A test ride could make
+
+39
+00:01:20,090 --> 00:01:21,383
+the idea feel real.
+
+40
+00:01:21,493 --> 00:01:23,308
+The price still had to make sense
+
+41
+00:01:23,308 --> 00:01:24,847
+when the rider came back.
+
+42
+00:01:24,957 --> 00:01:26,467
+Can I have the brochure?
+
+43
+00:01:26,577 --> 00:01:26,897
+Sure.
+
+44
+00:01:26,897 --> 00:01:28,113
+The keys stay here.
+
+45
+00:01:28,223 --> 00:01:30,635
+The dealers in that report described
+
+46
+00:01:30,635 --> 00:01:31,744
+early reactions.
+
+47
+00:01:31,744 --> 00:01:33,570
+LiveWire still had years to
+
+48
+00:01:33,570 --> 00:01:34,959
+find its audience.
+
+49
+00:01:35,069 --> 00:01:37,257
+Harley’s next move was to give the
+
+50
+00:01:37,257 --> 00:01:39,759
+electric business its own badge and put
+
+51
+00:01:39,759 --> 00:01:41,972
+a lower number on the next bike.
+
+52
+00:01:44,582 --> 00:01:46,231
+In July twenty twenty-one,
+
+53
+00:01:46,231 --> 00:01:48,613
+the LiveWire ONE arrived under the new
+
+54
+00:01:48,613 --> 00:01:49,741
+LiveWire brand.
+
+55
+00:01:49,850 --> 00:01:52,057
+It started at just under twenty-two
+
+56
+00:01:52,057 --> 00:01:53,311
+thousand dollars.
+
+57
+00:01:53,421 --> 00:01:54,954
+Same price as before?
+
+58
+00:01:55,064 --> 00:01:56,511
+About eight grand lower.
+
+59
+00:01:56,621 --> 00:01:57,902
+That was the price of
+
+60
+00:01:57,902 --> 00:01:59,275
+entry for the buyer.
+
+61
+00:01:59,385 --> 00:02:02,108
+The price of building an electric motorcycle
+
+62
+00:02:02,108 --> 00:02:04,921
+business was a different number altogether.
+
+63
+00:02:05,031 --> 00:02:07,219
+Harley teamed up with a company that
+
+64
+00:02:07,219 --> 00:02:09,644
+was already listed on the stock exchange
+
+65
+00:02:09,644 --> 00:02:11,359
+and had been set up to merge
+
+66
+00:02:11,359 --> 00:02:12,869
+with another business.
+
+67
+00:02:12,979 --> 00:02:15,457
+One side brings the motorcycle business.
+
+68
+00:02:15,567 --> 00:02:16,945
+And the other brings a route
+
+69
+00:02:16,945 --> 00:02:18,093
+to the stock market.
+
+70
+00:02:18,203 --> 00:02:21,278
+The deal closed in September twenty twenty-two.
+
+71
+00:02:21,388 --> 00:02:24,659
+LiveWire raised about two hundred and ninety-four
+
+72
+00:02:24,659 --> 00:02:28,080
+million dollars after deal costs and redemptions.
+
+73
+00:02:28,190 --> 00:02:29,643
+Harley put money in.
+
+74
+00:02:29,643 --> 00:02:33,044
+So did KYMCO, a Taiwanese powersports company.
+
+75
+00:02:33,154 --> 00:02:34,671
+For the electric business,
+
+76
+00:02:34,671 --> 00:02:36,919
+that capital meant time to develop more
+
+77
+00:02:36,919 --> 00:02:38,811
+models and get them to market.
+
+78
+00:02:38,921 --> 00:02:40,911
+And once the paperwork was done,
+
+79
+00:02:40,911 --> 00:02:44,197
+Harley still owned roughly nine-tenths of LiveWire.
+
+80
+00:02:44,307 --> 00:02:46,414
+The name on the exchange changed.
+
+81
+00:02:46,524 --> 00:02:47,961
+Looks like the same name on
+
+82
+00:02:47,961 --> 00:02:49,137
+most of the shares.
+
+83
+00:02:49,247 --> 00:02:51,163
+Harley had put a big check behind
+
+84
+00:02:51,163 --> 00:02:52,967
+a business that was supposed to
+
+85
+00:02:52,967 --> 00:02:54,075
+get much bigger.
+
+86
+00:02:56,685 --> 00:02:58,929
+The sales curve depended on a whole
+
+87
+00:02:58,929 --> 00:03:00,076
+range of bikes.
+
+88
+00:03:00,186 --> 00:03:02,486
+The pitch put the premium LiveWire next
+
+89
+00:03:02,486 --> 00:03:05,167
+to planned middleweight and lighter models.
+
+90
+00:03:05,277 --> 00:03:07,510
+More kinds of bikes meant more chances
+
+91
+00:03:07,510 --> 00:03:10,122
+to reach riders at different price points.
+
+92
+00:03:10,232 --> 00:03:12,137
+The investor deck set out a much
+
+93
+00:03:12,137 --> 00:03:15,002
+steeper sales curve once the lineup broadened.
+
+94
+00:03:15,112 --> 00:03:16,968
+That’s three different customers.
+
+95
+00:03:17,078 --> 00:03:18,460
+If they all show up.
+
+96
+00:03:18,570 --> 00:03:20,490
+That was the bet behind the column
+
+97
+00:03:20,490 --> 00:03:21,792
+we saw at the start.
+
+98
+00:03:21,902 --> 00:03:25,172
+LiveWire’s actual twenty twenty-five total was higher
+
+99
+00:03:25,172 --> 00:03:26,655
+than the year before.
+
+100
+00:03:26,765 --> 00:03:28,289
+The improvement was real.
+
+101
+00:03:28,289 --> 00:03:29,990
+It was still a long way from
+
+102
+00:03:29,990 --> 00:03:32,485
+the scale the merger pitch had modeled.
+
+103
+00:03:32,595 --> 00:03:35,973
+By December, LiveWire had drawn another seventy-five
+
+104
+00:03:35,973 --> 00:03:37,822
+million dollars from Harley.
+
+105
+00:03:37,822 --> 00:03:39,629
+This time, it was a loan.
+
+106
+00:03:39,739 --> 00:03:41,116
+It gave LiveWire more
+
+107
+00:03:41,116 --> 00:03:42,305
+cash to work with.
+
+108
+00:03:42,305 --> 00:03:43,995
+It also gave the company a
+
+109
+00:03:43,995 --> 00:03:45,147
+repayment date.
+
+110
+00:03:45,257 --> 00:03:47,429
+Should I file this with the investment?
+
+111
+00:03:47,539 --> 00:03:48,967
+Put it under money owed.
+
+112
+00:03:49,077 --> 00:03:52,050
+Then LiveWire started selling more bikes again.
+
+113
+00:03:52,160 --> 00:03:53,760
+By the end of September,
+
+114
+00:03:53,760 --> 00:03:55,680
+it had sold almost as many as
+
+115
+00:03:55,680 --> 00:03:57,024
+it had in all of the
+
+116
+00:03:57,024 --> 00:03:58,134
+previous year.
+
+117
+00:03:58,244 --> 00:04:00,605
+That October, Harley said it had no
+
+118
+00:04:00,605 --> 00:04:03,227
+plans to put more money into LiveWire’s
+
+119
+00:04:03,227 --> 00:04:05,803
+operations beyond the existing loan.
+
+120
+00:04:07,563 --> 00:04:09,540
+The company that owned most of the
+
+121
+00:04:09,540 --> 00:04:11,404
+shares was also the one that had
+
+122
+00:04:11,404 --> 00:04:12,627
+lent it the money.
+
+123
+00:04:15,237 --> 00:04:16,927
+How do you sell more bikes and
+
+124
+00:04:16,927 --> 00:04:18,018
+still get closer to
+
+125
+00:04:18,018 --> 00:04:19,313
+running out of cash?
+
+126
+00:04:19,423 --> 00:04:20,802
+Start with the bike that
+
+127
+00:04:20,802 --> 00:04:21,999
+helped lift sales.
+
+128
+00:04:22,109 --> 00:04:25,175
+LiveWire said its lower-priced S4 Honcho helped
+
+129
+00:04:25,175 --> 00:04:26,603
+drive the increase.
+
+130
+00:04:26,713 --> 00:04:29,103
+The Trail version carried a sticker just
+
+131
+00:04:29,103 --> 00:04:30,793
+under five thousand dollars.
+
+132
+00:04:30,793 --> 00:04:32,367
+It was a small bike with a
+
+133
+00:04:32,367 --> 00:04:34,382
+much smaller number on the tag.
+
+134
+00:04:34,492 --> 00:04:36,052
+This one’s a mini-moto?
+
+135
+00:04:36,162 --> 00:04:36,706
+Exactly.
+
+136
+00:04:36,706 --> 00:04:37,674
+Different bike.
+
+137
+00:04:37,674 --> 00:04:38,853
+Different buyer.
+
+138
+00:04:38,963 --> 00:04:40,856
+When more of your sales come from
+
+139
+00:04:40,856 --> 00:04:42,972
+a cheaper model, the unit counter can
+
+140
+00:04:42,972 --> 00:04:45,406
+climb faster than the dollars coming in.
+
+141
+00:04:45,516 --> 00:04:46,914
+More bikes went out.
+
+142
+00:04:47,024 --> 00:04:48,078
+And each sale still
+
+143
+00:04:48,078 --> 00:04:49,336
+has costs behind it.
+
+144
+00:04:49,446 --> 00:04:50,725
+In the third quarter,
+
+145
+00:04:50,725 --> 00:04:53,575
+the electric motorcycle segment brought in about
+
+146
+00:04:53,575 --> 00:04:56,284
+two point seven million dollars in revenue.
+
+147
+00:04:56,394 --> 00:04:58,391
+Those sales help cover the cost of
+
+148
+00:04:58,391 --> 00:05:00,845
+the machines, and the engineers and people
+
+149
+00:05:00,845 --> 00:05:03,050
+who keep building and selling them.
+
+150
+00:05:03,160 --> 00:05:05,237
+Think about a workshop that has to
+
+151
+00:05:05,237 --> 00:05:07,373
+pay the same rent whether it builds
+
+152
+00:05:07,373 --> 00:05:09,423
+two bikes this month or twenty.
+
+153
+00:05:09,533 --> 00:05:11,245
+A busier workshop can help.
+
+154
+00:05:11,245 --> 00:05:13,201
+The bills still have to be paid
+
+155
+00:05:13,201 --> 00:05:14,697
+while business grows.
+
+156
+00:05:14,807 --> 00:05:16,809
+Can I cross out the rent yet?
+
+157
+00:05:16,919 --> 00:05:18,565
+The landlord gets a vote.
+
+158
+00:05:18,675 --> 00:05:21,461
+At LiveWire, the filing shows an improvement
+
+159
+00:05:21,461 --> 00:05:23,628
+in the segment’s operating result.
+
+160
+00:05:23,628 --> 00:05:25,734
+It also shows how far the segment
+
+161
+00:05:25,734 --> 00:05:26,936
+still had to go.
+
+162
+00:05:27,046 --> 00:05:31,837
+LiveWire’s motorcycle segment posted a seventeen-million-dollar operating
+
+163
+00:05:31,837 --> 00:05:33,217
+loss that quarter.
+
+164
+00:05:33,327 --> 00:05:35,212
+And when you move from the operating
+
+165
+00:05:35,212 --> 00:05:36,894
+statement to the cash statement,
+
+166
+00:05:36,894 --> 00:05:37,913
+you get a different
+
+167
+00:05:37,913 --> 00:05:39,183
+view of the pressure.
+
+168
+00:05:39,293 --> 00:05:41,230
+Which number pays the next bill?
+
+169
+00:05:41,340 --> 00:05:43,311
+The cash we can actually use.
+
+170
+00:05:43,421 --> 00:05:45,907
+Through September of twenty twenty-six,
+
+171
+00:05:45,907 --> 00:05:49,138
+LiveWire used about thirty-eight million dollars of
+
+172
+00:05:49,138 --> 00:05:50,780
+cash in its operations.
+
+173
+00:05:50,890 --> 00:05:52,827
+That’s nearly as much as the cash
+
+174
+00:05:52,827 --> 00:05:54,821
+and equivalents it had left at the
+
+175
+00:05:54,821 --> 00:05:55,997
+end of September.
+
+176
+00:05:56,107 --> 00:05:58,707
+Management warned that cash might fall short
+
+177
+00:05:58,707 --> 00:06:00,672
+of what it needed to fund planned
+
+178
+00:06:00,672 --> 00:06:02,902
+operations over the following year.
+
+179
+00:06:03,012 --> 00:06:05,144
+The board had formed a committee to
+
+180
+00:06:05,144 --> 00:06:07,690
+look for money and consider other options,
+
+181
+00:06:07,690 --> 00:06:10,031
+including a sale or a restructuring.
+
+182
+00:06:10,141 --> 00:06:11,893
+Each option puts a different
+
+183
+00:06:11,893 --> 00:06:13,283
+decision on the table.
+
+184
+00:06:13,283 --> 00:06:15,156
+Another loan has to be repaid.
+
+185
+00:06:15,156 --> 00:06:17,573
+Selling shares brings in owners who get
+
+186
+00:06:17,573 --> 00:06:19,173
+a piece of the company.
+
+187
+00:06:19,283 --> 00:06:21,531
+And the existing loan still carried a
+
+188
+00:06:21,531 --> 00:06:24,284
+December twenty twenty-seven maturity date.
+
+189
+00:06:24,394 --> 00:06:26,904
+A new investor could change the picture.
+
+190
+00:06:26,904 --> 00:06:28,435
+So could a business that
+
+191
+00:06:28,435 --> 00:06:29,565
+used less cash.
+
+192
+00:06:29,675 --> 00:06:31,704
+At the showroom, the price tag is
+
+193
+00:06:31,704 --> 00:06:33,884
+still the easiest number to read.
+
+194
+00:06:33,994 --> 00:06:35,608
+It tells you what it costs to
+
+195
+00:06:35,608 --> 00:06:36,834
+take the bike home.
+
+196
+00:06:36,944 --> 00:06:39,177
+The forecast told investors how many
+
+197
+00:06:39,177 --> 00:06:40,656
+people might do that.
+
+198
+00:06:40,766 --> 00:06:42,900
+The sales count has started to climb.
+
+199
+00:06:42,900 --> 00:06:44,865
+The next question is how much cash
+
+200
+00:06:44,865 --> 00:06:46,044
+it takes to get that
+
+201
+00:06:46,044 --> 00:06:47,261
+count high enough.
+
+202
+00:06:47,371 --> 00:06:48,679
+The bikes were moving.
+
+203
+00:06:48,679 --> 00:06:50,648
+The warning light was still on.

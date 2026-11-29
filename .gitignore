@@ -11,3 +11,4 @@ videos/*/voices/
 !videos/nvidia-files-part3/thumbnails/story-first/*.png
 !experiments/part3-painted-style/painted/**/*.png
 !experiments/part3-painted-style/reference/**/*.png
+!videos/livewire/assets/**/*.png

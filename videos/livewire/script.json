@@ -1,0 +1,1397 @@
+{
+  "title": "Harley’s Electric Motorcycle Bet: 53,000 Projected, 653 Sold",
+  "title_after": "n007",
+  "lang": "en",
+  "source_urls": {
+    "S1": "https://investor.harley-davidson.com/news/news-details/2018/Harley-Davidson-Creates-New-Advanced-Technology-RD-Facility-In-Silicon-Valley/default.aspx",
+    "S2": "https://uk.investing.com/news/stock-market-news/harley-struggles-to-fire-up-new-generation-of-riders-with-electric-bike-debut-1975888",
+    "S3": "https://www.sec.gov/Archives/edgar/data/1820191/000119312521355578/d270372dex992.htm",
+    "S4": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000028/lvwr-20251231.htm",
+    "S5": "https://investor.harley-davidson.com/news/news-details/2021/Introducing-LiveWire-ONE-The-First-Product-From-The-All-Electric-LiveWire-Brand/default.aspx",
+    "S6": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000116/lvwr-20260930.htm",
+    "S7": "https://www.sec.gov/Archives/edgar/data/793952/000079395226000070/hog-20260930.htm",
+    "S8": "https://www.sec.gov/Archives/edgar/data/793952/000079395223000046/hog-20221231.htm",
+    "S9": "https://www.sec.gov/Archives/edgar/data/1898795/000189879526000107/lvwrexhibit9919-30x2026.htm",
+    "S10": "https://investor.livewire.com/news-events-1/news/news-details/2026/LiveWire-Group-Inc--Commences-Production-of-AllNew-S4-Honcho-MiniMoto-Models/default.aspx",
+    "S11": "https://www.sec.gov/Archives/edgar/data/793952/000079395226000004/a8kq42025exhibit991.htm",
+    "S12": "https://www.sec.gov/Archives/edgar/data/1820191/000119312522029818/d300799ds4.htm",
+    "S13": "https://www.axios.com/2026/10/29/harley-davidson-livewire-electric-motorcycles",
+    "S14": "https://powersportsbusiness.com/news/electric/2026/11/18/livewire-faces-financial-uncertainty-as-harley-rules-out-funding-losses/"
+  },
+  "lines": [
+    {
+      "id": "n001",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Harley-Davidson put an electric motorcycle in the showroom.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "0–2 seconds. Painted LiveWire under a showroom spotlight. One oversized price tag fills the foreground."
+    },
+    {
+      "id": "n002",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The forecast was huge.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "2–4 seconds. Cut to a page from the investor deck sliding under a lamp."
+    },
+    {
+      "id": "n003",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "More than fifty-three thousand units in twenty twenty-five.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 53341,
+        "unit": "units",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "4–6 seconds. Push into the 2025 column. Hold the number long enough to read. On-screen text: 2025 PROJECTION.",
+      "card_text": "2025 PROJECTION"
+    },
+    {
+      "id": "n004",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "LiveWire sold six hundred and fifty-three.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 653,
+        "unit": "units",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S4"
+      ],
+      "shot_hint": "6–9 seconds. Flip the same tag to the reported count. Hold briefly. On-screen text: 2025 ACTUAL.",
+      "card_text": "2025 ACTUAL"
+    },
+    {
+      "id": "n005",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "For every eighty-two bikes in that original forecast, one made it into the sales figures.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "shot_hint": "Pull back from a single painted motorcycle to the outlines of a row that does not fill."
+    },
+    {
+      "id": "n006",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "And yet, the following year, sales started climbing again.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "A new tally begins rising. Keep the cash side of the dashboard dark."
+    },
+    {
+      "id": "n007",
+      "beat": "HOOK",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Why did the company sound more worried when the bikes were finally moving?",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S7"
+      ],
+      "shot_hint": "Kill the music under the question, then bring up the title over the painted showroom. On-screen text: MORE BIKES. LESS ROOM..",
+      "card_text": "MORE BIKES. LESS ROOM."
+    },
+    {
+      "id": "n008",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Before the sales forecast, Harley set up a research shop in Silicon Valley.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Cut from the showroom tag to the 2018 research facility announcement."
+    },
+    {
+      "id": "n009",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "The company said the team would work on electric vehicles, including batteries and power electronics.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Amber light moves across a battery housing and its controller. On-screen text: UNDER THE BODYWORK.",
+      "card_text": "UNDER THE BODYWORK"
+    },
+    {
+      "id": "n010",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Harley was building a different kind of motorcycle, and it wanted a different kind of customer.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "shot_hint": "Illustrative lab bench gives way to a bright showroom door."
+    },
+    {
+      "id": "n011",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "The prototype was already part of the story by then.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1",
+        "S3"
+      ],
+      "shot_hint": "Roll an early prototype silhouette onto a dated development timeline."
+    },
+    {
+      "id": "n012",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Now Harley was putting a team on the work that customers would never see under the bodywork.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S1"
+      ],
+      "shot_hint": "Cut under the painted bike fairing from the showroom into the electronics bench."
+    },
+    {
+      "id": "n013",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Then the first LiveWire reached dealers in twenty nineteen.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Put a dated original-model placard beside the bike."
+    },
+    {
+      "id": "n014",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "The asking price was just under thirty thousand dollars.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 29799,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Return to the price tag. Leave the exact figure visible. On-screen text: ORIGINAL LIVEWIRE MSRP.",
+      "card_text": "ORIGINAL LIVEWIRE MSRP"
+    },
+    {
+      "id": "n015",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "CUSTOMER",
+      "text": "That’s the starting price?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Illustrative showroom. Customer stops halfway to the bike.",
+      "voice": "saver"
+    },
+    {
+      "id": "n016",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "DEALER",
+      "text": "Before you add anything.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Illustrative showroom. Dealer turns the tag toward the customer.",
+      "voice": "worker"
+    },
+    {
+      "id": "n017",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Reuters spoke to dealers carrying the bike.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Cut to a reporter’s notes and a map dotted with dealerships."
+    },
+    {
+      "id": "n018",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Some described interest from riders Harley already knew, rather than the wave of new buyers the company hoped to reach.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Separate labeled groups on screen. Keep this dealer reporting distinct from company-wide buyer data."
+    },
+    {
+      "id": "n019",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "A test ride could make the idea feel real.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Generic rider rolls slowly out through the showroom door."
+    },
+    {
+      "id": "n020",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "The price still had to make sense when the rider came back.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Customer returns the keys. Refocus on the tag."
+    },
+    {
+      "id": "n021",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "CUSTOMER",
+      "text": "Can I have the brochure?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Illustrative customer holds out a hand while looking at the tag.",
+      "voice": "saver"
+    },
+    {
+      "id": "n022",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "DEALER",
+      "text": "Sure. The keys stay here.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2"
+      ],
+      "shot_hint": "Illustrative dealer passes a brochure and hangs the key back up.",
+      "voice": "worker"
+    },
+    {
+      "id": "n023",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "The dealers in that report described early reactions. LiveWire still had years to find its audience.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S2",
+        "S5"
+      ],
+      "shot_hint": "Dissolve from the dated reporter’s notes to the next launch card."
+    },
+    {
+      "id": "n024",
+      "beat": "CH1",
+      "chapter": "Under the Spotlight",
+      "speaker": "NARRATOR",
+      "text": "Harley’s next move was to give the electric business its own badge and put a lower number on the next bike.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Slide the old tag away ahead of the chapter card."
+    },
+    {
+      "id": "n025",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "In July twenty twenty-one, the LiveWire ONE arrived under the new LiveWire brand.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Match-cut the old badge to the new one. Date the launch."
+    },
+    {
+      "id": "n026",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "It started at just under twenty-two thousand dollars.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 21999,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Frame the new tag in a pool of gold light. On-screen text: LIVEWIRE ONE STARTING PRICE.",
+      "card_text": "LIVEWIRE ONE STARTING PRICE"
+    },
+    {
+      "id": "n027",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "CUSTOMER",
+      "text": "Same price as before?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2",
+        "S5"
+      ],
+      "shot_hint": "Illustrative dealer counter. Customer sets down a helmet.",
+      "voice": "saver"
+    },
+    {
+      "id": "n028",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "DEALER",
+      "text": "About eight grand lower.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S2",
+        "S5"
+      ],
+      "shot_hint": "Turn two dated price tags side by side.",
+      "voice": "worker"
+    },
+    {
+      "id": "n029",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "That was the price of entry for the buyer.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Push in on the new tag before cutting away."
+    },
+    {
+      "id": "n030",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "The price of building an electric motorcycle business was a different number altogether.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S8"
+      ],
+      "shot_hint": "Follow the tag through a match cut onto an investor presentation."
+    },
+    {
+      "id": "n031",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "Harley teamed up with a company that was already listed on the stock exchange and had been set up to merge with another business.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S8"
+      ],
+      "shot_hint": "Two file folders travel toward each other across a desk."
+    },
+    {
+      "id": "n032",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "ANALYST",
+      "text": "One side brings the motorcycle business.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Illustrative analyst slides the LiveWire folder to the center.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n033",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "CLERK",
+      "text": "And the other brings a route to the stock market.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Illustrative clerk slides in the listed company folder.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n034",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "The deal closed in September twenty twenty-two.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Stamp the agreement with the closing date. The folders become one. On-screen text: DEAL CLOSED.",
+      "card_text": "DEAL CLOSED"
+    },
+    {
+      "id": "n035",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "LiveWire raised about two hundred and ninety-four million dollars after deal costs and redemptions.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 294000000,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Counter lands beside the closing statement. Add small labeled contribution lines. On-screen text: NET PROCEEDS AT CLOSING.",
+      "card_text": "NET PROCEEDS AT CLOSING"
+    },
+    {
+      "id": "n036",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "Harley put money in. So did KYMCO, a Taiwanese powersports company.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Trace the two named contributions on the filing."
+    },
+    {
+      "id": "n037",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "For the electric business, that capital meant time to develop more models and get them to market.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S8"
+      ],
+      "shot_hint": "Split the net proceeds document into development, manufacturing and distribution illustrations without assigning dollar amounts."
+    },
+    {
+      "id": "n038",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "And once the paperwork was done, Harley still owned roughly nine-tenths of LiveWire.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Show ten keys on a board. Light nine, with the approximate ownership label."
+    },
+    {
+      "id": "n039",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "ANALYST",
+      "text": "The name on the exchange changed.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Illustrative office. The analyst replaces the ticker symbol.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n040",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "CLERK",
+      "text": "Looks like the same name on most of the shares.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S8"
+      ],
+      "shot_hint": "Illustrative clerk taps Harley’s ownership line.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n041",
+      "beat": "CH2",
+      "chapter": "A New Badge",
+      "speaker": "NARRATOR",
+      "text": "Harley had put a big check behind a business that was supposed to get much bigger.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S8"
+      ],
+      "shot_hint": "Open the investor deck to the sales curve, with the upper years still covered."
+    },
+    {
+      "id": "n042",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "The sales curve depended on a whole range of bikes.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Lift the cover from the 2021 lineup slide. On-screen text: THE SALES CURVE.",
+      "card_text": "THE SALES CURVE"
+    },
+    {
+      "id": "n043",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "The pitch put the premium LiveWire next to planned middleweight and lighter models.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Stage three distinct motorcycle silhouettes beside their labels."
+    },
+    {
+      "id": "n044",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "More kinds of bikes meant more chances to reach riders at different price points.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Show a short row of illustrative showroom tags."
+    },
+    {
+      "id": "n045",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "The investor deck set out a much steeper sales curve once the lineup broadened.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Track across the slope without adding another spoken figure."
+    },
+    {
+      "id": "n046",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "ANALYST",
+      "text": "That’s three different customers.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Illustrative planning table. Point to three rider silhouettes.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n047",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "CLERK",
+      "text": "If they all show up.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "shot_hint": "Slide the launch projection to one side and leave a hand poised above the actuals.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n048",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "That was the bet behind the column we saw at the start.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Return to the first investor slide in the hook."
+    },
+    {
+      "id": "n049",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "LiveWire’s actual twenty twenty-five total was higher than the year before.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4"
+      ],
+      "shot_hint": "Show a small uptick alongside the already established 653."
+    },
+    {
+      "id": "n050",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "The improvement was real. It was still a long way from the scale the merger pitch had modeled.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3",
+        "S4"
+      ],
+      "shot_hint": "Hold the forecast and actuals side by side. One comparison stays readable throughout."
+    },
+    {
+      "id": "n051",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "By December, LiveWire had drawn another seventy-five million dollars from Harley. This time, it was a loan.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 75000000,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S4",
+        "S6"
+      ],
+      "shot_hint": "Set the signed loan summary on top of the closing paperwork. On-screen text: HARLEY TERM LOAN.",
+      "card_text": "HARLEY TERM LOAN"
+    },
+    {
+      "id": "n052",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "NARRATOR",
+      "text": "It gave LiveWire more cash to work with. It also gave the company a repayment date.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Put a calendar tab on the loan folder, closed until the fallout."
+    },
+    {
+      "id": "n053",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "CLERK",
+      "text": "Should I file this with the investment?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6",
+        "S8"
+      ],
+      "shot_hint": "Illustrative clerk lifts the loan papers above the folder.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n054",
+      "beat": "CH3",
+      "chapter": "The Investor Slide",
+      "speaker": "ANALYST",
+      "text": "Put it under money owed.",
+      "card": true,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative analyst opens the loan folder’s separate tab. On-screen text: MONEY OWED.",
+      "card_text": "MONEY OWED",
+      "voice": "analyst"
+    },
+    {
+      "id": "n055",
+      "beat": "MIDPOINT",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "Then LiveWire started selling more bikes again.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Move to the 2026 dashboard. Bring the sales gauge to life. On-screen text: SALES CLIMB AGAIN.",
+      "card_text": "SALES CLIMB AGAIN"
+    },
+    {
+      "id": "n056",
+      "beat": "MIDPOINT",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "By the end of September, it had sold almost as many as it had in all of the previous year.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S4",
+        "S6"
+      ],
+      "shot_hint": "Use a dated comparison. Make the nine-month window visible."
+    },
+    {
+      "id": "n057",
+      "beat": "MIDPOINT",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "That October, Harley said it had no plans to put more money into LiveWire’s operations beyond the existing loan.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S7"
+      ],
+      "shot_hint": "Hard cut to Harley’s filing. Highlight the funding sentence and hold for two seconds with the music out. On-screen text: THE NEXT CHECK.",
+      "card_text": "THE NEXT CHECK"
+    },
+    {
+      "id": "n058",
+      "beat": "MIDPOINT",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The company that owned most of the shares was also the one that had lent it the money.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S7",
+        "S8"
+      ],
+      "shot_hint": "Bring the shareholder and lender labels together over the two separate documents. On-screen text: OWNER AND LENDER.",
+      "card_text": "OWNER AND LENDER"
+    },
+    {
+      "id": "n059",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "How do you sell more bikes and still get closer to running out of cash?",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Return from the filing to the dashboard. Bring the second gauge into view."
+    },
+    {
+      "id": "n060",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Start with the bike that helped lift sales.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Set a lower-priced S4 Honcho silhouette beside the original LiveWire."
+    },
+    {
+      "id": "n061",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "LiveWire said its lower-priced S4 Honcho helped drive the increase.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Use the quarterly filing’s explanation next to the model plate."
+    },
+    {
+      "id": "n062",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "The Trail version carried a sticker just under five thousand dollars. It was a small bike with a much smaller number on the tag.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": "Show the launch tag beside the bike. Keep its exact figure on the tag only."
+    },
+    {
+      "id": "n063",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "CUSTOMER",
+      "text": "This one’s a mini-moto?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": "Illustrative customer bends to read the smaller model tag.",
+      "voice": "saver"
+    },
+    {
+      "id": "n064",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "DEALER",
+      "text": "Exactly. Different bike. Different buyer.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S10"
+      ],
+      "shot_hint": "Illustrative dealer moves the two product placards apart.",
+      "voice": "worker"
+    },
+    {
+      "id": "n065",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "When more of your sales come from a cheaper model, the unit counter can climb faster than the dollars coming in.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative comparison. A bike rolls off each of two stands while one stack of receipts grows more slowly."
+    },
+    {
+      "id": "n066",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "CLERK",
+      "text": "More bikes went out.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative office. The clerk moves the delivery tally to the right.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n067",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "ANALYST",
+      "text": "And each sale still has costs behind it.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "The analyst places the operating statement beside the tally.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n068",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "In the third quarter, the electric motorcycle segment brought in about two point seven million dollars in revenue.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 2700000,
+        "unit": "$",
+        "colour": "gold"
+      },
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Highlight the top line of the segment statement. On-screen text: MOTORCYCLE SEGMENT REVENUE.",
+      "card_text": "MOTORCYCLE SEGMENT REVENUE"
+    },
+    {
+      "id": "n069",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Those sales help cover the cost of the machines, and the engineers and people who keep building and selling them.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Show factory, engineering and showroom inserts behind the same operating statement."
+    },
+    {
+      "id": "n070",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Think about a workshop that has to pay the same rent whether it builds two bikes this month or twenty.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative workshop. A rent envelope lands on the bench while additional bikes roll through."
+    },
+    {
+      "id": "n071",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "A busier workshop can help. The bills still have to be paid while business grows.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "A mechanic starts another job while the envelope stays in frame."
+    },
+    {
+      "id": "n072",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "CLERK",
+      "text": "Can I cross out the rent yet?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative clerk holds a pencil over a workshop example ledger.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n073",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "ANALYST",
+      "text": "The landlord gets a vote.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative analyst taps the rent envelope.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n074",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "At LiveWire, the filing shows an improvement in the segment’s operating result. It also shows how far the segment still had to go.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Return to the comparable quarter columns before revealing the loss amount."
+    },
+    {
+      "id": "n075",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "LiveWire’s motorcycle segment posted a seventeen-million-dollar operating loss that quarter.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 17000000,
+        "unit": "$",
+        "colour": "orange"
+      },
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Move to the operating loss line after the workshop beat. Give the full number room inside the border. On-screen text: MOTORCYCLE SEGMENT OPERATING LOSS.",
+      "card_text": "MOTORCYCLE SEGMENT OPERATING LOSS"
+    },
+    {
+      "id": "n076",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "And when you move from the operating statement to the cash statement, you get a different view of the pressure.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Turn the page. Keep the operating loss and cash figures visually distinct. On-screen text: FOLLOW THE CASH.",
+      "card_text": "FOLLOW THE CASH"
+    },
+    {
+      "id": "n077",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "CLERK",
+      "text": "Which number pays the next bill?",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Illustrative office. The clerk holds an invoice over the two pages.",
+      "voice": "reporter2"
+    },
+    {
+      "id": "n078",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "ANALYST",
+      "text": "The cash we can actually use.",
+      "card": false,
+      "counter": null,
+      "dramatised": true,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "The analyst moves the invoice to the cash statement.",
+      "voice": "analyst"
+    },
+    {
+      "id": "n079",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Through September of twenty twenty-six, LiveWire used about thirty-eight million dollars of cash in its operations.",
+      "card": false,
+      "counter": {
+        "from": 0,
+        "to": 38300000,
+        "unit": "$",
+        "colour": "orange"
+      },
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Show the operating cash outflow beside a nine-month calendar strip. On-screen text: NINE MONTHS OF OPERATING CASH USE.",
+      "card_text": "NINE MONTHS OF OPERATING CASH USE"
+    },
+    {
+      "id": "n080",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "That’s nearly as much as the cash and equivalents it had left at the end of September.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Match the cash bar with a second, nearly equal bar, labeled September 30 balance. Do not extrapolate a runway."
+    },
+    {
+      "id": "n081",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Management warned that cash might fall short of what it needed to fund planned operations over the following year.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Show the going-concern language in the filing. Let it remain readable. On-screen text: SUBSTANTIAL DOUBT.",
+      "card_text": "SUBSTANTIAL DOUBT"
+    },
+    {
+      "id": "n082",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "The board had formed a committee to look for money and consider other options, including a sale or a restructuring.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Lay out the committee mandate on the desk. Use the options as open folders."
+    },
+    {
+      "id": "n083",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "Each option puts a different decision on the table. Another loan has to be repaid. Selling shares brings in owners who get a piece of the company.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6",
+        "S9"
+      ],
+      "shot_hint": "Illustrative loan and share certificates go into separate folders. Keep the options conditional."
+    },
+    {
+      "id": "n084",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "And the existing loan still carried a December twenty twenty-seven maturity date.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Open the calendar tab on the loan folder. Do not frame the date as a closure countdown."
+    },
+    {
+      "id": "n085",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "A new investor could change the picture. So could a business that used less cash.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Two blank paths out of the filing. Leave both open."
+    },
+    {
+      "id": "n086",
+      "beat": "CH4",
+      "chapter": "The Last Check",
+      "speaker": "NARRATOR",
+      "text": "At the showroom, the price tag is still the easiest number to read.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5",
+        "S6"
+      ],
+      "shot_hint": "Return to the opening composition with the showroom lights dimmer and the bike quietly charging."
+    },
+    {
+      "id": "n087",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "It tells you what it costs to take the bike home.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S5"
+      ],
+      "shot_hint": "Generic customer picks up the tag and keys. On-screen text: THE SHOWROOM PRICE.",
+      "card_text": "THE SHOWROOM PRICE"
+    },
+    {
+      "id": "n088",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The forecast told investors how many people might do that.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S3"
+      ],
+      "shot_hint": "Brief reflection of the original price tag in the dash glass."
+    },
+    {
+      "id": "n089",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The sales count has started to climb. The next question is how much cash it takes to get that count high enough.",
+      "card": true,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "Hold on the rising unit tally, then shift focus to the separate cash gauge. On-screen text: WHO FUNDS THE NEXT MILE?.",
+      "card_text": "WHO FUNDS THE NEXT MILE?"
+    },
+    {
+      "id": "n090",
+      "beat": "END",
+      "chapter": null,
+      "speaker": "NARRATOR",
+      "text": "The bikes were moving. The warning light was still on.",
+      "card": false,
+      "counter": null,
+      "dramatised": false,
+      "sources": [
+        "S6"
+      ],
+      "shot_hint": "The documentary dashboard ends on an amber cash warning. Let the scene hold briefly."
+    }
+  ],
+  "end_screen": 8.0
+}

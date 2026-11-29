@@ -230,3 +230,43 @@ Reference notes: `graphics/codex-library/*.md`. Status for all rows: **IMPORTED*
 | Executive chair close-up | `props_nvidia_p3.executive_chair` | High-backed swivel chair for the opening and callback. General furniture reference. [Herman Miller product sheet](https://www.hermanmiller.com/content/dam/hermanmiller/documents/product_literature/product_sheets/eames_soft_pad_executive_chair_product_sheet.pdf) | PENDING |
 | Purchase order and shipping record | `props_nvidia_p3.trade_documents` | Illustrative forms with separate buyer and destination highlights. [Purchase order layout](https://www.bepragma.ai/blogs/ultimate-guide-to-purchase-order-format-templates-best-practices) · [FedEx shipment fields](https://www.fedex.com/content/dam/fedex/meisa-middle-east/downloads/IN_EN__2021_05_master_web_Oxygen-Concentrators-Import-SOP_mkt.pdf) | PENDING |
 | Senate witness microphone | `props_nvidia_p3.witness_microphone` | Tabletop gooseneck microphone for the closing shot. [Senate Banking Committee hearing photo](https://www.banking.senate.gov/newsroom/photo-gallery/considering-the-index-fund-voting-process) | PENDING |
+
+## LiveWire painted assets
+
+Owner-approved on 29 November 2026. The source video is [LiveWire](videos/livewire/). The renderer loads these IDs from the [asset manifest](videos/livewire/assets/asset-manifest.json).
+
+| Name | Code key | Status |
+|---|---|---|
+| [Harley-style showroom](videos/livewire/assets/backgrounds/showroom.png) | `B1` · `livewire/backgrounds/showroom` | LOCKED |
+| [Dealership sales counter](videos/livewire/assets/backgrounds/sales-counter.png) | `B2` · `livewire/backgrounds/sales-counter` | LOCKED |
+| [Test-ride forecourt](videos/livewire/assets/backgrounds/forecourt.png) | `B3` · `livewire/backgrounds/forecourt` | LOCKED |
+| [Electric motorcycle R&D lab](videos/livewire/assets/backgrounds/lab.png) | `B4` · `livewire/backgrounds/lab` | LOCKED |
+| [Assembly area](videos/livewire/assets/backgrounds/assembly.png) | `B5` · `livewire/backgrounds/assembly` | LOCKED |
+| [Independent workshop](videos/livewire/assets/backgrounds/workshop.png) | `B6` · `livewire/backgrounds/workshop` | LOCKED |
+| [2019 Harley-Davidson LiveWire](videos/livewire/assets/motorcycles/2019-livewire.png) | `M1` · `livewire/motorcycles/2019-livewire` | LOCKED |
+| [2021 LiveWire ONE](videos/livewire/assets/motorcycles/livewire-one.png) | `M2` · `livewire/motorcycles/livewire-one` | LOCKED |
+| [S4 Honcho Trail](videos/livewire/assets/motorcycles/s4-honcho.png) | `M3` · `livewire/motorcycles/s4-honcho` | LOCKED |
+| [2014 Project LiveWire prototype](videos/livewire/assets/motorcycles/2014-prototype.png) | `M4` · `livewire/motorcycles/2014-prototype` | LOCKED |
+| [Covered middleweight concept](videos/livewire/assets/motorcycles/concept-middleweight.png) | `M5` · `livewire/motorcycles/concept-middleweight` | LOCKED |
+| [Covered lightweight concept](videos/livewire/assets/motorcycles/concept-lightweight.png) | `M6` · `livewire/motorcycles/concept-lightweight` | LOCKED |
+| [The Customer / test rider](videos/livewire/assets/characters/customer.png) | `C1` · `livewire/characters/customer` | LOCKED |
+| [The Dealer](videos/livewire/assets/characters/dealer.png) | `C2` · `livewire/characters/dealer` | LOCKED |
+| [The Mechanic](videos/livewire/assets/characters/mechanic.png) | `C3` · `livewire/characters/mechanic` | LOCKED |
+| [Blank price tag](videos/livewire/assets/props/price-tag.png) | `P01` · `livewire/props/price-tag` | LOCKED |
+| [Model placard](videos/livewire/assets/props/model-placard.png) | `P02` · `livewire/props/model-placard` | LOCKED |
+| [Motorcycle key](videos/livewire/assets/props/motorcycle-key.png) | `P03` · `livewire/props/motorcycle-key` | LOCKED |
+| [Key hook rail](videos/livewire/assets/props/key-hook-rail.png) | `P04` · `livewire/props/key-hook-rail` | LOCKED |
+| [Folded brochure](videos/livewire/assets/props/brochure.png) | `P05` · `livewire/props/brochure` | LOCKED |
+| [Full-face helmet](videos/livewire/assets/props/helmet.png) | `P06` · `livewire/props/helmet` | LOCKED |
+| [Motorcycle stand](videos/livewire/assets/props/motorcycle-stand.png) | `P07` · `livewire/props/motorcycle-stand` | LOCKED |
+| [Charging cable](videos/livewire/assets/props/charging-cable.png) | `P08` · `livewire/props/charging-cable` | LOCKED |
+| [Dual-gauge dashboard](videos/livewire/assets/props/dashboard-housing.png) | `P09` · `livewire/props/dashboard-housing` | LOCKED |
+| [Battery housing](videos/livewire/assets/props/battery-housing.png) | `P10` · `livewire/props/battery-housing` | LOCKED |
+| [Power controller](videos/livewire/assets/props/power-controller.png) | `P11` · `livewire/props/power-controller` | LOCKED |
+| [Orange fairing panel](videos/livewire/assets/props/fairing-panel.png) | `P12` · `livewire/props/fairing-panel` | LOCKED |
+| [Torque wrench](videos/livewire/assets/props/torque-wrench.png) | `P13` · `livewire/props/torque-wrench` | LOCKED |
+| [Rent envelope](videos/livewire/assets/props/rent-envelope.png) | `P14` · `livewire/props/rent-envelope` | LOCKED |
+| [Invoice blank](videos/livewire/assets/props/invoice.png) | `P15` · `livewire/props/invoice` | LOCKED |
+| [Workshop ledger](videos/livewire/assets/props/ledger.png) | `P16` · `livewire/props/ledger` | LOCKED |
+| [Calendar divider](videos/livewire/assets/props/calendar-divider.png) | `P17` · `livewire/props/calendar-divider` | LOCKED |
+| [Operating-statement blank](videos/livewire/assets/props/statement-sheet.png) | `P18` · `livewire/props/statement-sheet` | LOCKED |

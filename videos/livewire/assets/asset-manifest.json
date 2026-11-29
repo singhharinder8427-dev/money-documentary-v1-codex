@@ -1,0 +1,476 @@
+[
+  {
+    "id": "B1",
+    "name": "Harley-style showroom",
+    "path": "backgrounds/showroom.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/showroom",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Clean hero platform for the opening bike, launch displays and closing callback.",
+    "sha256": "ad007d4a09ddfdc7b71558d96ed3f6203bfe3002b9bd0b2805eb617ea8414454",
+    "reference": "https://www.harley-davidson.com/us/en/content/stories/kegel-harley-davidson-worlds-oldest-family-owned-dealer.html"
+  },
+  {
+    "id": "B2",
+    "name": "Dealership sales counter",
+    "path": "backgrounds/sales-counter.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/sales-counter",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Timber counter and key hooks for pricing, brochure and key exchanges.",
+    "sha256": "e11dcf972e9fbff394cb5fd8d38d9dbb3a541bbbd2dc738ffb70927cff0a554c",
+    "reference": "https://www.harley-davidson.com/us/en/experiences/hdshop/thespace.html"
+  },
+  {
+    "id": "B3",
+    "name": "Test-ride forecourt",
+    "path": "backgrounds/forecourt.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/forecourt",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Paved lane in front of a low dealership at dusk for n019.",
+    "sha256": "36b1414535c9ffd0f62290ce5375b780e9bf1ab5451db9c4ee6e125d0053348e",
+    "reference": "https://shopkegelhd.com/"
+  },
+  {
+    "id": "B4",
+    "name": "Electric motorcycle R&D lab",
+    "path": "backgrounds/lab.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/lab",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Illustrative lab for the 2018 R&D and power-electronics beats, n008–n012.",
+    "sha256": "54ccf34c42f7b7b21288dcbf38127e7b8fc6fda5af92abbaad1190b0bc261562",
+    "reference": "https://www.lightmobilitycluster.org/organization/25/"
+  },
+  {
+    "id": "B5",
+    "name": "Assembly area",
+    "path": "backgrounds/assembly.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/assembly",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Illustrative staging of build fixtures and production costs for n037 and n069.",
+    "sha256": "1d1d16d9b989eb735c4f0e36245814616acb72f0a76b05c2ff724300cf5c7e2b",
+    "reference": "https://www.harley-davidson.com/us/en/experiences/factorytours/york.html"
+  },
+  {
+    "id": "B6",
+    "name": "Independent workshop",
+    "path": "backgrounds/workshop.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/backgrounds/workshop",
+    "dimensions": [
+      1672,
+      941
+    ],
+    "note": "Two compact work positions and the rent-envelope bench for n070–n073.",
+    "sha256": "b8f79a6e1ee88dcfef0c1bfded54ad6224459b2f81c49838af4e07a9fb426e1b",
+    "reference": "https://www.hammerschmied-schleiz.de/motorradwerkstatt"
+  },
+  {
+    "id": "M1",
+    "name": "2019 Harley-Davidson LiveWire",
+    "path": "motorcycles/2019-livewire.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/2019-livewire",
+    "dimensions": [
+      1423,
+      827
+    ],
+    "note": "Orange Fuse bodywork and finned powertrain. n001–n006, n013–n020, n060, n086–n088.",
+    "sha256": "4c7fc697359bb59585f9ec1ce5cf2700b50fea142fa27faddba491aa7f52427f",
+    "reference": "https://www.moto1pro.com/marca-de-motos/harley-davidson/harley-davidson-livewire-2019"
+  },
+  {
+    "id": "M2",
+    "name": "2021 LiveWire ONE",
+    "path": "motorcycles/livewire-one.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/livewire-one",
+    "dimensions": [
+      1543,
+      888
+    ],
+    "note": "White configuration. Brand launch and price reveal, n025–n030. Shape photo is a later official LiveWire ONE configuration.",
+    "sha256": "07c56ddb087d10d1d352a0d5523a30c021138cbf7790b8dc32ed6fcc535e6749",
+    "reference": "https://www.livewire.com/livewire-one-electric-motorcycle"
+  },
+  {
+    "id": "M3",
+    "name": "S4 Honcho Trail",
+    "path": "motorcycles/s4-honcho.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/s4-honcho",
+    "dimensions": [
+      1368,
+      957
+    ],
+    "note": "Short wheelbase, high bars and knobby tires. Lower-price sequence, n060–n065.",
+    "sha256": "536001e3557afd61729abd919d4921095c8d73e6fb97d1d5c630eaf2940229cc",
+    "reference": "https://www.livewire.com/the-pulse/latest-news/livewire-group-inc-commences-production-all-new-s4-honcho-mini-moto-models"
+  },
+  {
+    "id": "M4",
+    "name": "2014 Project LiveWire prototype",
+    "path": "motorcycles/2014-prototype.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/2014-prototype",
+    "dimensions": [
+      1494,
+      807
+    ],
+    "note": "Black and gray prototype with red wheel and spring details. Development timeline, n011.",
+    "sha256": "a9788b2d0d3c86e536260ae53a226c280a77137678cec344fa978718d9a6f34a",
+    "reference": "https://www.lemonde.fr/sport/article/2014/06/20/harley-davidson-devoile-sa-premiere-moto-electrique_4441922_3242.html"
+  },
+  {
+    "id": "M5",
+    "name": "Covered middleweight concept",
+    "path": "motorcycles/concept-middleweight.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/concept-middleweight",
+    "dimensions": [
+      1076,
+      470
+    ],
+    "note": "Illustrative S2 planning silhouette. Investor lineup, n042–n046.",
+    "sha256": "d3798224427c5e7c0497b709c0d239f45cb09ecf95af459ac078d74ff28e7db0",
+    "reference": "https://www.sec.gov/Archives/edgar/data/1820191/000119312521355578/d270372dex992.htm"
+  },
+  {
+    "id": "M6",
+    "name": "Covered lightweight concept",
+    "path": "motorcycles/concept-lightweight.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/motorcycles/concept-lightweight",
+    "dimensions": [
+      777,
+      472
+    ],
+    "note": "Illustrative S3 planning silhouette. Investor lineup, n042–n046.",
+    "sha256": "2d2773d5d2bd479eae0deecb0ae622cc763886f36303d5ac545a99c8df492b4a",
+    "reference": "https://www.sec.gov/Archives/edgar/data/1820191/000119312521355578/d270372dex992.htm"
+  },
+  {
+    "id": "C1",
+    "name": "The Customer / test rider",
+    "path": "characters/customer.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/characters/customer",
+    "dimensions": [
+      325,
+      808
+    ],
+    "note": "Chestnut riding jacket, dark denim and boots. Fictional speaking role.",
+    "sha256": "c0c434b605e86d881ea5f55c6073d3f3b0986762332e307198f3c12a674901bc"
+  },
+  {
+    "id": "C2",
+    "name": "The Dealer",
+    "path": "characters/dealer.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/characters/dealer",
+    "dimensions": [
+      284,
+      806
+    ],
+    "note": "Charcoal work shirt with blank patch and dark slacks. Fictional speaking role.",
+    "sha256": "e9ce02769739a49f45f0e5ea3b9704062c879990d0a5ea381f9fb7772b62978e"
+  },
+  {
+    "id": "C3",
+    "name": "The Mechanic",
+    "path": "characters/mechanic.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/characters/mechanic",
+    "dimensions": [
+      304,
+      791
+    ],
+    "note": "Navy coveralls, tan boots and a tucked shop rag. Fictional silent role.",
+    "sha256": "ad27440768e14418cd74d062d2c062c96f72ca7a30f1eebe51f9c2b3064bc357"
+  },
+  {
+    "id": "P01",
+    "name": "Blank price tag",
+    "path": "props/price-tag.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/price-tag",
+    "dimensions": [
+      384,
+      390
+    ],
+    "note": "Opening and ending motif. Add numbers and dates in code.",
+    "sha256": "383313262b9181513a6b2659f6754b74036ed3137b63fb7c043612eaf12c7ea6"
+  },
+  {
+    "id": "P02",
+    "name": "Model placard",
+    "path": "props/model-placard.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/model-placard",
+    "dimensions": [
+      408,
+      224
+    ],
+    "note": "Label the three models in code.",
+    "sha256": "1eed549fbe59cbe9f58f56d4b6a3cbc64b0e47963978a0a7a7d177fddc08b4c2"
+  },
+  {
+    "id": "P03",
+    "name": "Motorcycle key",
+    "path": "props/motorcycle-key.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/motorcycle-key",
+    "dimensions": [
+      361,
+      385
+    ],
+    "note": "Dealership handoff prop. Illustrative accessory.",
+    "sha256": "27eedfea0663c1c91439d9a710aeccaefcd1b7924919b5f8235220121fc5cb5d"
+  },
+  {
+    "id": "P04",
+    "name": "Key hook rail",
+    "path": "props/key-hook-rail.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/key-hook-rail",
+    "dimensions": [
+      404,
+      221
+    ],
+    "note": "Set behind the sales counter as a separate layer.",
+    "sha256": "5f39a508972217f950b4c86add9060dcfdff2c5d3cceaaf1e2bdcd6f636faf47"
+  },
+  {
+    "id": "P05",
+    "name": "Folded brochure",
+    "path": "props/brochure.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/brochure",
+    "dimensions": [
+      386,
+      346
+    ],
+    "note": "Use at the counter when the customer hands back the key.",
+    "sha256": "74fda72ea9956bac3cb127110f18b6e77163d60b5810e4b50b50a8651201424b"
+  },
+  {
+    "id": "P06",
+    "name": "Full-face helmet",
+    "path": "props/helmet.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/helmet",
+    "dimensions": [
+      385,
+      375
+    ],
+    "note": "Counter and test-ride scenes.",
+    "sha256": "20ab4712c8781eeffc93e161bd0785f171f19a5bfb3c1f33c23bb58d8b69eeb6"
+  },
+  {
+    "id": "P07",
+    "name": "Motorcycle stand",
+    "path": "props/motorcycle-stand.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/motorcycle-stand",
+    "dimensions": [
+      421,
+      354
+    ],
+    "note": "Low removable stand for showroom and assembly inserts.",
+    "sha256": "d4cfc0e791f7220aa4315b6ae4af49a3c3baee137d829468bf93b75ab35e322b"
+  },
+  {
+    "id": "P08",
+    "name": "Charging cable",
+    "path": "props/charging-cable.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/charging-cable",
+    "dimensions": [
+      396,
+      407
+    ],
+    "note": "J1772-style nozzle and cable for the closing showroom.",
+    "sha256": "1beee3c26fbec48dc97e8340a7fd840cd1cb457fed22dddf62450c2e44670e08"
+  },
+  {
+    "id": "P09",
+    "name": "Dual-gauge dashboard",
+    "path": "props/dashboard-housing.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/dashboard-housing",
+    "dimensions": [
+      438,
+      278
+    ],
+    "note": "Illustrative housing. Add sales, cash, needles and amber warning in code.",
+    "sha256": "cdc5d386da41e5ce4f308195555414a4d09568c460ace4e449e1e9c0b17b3342"
+  },
+  {
+    "id": "P10",
+    "name": "Battery housing",
+    "path": "props/battery-housing.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/battery-housing",
+    "dimensions": [
+      401,
+      359
+    ],
+    "note": "Illustrative finned pack for the R&D insert.",
+    "sha256": "031277c05b4749e3a8ca30b5aecb755227ae945465501b11b158bc877d4225ff"
+  },
+  {
+    "id": "P11",
+    "name": "Power controller",
+    "path": "props/power-controller.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/power-controller",
+    "dimensions": [
+      406,
+      302
+    ],
+    "note": "Illustrative controller with orange leads.",
+    "sha256": "37707175e7da20ecda1dc02ba22ab71947f1164e734ec91a16ea1544d6968bbe"
+  },
+  {
+    "id": "P12",
+    "name": "Orange fairing panel",
+    "path": "props/fairing-panel.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/fairing-panel",
+    "dimensions": [
+      376,
+      318
+    ],
+    "note": "Removable bodywork layer for the development sequence.",
+    "sha256": "1547d84d21e8b9ef7c82446dcbfca42f598637a88875773cc84cd852a712c2ed"
+  },
+  {
+    "id": "P13",
+    "name": "Torque wrench",
+    "path": "props/torque-wrench.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/torque-wrench",
+    "dimensions": [
+      385,
+      354
+    ],
+    "note": "Workshop and assembly hand prop.",
+    "sha256": "438037175b6aa6dc2c7176cae4512e7d2037d20122b56dcc38567c39935d732a"
+  },
+  {
+    "id": "P14",
+    "name": "Rent envelope",
+    "path": "props/rent-envelope.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/rent-envelope",
+    "dimensions": [
+      384,
+      250
+    ],
+    "note": "Workshop analogy and fixed-cost beat.",
+    "sha256": "951236f2e9a3b9475c63b379247b5fb5bddb521f5a08970d15eaa6bf0d0d18aa"
+  },
+  {
+    "id": "P15",
+    "name": "Invoice blank",
+    "path": "props/invoice.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/invoice",
+    "dimensions": [
+      315,
+      372
+    ],
+    "note": "Cash question and evidence desk.",
+    "sha256": "23c8ae23f775a055717550fef56cc57bf6d743150b42e3d4925a7bc89162a6e6"
+  },
+  {
+    "id": "P16",
+    "name": "Workshop ledger",
+    "path": "props/ledger.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/ledger",
+    "dimensions": [
+      399,
+      333
+    ],
+    "note": "Readable open pages, with all figures added in code.",
+    "sha256": "c6e3c0385e5b1040f72aa272a92b4d95400bb85d012ab7217d954cf6a53bc7d5"
+  },
+  {
+    "id": "P17",
+    "name": "Calendar divider",
+    "path": "props/calendar-divider.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/calendar-divider",
+    "dimensions": [
+      397,
+      321
+    ],
+    "note": "Maturity date remains editable.",
+    "sha256": "9a412e5246356ea8e981e119d93b9041b3069ed42be91009517c0b008c4343a4"
+  },
+  {
+    "id": "P18",
+    "name": "Operating-statement blank",
+    "path": "props/statement-sheet.png",
+    "status": "locked",
+    "approved_on": "2026-11-29",
+    "key": "livewire/props/statement-sheet",
+    "dimensions": [
+      329,
+      379
+    ],
+    "note": "Drop period and figures into the document in code.",
+    "sha256": "6fbc8a027aa71c36d2d2cea7f94c7a83b5cb79abb18caf43744af5a4dfff1b4f"
+  }
+]

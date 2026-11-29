@@ -1,4 +1,11 @@
-# Checkpoint • 28 Nov 2026
+# Checkpoint • 29 Nov 2026
+
+## Active project · LiveWire (29 Nov 2026)
+
+- **Working title.** Harley’s Electric Motorcycle Bet: 53,000 Projected, 653 Sold.
+- **Locked production files.** The 90-line English script, the painted asset library with 33 approved assets, and the 151-shot build are saved in [videos/livewire](videos/livewire/).
+- **Cloud review complete.** The full-motion review runs 7:04 using temporary voices, with captions, music, sound effects and an eight-second Case File end screen. It features *The Nvidia Files, Part 3* and Dirty Dollar Subscribe. [Motion review](videos/livewire/review/LiveWire-review-480p.mp4) · [Visual QA](videos/livewire/review/visual-qa.pdf)
+- **Resume with narration.** Record the 68 Narrator lines from the [voice script](videos/livewire/voice_script.md), align the clips, rerun QA and export the final cut within eight minutes. Use the [production handoff](videos/livewire/README.md).
 
 ## Latest owner decision · Painted asset workflow (28 Nov 2026)
 
@@ -7,7 +14,7 @@
 
 ## The Nvidia Files, Part 3 closeout
 
-- **Production complete (owner, 28 Nov 2026).** The finished video and upload package are ready. The next experiment starts only after the owner gives explicit consent for its scope.
+- **Production complete and uploaded.** The owner confirmed that Part 3 is live.
 - Working repo is `singhharinder8427-dev/money-documentary-v1-codex` on `main`. The original `money-documentary-v1` is a read-only reference.
 - The approved cut ran **7:21.23** at **1920×1080, 30 fps**, with 159 shots. The **Case File** end screen starts at **7:13.23** and holds for exactly **8 seconds**. It shows Part 2 on the left and the Dirty Dollar logo on the right.
 - The Windows render is ready at `videos/nvidia-files-part3/out/final.mp4` (1.40 GB). Full video and audio decoding passed, and the end screen matched all 240 frames. Whisper matched 96.6% of the script. The isolated “Kress” line at 1:14 still needs a listening check.

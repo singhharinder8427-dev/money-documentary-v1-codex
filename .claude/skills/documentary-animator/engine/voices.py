@@ -84,7 +84,7 @@ def _espeak_ipa(word, voice='en-us'):
 def prepare_text(text):
     """Make a line safe for Kokoro: spell numbers out, and add every word missing from its dictionary to
     lex_extra.txt (hand-checked MANUAL_LEX first, then espeak-ng). Without this Kokoro silently SKIPS unknown words."""
-    t = speakable(text).replace('"', '').replace('।', '.'); known = _known(); have = {}   # quotes glued to a word made Kokoro skip it ('"I); Hindi full stop -> '.'
+    t = speakable(text).replace('"', '').replace('’', "'").replace('।', '.'); known = _known(); have = {}   # Normalize punctuation before Kokoro tokenization.
     if os.path.exists(LEXICON_EXTRA): have = {l.split(' ', 1)[0]: 1 for l in open(LEXICON_EXTRA, encoding='utf-8') if l.strip()}
     new = []
     for w in re.findall(r"[A-Za-z][A-Za-z'’-]*|[ऀ-ॣ०-ॿ]+", t):   # English words + Devanagari words
